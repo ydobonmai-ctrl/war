@@ -1,393 +1,309 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-04T11:34:24.127280+00:00",
+ "generatedAt": "2026-12-05T04:26:38.127113+00:00",
  "window": {
   "hours": 24,
-  "files": 96,
-  "until": "2026-12-04T11:30:00+00:00"
+  "files": 94,
+  "until": "2026-12-05T04:30:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
- "model": "gemini-2.5-flash-lite",
+ "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 568,
+  "matched_events": 492,
   "by_category": {
-   "supply_chain": 106,
-   "maritime": 271,
-   "oil_commodity": 31,
-   "sanctions": 84,
-   "fx_macro": 35,
-   "cyber": 41
+   "maritime": 201,
+   "cyber": 14,
+   "sanctions": 56,
+   "fx_macro": 101,
+   "oil_commodity": 58,
+   "supply_chain": 62
   },
   "top_places": [
-   "Saudi Arabia",
    "United States",
-   "China",
-   "United Kingdom",
+   "Saudi Arabia",
    "Iran",
-   "Yemen",
+   "United Kingdom",
    "India",
-   "Pakistan"
+   "Syria",
+   "Yemen",
+   "China"
   ],
   "candidates": 30
  },
  "events": [
   {
-   "id": "LIVE-004",
-   "lat": 39.9289,
-   "lng": 116.388,
-   "title": "젠슨 황 엔비디아 CEO, 중국에 칩 판매 지지 및 의회, 중국으로의 칩 밀수 가능성 조사",
-   "source": "wcbm.com / knau.org",
+   "id": "LIVE-002",
+   "lat": 32.0,
+   "lng": 53.0,
+   "title": "호르무즈 해협 제재 위반 유조선 폭발 및 유가 변동",
+   "source": "punchng.com / islamicinvitationturkey.com",
    "sources": [
     {
-     "url": "https://wcbm.com/national-headline/jensen-huang-backs-selling-chips-to-china-and-believes-it-strengthens-us-national-security/",
-     "domain": "wcbm.com"
+     "url": "https://punchng.com/oil-falls-to-90-amid-higher-petrol-prices/",
+     "domain": "punchng.com"
     },
     {
-     "url": "https://www.knau.org/2026-12-03/senators-press-nvidia-ceo-huang-on-security-risks-possible-smuggling-of-chips-to-china",
-     "domain": "knau.org"
+     "url": "https://www.islamicinvitationturkey.com/irgc-three-tankers-violating-sanctions-explode-after-hitting-naval-mines-in-strait-of-hormuz/",
+     "domain": "islamicinvitationturkey.com"
     }
    ],
-   "region": "중국 베이징",
-   "category": "supply_chain",
-   "summary": "엔비디아 CEO 젠슨 황은 중국에 칩을 판매하는 것이 미국 안보를 강화한다고 주장했다. 미국 의회는 엔비디아 CEO에게 중국으로의 칩 밀수 가능성에 대해 압박했다.",
+   "region": "이란",
+   "category": "oil_commodity",
+   "summary": "이란 호르무즈 해협에서 제재를 위반한 유조선들이 해상 기뢰와 충돌하여 폭발하는 사건이 발생하였으며, 이는 글로벌 유가 및 휘발유 가격에 영향을 미치고 있습니다.",
    "impact_industries": [
-    "semiconductor",
-    "automotive",
     "consumer",
-    "manufacturing"
+    "energy",
+    "manufacturing",
+    "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 90,
-    "automotive": 70,
-    "consumer": 80,
-    "energy": 20,
-    "manufacturing": 70,
-    "chemical": 20
+    "semiconductor": 10,
+    "automotive": 30,
+    "consumer": 40,
+    "energy": 95,
+    "manufacturing": 50,
+    "chemical": 70
+   },
+   "risk_score": 95,
+   "risk_level": "high",
+   "prev_score": 95,
+   "created_at": "2026-12-05T04:26:38.127113+00:00",
+   "insight": {
+    "why_it_matters": "해상 원유 수송 차질과 제재 관련 리스크는 에너지 상품 가격의 급격한 변동성을 유발하여 화학 및 에너지 다소비 업종의 수익성에 직격탄이 됩니다.",
+    "business_impact": "석유화학 원료 가격 상승으로 인한 제조원가 압박이 심화될 우려가 있습니다.",
+    "recommended_actions": [
+     "석유화학 기초 원료 재고 수준 점검",
+     "유가 변동에 따른 제품 가격 전가 가능성 검토",
+     "중동 항로 통항 선박의 안전 정보 확인"
+    ],
+    "confidence": 0.85
+   }
+  },
+  {
+   "id": "LIVE-001",
+   "lat": 25.4489,
+   "lng": 57.7939,
+   "title": "호르무즈 해협 인근 미군 전투기 추락 및 지정학적 긴장 고조",
+   "source": "kcby.com / bostonglobe.com",
+   "sources": [
+    {
+     "url": "https://kcby.com/news/nation-world/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz-pilot-rescued-iran-war-conflict-crude-oil-gas-gasoline-fuel-nuclear-weapon-president-donald-trump-pete-hegseth-department-of-war-politics",
+     "domain": "kcby.com"
+    },
+    {
+     "url": "https://www.bostonglobe.com/2026/12/04/nation/fighter-jet-crash-strait-hormuz/",
+     "domain": "bostonglobe.com"
+    }
+   ],
+   "region": "이란",
+   "category": "maritime",
+   "summary": "호르무즈 해협 인근에서 미군 F-16 전투기가 추락하고 파일럿이 구조된 사건과 관련하여 원유 및 가스 공급망의 안보 우려가 커지고 있습니다.",
+   "impact_industries": [
+    "automotive",
+    "energy",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 20,
+    "automotive": 40,
+    "consumer": 30,
+    "energy": 90,
+    "manufacturing": 50,
+    "chemical": 60
    },
    "risk_score": 90,
    "risk_level": "high",
    "prev_score": 90,
-   "created_at": "2026-12-04T11:34:24.127280+00:00",
+   "created_at": "2026-12-05T04:26:38.127113+00:00",
    "insight": {
-    "why_it_matters": "첨단 반도체 기술의 수출 통제 및 중국으로의 이전 가능성은 글로벌 반도체 공급망의 지정학적 긴장을 고조시키며, 이는 기술 기업 및 관련 산업에 큰 영향을 미친다.",
-    "business_impact": "반도체 공급망의 불확실성 증대, 기술 수출 통제 강화 가능성. 반도체 기업의 매출 및 시장 점유율 변동성 확대.",
+    "why_it_matters": "호르무즈 해협은 글로벌 에너지 수송의 핵심 병목 구간으로, 해당 지역의 군사적 충돌 및 긴장 고조는 즉각적인 원유 및 가스 가격 변동성 확대로 이어질 수 있습니다.",
+    "business_impact": "국내 에너지 수급 비용이 상승하고 원유 의존도가 높은 석유화학 및 제조업 전반의 원가 부담이 가중될 수 있습니다.",
     "recommended_actions": [
-     "주요 반도체 공급업체의 수출 통제 정책 변화 모니터링",
-     "대체 공급망 확보 방안 검토",
-     "중국 시장 의존도 재평가"
+     "중동 발 원유 및 가스 수급 동향 모니터링 강화",
+     "에너지 가격 상승 대비 대체 공급선 검토",
+     "해상 운송 경로 리스크 평가"
+    ],
+    "confidence": 0.85
+   }
+  },
+  {
+   "id": "LIVE-003",
+   "lat": 23.3333,
+   "lng": 45.3333,
+   "title": "사우디아라비아 리아드 방향 후티 반군 미사일 요격",
+   "source": "middleeasteye.net",
+   "sources": [
+    {
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-says-it-destroyed-missile-launched-houthis-towards-riyadh",
+     "domain": "middleeasteye.net"
+    }
+   ],
+   "region": "사우디아라비아",
+   "category": "maritime",
+   "summary": "예멘 후티 반군이 사우디아라비아 리아드를 향해 발사한 미사일이 요격 및 파괴되었으며, 중동 지역 물류 및 에너지 인프라 안보 위협이 지속되고 있습니다.",
+   "impact_industries": [
+    "energy",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 10,
+    "automotive": 20,
+    "consumer": 20,
+    "energy": 80,
+    "manufacturing": 40,
+    "chemical": 50
+   },
+   "risk_score": 80,
+   "risk_level": "high",
+   "prev_score": 80,
+   "created_at": "2026-12-05T04:26:38.127113+00:00",
+   "insight": {
+    "why_it_matters": "중동 주요 거점에 대한 직접적인 미사일 공격 시도는 중동 역내 원유 생산 및 수출 시설의 물리적 안보 불안을 증대시킵니다.",
+    "business_impact": "중동 의존도가 높은 국내 에너지 및 플랜트 수출 기업의 현장 리스크가 가중됩니다.",
+    "recommended_actions": [
+     "사우디 및 중동 인근 진출 사업장의 보안 태세 점검",
+     "지역 내 물류 이동 경로의 안전성 확인"
+    ],
+    "confidence": 0.8
+   }
+  },
+  {
+   "id": "LIVE-005",
+   "lat": 54.0,
+   "lng": -4.0,
+   "title": "영국, 사이버 공격 피해 기업의 해커 랜섬웨어 지불 금지 추진",
+   "source": "eandt.theiet.org / independent.co.uk",
+   "sources": [
+    {
+     "url": "https://eandt.theiet.org/2026/12/04/power-stations-and-hospitals-be-banned-paying-hackers-after-cyber-attacks",
+     "domain": "eandt.theiet.org"
+    },
+    {
+     "url": "https://www.independent.co.uk/news/uk/home-news/uk-ransomware-payment-ban-public-sector-b3096892.html",
+     "domain": "independent.co.uk"
+    }
+   ],
+   "region": "영국",
+   "category": "cyber",
+   "summary": "영국에서 전력망과 병원 등 주요 기반 시설을 대상으로 한 랜섬웨어 공격 대응의 일환으로 해커에 대한 금전 지급을 금지하는 법안 및 정책이 추진되고 있습니다.",
+   "impact_industries": [
+    "semiconductor",
+    "automotive",
+    "energy",
+    "manufacturing"
+   ],
+   "industry_scores": {
+    "semiconductor": 40,
+    "automotive": 40,
+    "consumer": 30,
+    "energy": 60,
+    "manufacturing": 50,
+    "chemical": 30
+   },
+   "risk_score": 60,
+   "risk_level": "medium",
+   "prev_score": 60,
+   "created_at": "2026-12-05T04:26:38.127113+00:00",
+   "insight": {
+    "why_it_matters": "글로벌 규제 당국이 사이버 공격 대응에 있어 강경 노선을 취함에 따라, 해외에 진출한 제조 및 인프라 관련 기업들의 철저한 보안 체계 구축이 필수가 되고 있습니다.",
+    "business_impact": "사이버 보안 사고 발생 시 대응 지침 변화 및 공급망 연계 기업의 보안 감사 요구가 증가할 수 있습니다.",
+    "recommended_actions": [
+     "해외 법인 및 공장의 랜섬웨어 대비 백업 체계 점검",
+     "글로벌 사이버 보안 규정 준수 여부 자체 진단"
     ],
     "confidence": 0.8
    }
   },
   {
    "id": "LIVE-006",
-   "lat": 25.0,
-   "lng": 45.0,
-   "title": "미국 공급 증가로 인한 혼란 우려 완화, 유가 하락세 지속",
-   "source": "news.az",
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "title": "바시코르토스탄·우즈베키스탄 철강 플랜트 및 영국 이스라엘 연계 무기 공장 관련 공급망 마찰",
+   "source": "pravdareport.com / dailymail.com",
    "sources": [
     {
-     "url": "https://news.az/news/oil-prices-extend-decline-as-rising-us-supply-eases-disruption-fears",
-     "domain": "news.az"
+     "url": "https://pravdareport.com/news/world/175717-baskortostan-uzbekistan-steel-plant/",
+     "domain": "pravdareport.com"
+    },
+    {
+     "url": "https://www.dailymail.com/news/article-16346049/Palestine-Action-activists-Israel-linked-arms-factory-convicted.html",
+     "domain": "dailymail.com"
     }
    ],
-   "region": "사우디아라비아",
-   "category": "oil_commodity",
-   "summary": "미국의 원유 공급 증가로 인해 공급 차질에 대한 우려가 완화되면서 국제 유가가 하락세를 이어가고 있다.",
-   "impact_industries": [
-    "energy"
-   ],
-   "industry_scores": {
-    "semiconductor": 5,
-    "automotive": 10,
-    "consumer": 15,
-    "energy": 80,
-    "manufacturing": 10,
-    "chemical": 10
-   },
-   "risk_score": 80,
-   "risk_level": "high",
-   "prev_score": 80,
-   "created_at": "2026-12-04T11:34:24.127280+00:00",
-   "insight": {
-    "why_it_matters": "유가 하락은 에너지 기업의 수익성에 영향을 미치지만, 원자재 비용 하락은 제조업 및 운송업 등 전반적인 산업에 긍정적인 영향을 줄 수 있다.",
-    "business_impact": "에너지 기업의 수익성 감소 가능성. 원자재 비용 하락으로 인한 제조업 및 운송업의 비용 절감 효과.",
-    "recommended_actions": [
-     "유가 변동 추이 지속 모니터링",
-     "에너지 관련 투자 포트폴리오 재검토",
-     "원자재 비용 변동이 사업에 미치는 영향 분석"
-    ],
-    "confidence": 0.7
-   }
-  },
-  {
-   "id": "LIVE-002",
-   "lat": 32.0,
-   "lng": 53.0,
-   "title": "예멘 후티 반군의 사우디아라비아 공습 및 미사일 공격",
-   "source": "winnipegfreepress.com / ksat.com / cinaradio.com / parisguardian.com",
-   "sources": [
-    {
-     "url": "https://www.winnipegfreepress.com/world/2026/12/03/debris-from-intercepted-houthi-missile-in-riyadh-injures-4-and-other-mideast-news",
-     "domain": "winnipegfreepress.com"
-    },
-    {
-     "url": "https://www.ksat.com/news/world/2026/12/03/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/",
-     "domain": "ksat.com"
-    },
-    {
-     "url": "https://www.cinaradio.com/2026/12/03/syria-says-officers-death-in-saudi-an-accident-but-houthis-claim-missile-strike/",
-     "domain": "cinaradio.com"
-    },
-    {
-     "url": "http://www.parisguardian.com/news/279482515/houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
-     "domain": "parisguardian.com"
-    }
-   ],
-   "region": "사우디아라비아 리야드",
-   "category": "maritime",
-   "summary": "예멘 후티 반군이 사우디아라비아 리야드를 향해 미사일 공격을 감행했으며, 이로 인해 민간인 사상자가 발생했다. 시리아는 자국 장교 사망이 사우디의 사고라고 주장했으나 후티는 미사일 공격을 주장했다.",
-   "impact_industries": [
-    "energy"
-   ],
-   "industry_scores": {
-    "semiconductor": 5,
-    "automotive": 10,
-    "consumer": 15,
-    "energy": 70,
-    "manufacturing": 20,
-    "chemical": 10
-   },
-   "risk_score": 70,
-   "risk_level": "high",
-   "prev_score": 70,
-   "created_at": "2026-12-04T11:34:24.127280+00:00",
-   "insight": {
-    "why_it_matters": "후티 반군의 공격은 홍해를 포함한 중동 지역의 해상 운송로 안보에 대한 위협을 고조시키며, 이는 에너지 공급망에 직접적인 영향을 미칠 수 있다.",
-    "business_impact": "중동 지역의 지정학적 긴장 고조로 인한 유가 상승 및 해상 운송 차질 가능성. 에너지 기업의 생산 및 운송 비용 증가.",
-    "recommended_actions": [
-     "중동 지역의 지정학적 리스크 모니터링 강화",
-     "에너지 공급망의 대체 경로 및 비축 물량 점검",
-     "해상 운송 보험료 변동 추이 주시"
-    ],
-    "confidence": 0.8
-   }
-  },
-  {
-   "id": "LIVE-003",
-   "lat": 47.0,
-   "lng": 8.0,
-   "title": "전 세계 금융 감시망을 앞서는 사이버 리스크 및 영국 공공 부문 랜섬웨어 결제 금지 제안",
-   "source": "northerndailyleader.com.au / newdelhitimes.com / fool.com",
-   "sources": [
-    {
-     "url": "https://www.northerndailyleader.com.au/story/9403044/cyber-risks-moving-too-fast-for-world-finance-watchdogs/",
-     "domain": "northerndailyleader.com.au"
-    },
-    {
-     "url": "https://www.newdelhitimes.com/uk-ransomware-payment-ban-public-sector-proposals-2026/",
-     "domain": "newdelhitimes.com"
-    },
-    {
-     "url": "https://www.fool.com/investing/2026/12/03/the-nsa-just-issued-the-most-dire-warning-of-this-year-2-cybersecurity-stocks-poised-to-profit-from-the-panic/?source=iedfolrf0000001",
-     "domain": "fool.com"
-    }
-   ],
-   "region": "스위스, 영국",
-   "category": "cyber",
-   "summary": "세계 금융 감시망이 빠르게 발전하는 사이버 리스크를 따라가지 못하고 있으며, 영국은 2026년까지 공공 부문의 랜섬웨어 결제를 금지하는 방안을 제안했다. NSA는 올해 가장 심각한 경고를 발령했다.",
-   "impact_industries": [
-    "semiconductor",
-    "automotive",
-    "consumer",
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 40,
-    "automotive": 50,
-    "consumer": 60,
-    "energy": 30,
-    "manufacturing": 70,
-    "chemical": 50
-   },
-   "risk_score": 70,
-   "risk_level": "high",
-   "prev_score": 70,
-   "created_at": "2026-12-04T11:34:24.127280+00:00",
-   "insight": {
-    "why_it_matters": "사이버 공격은 금융 시스템뿐만 아니라 산업 제어 시스템(ICS)을 포함한 모든 산업 분야에 심각한 위협이 될 수 있으며, 특히 랜섬웨어 공격은 기업의 운영 중단 및 데이터 유출로 이어질 수 있다.",
-    "business_impact": "기업의 운영 중단, 데이터 유출, 금전적 손실 위험 증가. 사이버 보안 투자 확대 필요성 증대.",
-    "recommended_actions": [
-     "기업의 사이버 보안 태세 전반 점검 및 강화",
-     "랜섬웨어 예방 및 대응 계획 업데이트",
-     "중요 데이터 백업 및 복구 시스템 점검"
-    ],
-    "confidence": 0.7
-   }
-  },
-  {
-   "id": "LIVE-001",
-   "lat": 53.5,
-   "lng": -2.21667,
-   "title": "팔레스타인 지지자들이 영국 공장 침입 혐의로 유죄 판결",
-   "source": "somersetcountygazette.co.uk / newarkadvertiser.co.uk",
-   "sources": [
-    {
-     "url": "https://www.somersetcountygazette.co.uk/news/national/26786318.palestine-action-supporters-guilty-kent-factory-break-in/",
-     "domain": "somersetcountygazette.co.uk"
-    },
-    {
-     "url": "https://www.newarkadvertiser.co.uk/national/palestine-action-supporters-guilty-over-kent-factory-break-in-175102/",
-     "domain": "newarkadvertiser.co.uk"
-    }
-   ],
-   "region": "영국 맨체스터",
+   "region": "영국",
    "category": "supply_chain",
-   "summary": "팔레스타인 지지자들이 영국 켄트 지역의 공장에 침입한 혐의로 유죄 판결을 받았다.",
+   "summary": "철강 플랜트 프로젝트 및 이스라엘 연계 무기 제조 공장에 대한 환경·반전 운동가들의 활동과 법적 처벌 등 공급망 관련 마찰이 발생하고 있습니다.",
    "impact_industries": [
     "manufacturing"
    ],
    "industry_scores": {
     "semiconductor": 10,
-    "automotive": 20,
-    "consumer": 30,
-    "energy": 0,
-    "manufacturing": 40,
-    "chemical": 10
+    "automotive": 30,
+    "consumer": 20,
+    "energy": 30,
+    "manufacturing": 60,
+    "chemical": 20
    },
-   "risk_score": 40,
+   "risk_score": 60,
    "risk_level": "medium",
-   "prev_score": 40,
-   "created_at": "2026-12-04T11:34:24.127280+00:00",
+   "prev_score": 60,
+   "created_at": "2026-12-05T04:26:38.127113+00:00",
    "insight": {
-    "why_it_matters": "영국 내 공장 침입 사건은 공급망의 물리적 보안에 대한 우려를 제기하며, 이는 생산 차질로 이어질 수 있다.",
-    "business_impact": "생산 시설의 물리적 보안 강화 필요성 증대 및 잠재적 생산 차질 가능성.",
+    "why_it_matters": "지정학적 갈등과 사회적 갈등이 특정 제조 시설이나 플랜트 공급망의 운영 차질로 이어질 수 있어 원부자재 조달 시 평판 및 규제 리스크를 점검해야 합니다.",
+    "business_impact": "글로벌 소재 및 부품 조달처의 사회적 책임(ESG) 이슈와 연계된 공급망 중단 가능성이 제기됩니다.",
     "recommended_actions": [
-     "공장 및 물류 시설의 물리적 보안 점검 강화",
-     "비상 상황 발생 시 대응 계획 재검토",
-     "주요 공급망 파트너와의 소통 채널 점검"
+     "철강 및 핵심 원부자재 공급망의 대체처 확보",
+     "협력 업체의 ESG 및 지정학적 리스크 평가"
     ],
-    "confidence": 0.6
+    "confidence": 0.75
    }
   },
   {
-   "id": "LIVE-008",
-   "lat": 54.0,
-   "lng": -4.0,
-   "title": "스파이스젯 항공편, 현금 부족으로 운항 중단되어 주가 5% 하락",
-   "source": "moneycontrol.com",
+   "id": "LIVE-004",
+   "lat": 51.5,
+   "lng": -0.116667,
+   "title": "국제해사기구(IMO) 글로벌 해운 탄소 배출 규제 및 수수료 합의 연기",
+   "source": "bnnbloomberg.ca / marinelink.com",
    "sources": [
     {
-     "url": "https://www.moneycontrol.com/news/business/markets/spicejet-shares-hit-5pc-lower-circuit-as-flights-grounded-amid-cash-crunch-14095804.html",
-     "domain": "moneycontrol.com"
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/04/countries-again-delay-decision-on-global-fee-for-shipping-emissions/",
+     "domain": "bnnbloomberg.ca"
+    },
+    {
+     "url": "https://www.marinelink.com/news/imo-talks-end-without-decision-shipping-544813",
+     "domain": "marinelink.com"
     }
    ],
-   "region": "인도",
-   "category": "fx_macro",
-   "summary": "인도의 저가 항공사인 스파이스젯이 현금 부족으로 항공편 운항이 중단되면서 주가가 5% 하락했다.",
+   "region": "영국",
+   "category": "maritime",
+   "summary": "국가들이 해운 탄소 배출에 대한 글로벌 수수료 도입 결정을 다시 한번 연기하면서 해운 물류 비용 체계에 대한 불확실성이 지속되고 있습니다.",
    "impact_industries": [
-    "consumer"
+    "consumer",
+    "energy",
+    "manufacturing"
    ],
-   "industry_scores": {
-    "semiconductor": 5,
-    "automotive": 10,
-    "consumer": 40,
-    "energy": 10,
-    "manufacturing": 10,
-    "chemical": 5
-   },
-   "risk_score": 40,
-   "risk_level": "medium",
-   "prev_score": 40,
-   "created_at": "2026-12-04T11:34:24.127280+00:00",
-   "insight": {
-    "why_it_matters": "항공 산업의 재정적 어려움은 물류 비용 및 운송 안정성에 영향을 미칠 수 있으며, 이는 소비재 및 전자상거래 기업의 공급망에 간접적인 영향을 준다.",
-    "business_impact": "물류 비용 상승 및 운송 지연 가능성. 소비재 기업의 재고 관리 및 배송 계획에 차질 발생 가능성.",
-    "recommended_actions": [
-     "항공 물류 파트너의 재정 상태 점검",
-     "대체 운송 수단 및 경로 확보 방안 검토",
-     "물류 비용 변동에 따른 가격 전략 재검토"
-    ],
-    "confidence": 0.6
-   }
-  },
-  {
-   "id": "LIVE-007",
-   "lat": 13.6004,
-   "lng": 100.597,
-   "title": "전직 공장 근로자, 왕실모독법 위반으로 징역 3년 선고",
-   "source": "bangkokpost.com",
-   "sources": [
-    {
-     "url": "https://www.bangkokpost.com/thailand/general/3366384/former-factory-worker-jailed-for-three-years-under-lese-majeste-law",
-     "domain": "bangkokpost.com"
-    }
-   ],
-   "region": "태국 사뭇 프라칸",
-   "category": "supply_chain",
-   "summary": "태국에서 전직 공장 근로자가 왕실모독법 위반으로 징역 3년을 선고받았다.",
-   "impact_industries": [],
    "industry_scores": {
     "semiconductor": 10,
-    "automotive": 15,
-    "consumer": 20,
-    "energy": 0,
-    "manufacturing": 30,
-    "chemical": 10
+    "automotive": 30,
+    "consumer": 40,
+    "energy": 40,
+    "manufacturing": 50,
+    "chemical": 30
    },
-   "risk_score": 30,
-   "risk_level": "low",
-   "prev_score": 30,
-   "created_at": "2026-12-04T11:34:24.127280+00:00",
+   "risk_score": 50,
+   "risk_level": "medium",
+   "prev_score": 50,
+   "created_at": "2026-12-05T04:26:38.127113+00:00",
    "insight": {
-    "why_it_matters": "태국의 왕실모독법 관련 사건은 현지 노동 환경 및 법적 안정성에 대한 우려를 제기하며, 이는 해당 지역에 진출한 기업의 운영 및 인력 관리에 영향을 줄 수 있다.",
-    "business_impact": "태국 내 사업 운영의 법적 및 정치적 리스크 증가. 현지 인력 고용 및 관리의 어려움 증대.",
+    "why_it_matters": "해운 탄소 규제 도입 연기는 단기적인 물류비용 급등 압박을 덜어주지만, 장기적인 친환경 선박 전환 및 해상 운임 산정 방식의 변화 예고라는 점에서 지속적인 모니터링이 필요합니다.",
+    "business_impact": "수출입 물류비 예산 수립 시 장기 규제 변화에 따른 운임 변동 가능성을 반영해야 합니다.",
     "recommended_actions": [
-     "태국 현지 법규 및 정치적 상황 모니터링 강화",
-     "현지 법률 전문가와 상담하여 리스크 평가",
-     "직원 행동 강령 및 윤리 교육 재점검"
+     "해운사별 친환경 부과금 도입 동향 파악",
+     "장기 물류 계약 시 환경 규제 조항 검토"
     ],
-    "confidence": 0.5
-   }
-  },
-  {
-   "id": "LIVE-005",
-   "lat": 30.0,
-   "lng": 70.0,
-   "title": "미국, 이란 제재 회피 혐의로 UAE 내 파키스탄 은행 달러 거래 타겟",
-   "source": "theindianawaaz.com",
-   "sources": [
-    {
-     "url": "https://theindianawaaz.com/us-targets-pakistani-banks-dollar-operations-in-uae-over-iran-sanctions-evasion/",
-     "domain": "theindianawaaz.com"
-    }
-   ],
-   "region": "파키스탄, UAE",
-   "category": "sanctions",
-   "summary": "미국이 이란 제재 회피 혐의로 UAE에 있는 파키스탄 은행들의 달러 거래를 제재 대상으로 삼았다.",
-   "impact_industries": [],
-   "industry_scores": {
-    "semiconductor": 5,
-    "automotive": 10,
-    "consumer": 15,
-    "energy": 20,
-    "manufacturing": 15,
-    "chemical": 10
-   },
-   "risk_score": 20,
-   "risk_level": "low",
-   "prev_score": 20,
-   "created_at": "2026-12-04T11:34:24.127280+00:00",
-   "insight": {
-    "why_it_matters": "미국의 제재는 특정 국가 및 금융 기관을 대상으로 하지만, 이는 국제 금융 거래의 복잡성을 증가시키고 관련 기업들의 자금 조달 및 거래에 영향을 미칠 수 있다.",
-    "business_impact": "국제 금융 거래의 복잡성 증가 및 잠재적 거래 제약. 파키스탄 및 UAE와 거래하는 기업의 금융 리스크 증가.",
-    "recommended_actions": [
-     "제재 대상 금융 기관과의 거래 여부 재확인",
-     "국제 금융 규제 변화 모니터링 강화",
-     "대체 결제 수단 및 금융 채널 검토"
-    ],
-    "confidence": 0.7
+    "confidence": 0.8
    }
   }
  ]
