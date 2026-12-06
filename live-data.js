@@ -1,307 +1,300 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-05T04:26:38.127113+00:00",
+ "generatedAt": "2026-12-06T04:00:04.242635+00:00",
  "window": {
   "hours": 24,
-  "files": 94,
-  "until": "2026-12-05T04:30:00+00:00"
+  "files": 96,
+  "until": "2026-12-06T04:00:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
  "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 492,
+  "matched_events": 401,
   "by_category": {
-   "maritime": 201,
-   "cyber": 14,
-   "sanctions": 56,
-   "fx_macro": 101,
-   "oil_commodity": 58,
-   "supply_chain": 62
+   "oil_commodity": 54,
+   "maritime": 265,
+   "fx_macro": 31,
+   "cyber": 24,
+   "supply_chain": 4,
+   "sanctions": 23
   },
   "top_places": [
-   "United States",
    "Saudi Arabia",
    "Iran",
-   "United Kingdom",
-   "India",
-   "Syria",
+   "United States",
    "Yemen",
-   "China"
+   "Pakistan",
+   "India",
+   "Djibouti",
+   "Russia"
   ],
   "candidates": 30
  },
  "events": [
   {
-   "id": "LIVE-002",
+   "id": "LIVE-001",
    "lat": 32.0,
    "lng": 53.0,
-   "title": "호르무즈 해협 제재 위반 유조선 폭발 및 유가 변동",
-   "source": "punchng.com / islamicinvitationturkey.com",
+   "title": "호르무즈 해협 군사 긴장 고조 및 유조선 피격 사건",
+   "source": "humanevents.com / dominicanrepublicpost.com / en.apa.az / africanews.com / press",
    "sources": [
     {
-     "url": "https://punchng.com/oil-falls-to-90-amid-higher-petrol-prices/",
-     "domain": "punchng.com"
+     "url": "https://humanevents.com/news/trump-says-pilot-shot-down-near-strait-of-hormuz-in-good-shape-as-iran-claims-responsibility",
+     "domain": "humanevents.com"
     },
     {
-     "url": "https://www.islamicinvitationturkey.com/irgc-three-tankers-violating-sanctions-explode-after-hitting-naval-mines-in-strait-of-hormuz/",
-     "domain": "islamicinvitationturkey.com"
+     "url": "https://dominicanrepublicpost.com/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war/",
+     "domain": "dominicanrepublicpost.com"
+    },
+    {
+     "url": "https://en.apa.az/asia/irgc-says-five-tankers-hit-by-explosions-and-fires-east-of-hormuz-540497",
+     "domain": "en.apa.az"
+    },
+    {
+     "url": "https://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+     "domain": "africanews.com"
+    },
+    {
+     "url": "https://www.presstv.co.uk/Detail/2026/12/05/782400/news-review-iran-says-us-f-16-jet-shot-down-in-hormuz-strait-by-another-american-aircraft",
+     "domain": "presstv.co.uk"
+    },
+    {
+     "url": "https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
+     "domain": "nypost.com"
+    },
+    {
+     "url": "https://www.theamericanconservative.com/iran-war-day-281-u-s-f-16-goes-down-near-hormuz/",
+     "domain": "theamericanconservative.com"
     }
    ],
-   "region": "이란",
-   "category": "oil_commodity",
-   "summary": "이란 호르무즈 해협에서 제재를 위반한 유조선들이 해상 기뢰와 충돌하여 폭발하는 사건이 발생하였으며, 이는 글로벌 유가 및 휘발유 가격에 영향을 미치고 있습니다.",
+   "region": "중동",
+   "category": "maritime",
+   "summary": "호르무즈 해협 인근에서 미군 전투기 추락 및 유조선 다수 피격과 폭발 사고가 발생하면서 중동 해상 물류의 군사적 긴장이 최고조에 달함.",
    "impact_industries": [
+    "semiconductor",
+    "automotive",
     "consumer",
     "energy",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 10,
-    "automotive": 30,
-    "consumer": 40,
+    "semiconductor": 40,
+    "automotive": 50,
+    "consumer": 45,
     "energy": 95,
-    "manufacturing": 50,
-    "chemical": 70
+    "manufacturing": 70,
+    "chemical": 80
    },
    "risk_score": 95,
    "risk_level": "high",
    "prev_score": 95,
-   "created_at": "2026-12-05T04:26:38.127113+00:00",
+   "created_at": "2026-12-06T04:00:04.242635+00:00",
    "insight": {
-    "why_it_matters": "해상 원유 수송 차질과 제재 관련 리스크는 에너지 상품 가격의 급격한 변동성을 유발하여 화학 및 에너지 다소비 업종의 수익성에 직격탄이 됩니다.",
-    "business_impact": "석유화학 원료 가격 상승으로 인한 제조원가 압박이 심화될 우려가 있습니다.",
+    "why_it_matters": "호르무즈 해협은 원유 및 화학제품 수송의 핵심 요충지이며, 유조선 피격과 군사 충돌은 글로벌 에너지 수급과 운송비용 급등으로 직결됨.",
+    "business_impact": "국내 에너지 및 석유화학 기업의 원자재 도입 단가 상승과 해상 운임 인상, 중동 노선 선박 운항 차질 가능성이 큼.",
     "recommended_actions": [
-     "석유화학 기초 원료 재고 수준 점검",
-     "유가 변동에 따른 제품 가격 전가 가능성 검토",
-     "중동 항로 통항 선박의 안전 정보 확인"
+     "중동 경유 해상 운송 노선의 실시간 모니터링 강화",
+     "대체 원유 및 화학 원료 조달처 확보 방안 검토",
+     "해상 운송 보험료 인상 추이 파악 및 대응"
+    ],
+    "confidence": 0.9
+   }
+  },
+  {
+   "id": "LIVE-002",
+   "lat": 16.7022,
+   "lng": 42.1183,
+   "title": "사우디아라비아와 예멘 후티 반군 간 항만 및 시설 공격 공방",
+   "source": "winnipegfreepress.com / aljazeera.com / juneesoutherncross.com.au / tribune.com.",
+   "sources": [
+    {
+     "url": "https://www.winnipegfreepress.com/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news",
+     "domain": "winnipegfreepress.com"
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+     "domain": "aljazeera.com"
+    },
+    {
+     "url": "https://www.juneesoutherncross.com.au/story/9403826/saudis-launch-response-as-houthis-threaten-riyadh-sites/",
+     "domain": "juneesoutherncross.com.au"
+    },
+    {
+     "url": "https://tribune.com.pk/story/2644069/saudi-led-coalition-launches-decisive-military-response-against-houthis",
+     "domain": "tribune.com.pk"
+    },
+    {
+     "url": "https://theindianawaaz.com/saudi-houthi-tensions-escalate-as-both-sides-exchange-strikes/",
+     "domain": "theindianawaaz.com"
+    }
+   ],
+   "region": "사우디아라비아",
+   "category": "maritime",
+   "summary": "사우디아라비아와 후티 반군 간의 항만 공격 및 군사적 보복이 교환되면서 홍해 및 중동 인근 항만의 안전 리스크가 확대됨.",
+   "impact_industries": [
+    "automotive",
+    "energy",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 30,
+    "automotive": 40,
+    "consumer": 35,
+    "energy": 85,
+    "manufacturing": 60,
+    "chemical": 70
+   },
+   "risk_score": 85,
+   "risk_level": "high",
+   "prev_score": 80,
+   "created_at": "2026-12-06T04:00:04.242635+00:00",
+   "insight": {
+    "why_it_matters": "홍해 및 사우디 인근 항만의 불안정성은 아시아와 유럽을 잇는 주요 해상 물류 경로의 지연과 비용 증가를 초래함.",
+    "business_impact": "해상 물류 지연으로 인한 부품 및 완제품 납기 차질 발생 가능성이 존재함.",
+    "recommended_actions": [
+     "홍해 인근 항만을 이용하는 물류 스케줄 재점검",
+     "대체 항로 및 우회 경로 확보 가능성 검토",
+     "물류 파트너사와의 비상 연락망 유지"
     ],
     "confidence": 0.85
    }
   },
   {
-   "id": "LIVE-001",
-   "lat": 25.4489,
-   "lng": 57.7939,
-   "title": "호르무즈 해협 인근 미군 전투기 추락 및 지정학적 긴장 고조",
-   "source": "kcby.com / bostonglobe.com",
+   "id": "LIVE-004",
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "title": "중국의 신규 로봇 수출 통제 및 기술 경쟁 심화",
+   "source": "thestar.com.my",
    "sources": [
     {
-     "url": "https://kcby.com/news/nation-world/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz-pilot-rescued-iran-war-conflict-crude-oil-gas-gasoline-fuel-nuclear-weapon-president-donald-trump-pete-hegseth-department-of-war-politics",
-     "domain": "kcby.com"
-    },
-    {
-     "url": "https://www.bostonglobe.com/2026/12/04/nation/fighter-jet-crash-strait-hormuz/",
-     "domain": "bostonglobe.com"
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/china-imposes-new-robot-export-controls-as-tech-rivalry-with-us-intensifies",
+     "domain": "thestar.com.my"
     }
    ],
-   "region": "이란",
-   "category": "maritime",
-   "summary": "호르무즈 해협 인근에서 미군 F-16 전투기가 추락하고 파일럿이 구조된 사건과 관련하여 원유 및 가스 공급망의 안보 우려가 커지고 있습니다.",
+   "region": "중국",
+   "category": "sanctions",
+   "summary": "미·중 기술 패권 경쟁이 격화되는 가운데 중국 정부가 새로운 로봇 관련 수출 통제 조치를 도입함.",
    "impact_industries": [
+    "semiconductor",
     "automotive",
+    "consumer",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 70,
+    "automotive": 80,
+    "consumer": 40,
+    "energy": 30,
+    "manufacturing": 85,
+    "chemical": 40
+   },
+   "risk_score": 85,
+   "risk_level": "high",
+   "prev_score": 85,
+   "created_at": "2026-12-06T04:00:04.242635+00:00",
+   "insight": {
+    "why_it_matters": "자동화 설비 및 로봇 관련 핵심 부품과 기술에 대한 통제는 글로벌 제조 및 스마트팩토리 공급망에 직접적인 영향을 미침.",
+    "business_impact": "국내 제조기업의 자동화 설비 도입 및 관련 부품 조달 시 비용 상승이나 수급 지연이 발생할 수 있음.",
+    "recommended_actions": [
+     "중국산 로봇 및 자동화 부품 수급 현황 전수 조사",
+     "비중국산 대체 공급선 발굴",
+     "수출 통제 품목 세부 리스트 확인"
+    ],
+    "confidence": 0.85
+   }
+  },
+  {
+   "id": "LIVE-005",
+   "lat": 6.5,
+   "lng": -9.5,
+   "title": "UAE 해상 인근 인도 선적 유조선 피격",
+   "source": "moneycontrol.com",
+   "sources": [
+    {
+     "url": "https://www.moneycontrol.com/news/india/indian-flagged-tanker-carrying-33-sailors-targeted-in-projectile-attack-off-uae-coast-all-crew-safe-14096821.html",
+     "domain": "moneycontrol.com"
+    }
+   ],
+   "region": "아랍에미리트",
+   "category": "maritime",
+   "summary": "UAE 해상 인근에서 선원들이 탑승한 인도 선적의 유조선이 투사체 공격을 받아 해상 안전 우려가 가중됨.",
+   "impact_industries": [
     "energy",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
     "semiconductor": 20,
-    "automotive": 40,
+    "automotive": 30,
     "consumer": 30,
-    "energy": 90,
+    "energy": 80,
     "manufacturing": 50,
     "chemical": 60
    },
-   "risk_score": 90,
+   "risk_score": 80,
    "risk_level": "high",
-   "prev_score": 90,
-   "created_at": "2026-12-05T04:26:38.127113+00:00",
+   "prev_score": 80,
+   "created_at": "2026-12-06T04:00:04.242635+00:00",
    "insight": {
-    "why_it_matters": "호르무즈 해협은 글로벌 에너지 수송의 핵심 병목 구간으로, 해당 지역의 군사적 충돌 및 긴장 고조는 즉각적인 원유 및 가스 가격 변동성 확대로 이어질 수 있습니다.",
-    "business_impact": "국내 에너지 수급 비용이 상승하고 원유 의존도가 높은 석유화학 및 제조업 전반의 원가 부담이 가중될 수 있습니다.",
+    "why_it_matters": "중동 연안을 항해하는 상선에 대한 직접적인 공격은 선원 안전과 에너지 자원 수송에 중대한 위협이 됨.",
+    "business_impact": "중동 지역으로부터의 원유 및 가스 도입 과정에서의 해상 리스크 프리미엄이 상승함.",
     "recommended_actions": [
-     "중동 발 원유 및 가스 수급 동향 모니터링 강화",
-     "에너지 가격 상승 대비 대체 공급선 검토",
-     "해상 운송 경로 리스크 평가"
+     "중동 해역 항해 선박의 보안 단계 상향 조정",
+     "선원 안전 매뉴얼 준수 여부 확인",
+     "보험사 및 물류사의 보안 권고안 모니터링"
     ],
     "confidence": 0.85
    }
   },
   {
    "id": "LIVE-003",
-   "lat": 23.3333,
-   "lng": 45.3333,
-   "title": "사우디아라비아 리아드 방향 후티 반군 미사일 요격",
-   "source": "middleeasteye.net",
+   "lat": 16.45,
+   "lng": 120.55,
+   "title": "남중국해 중국 해경선의 필리핀 선박 물대포 공격",
+   "source": "whbl.com / moneycontrol.com",
    "sources": [
     {
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-says-it-destroyed-missile-launched-houthis-towards-riyadh",
-     "domain": "middleeasteye.net"
+     "url": "https://whbl.com/2026/12/05/china-says-it-used-water-cannon-against-philippine-vessel-in-south-china-sea/",
+     "domain": "whbl.com"
+    },
+    {
+     "url": "https://www.moneycontrol.com/world/china-coast-guard-fires-water-cannon-twice-at-philippine-vessel-in-south-china-sea-article-14096830.html",
+     "domain": "moneycontrol.com"
     }
    ],
-   "region": "사우디아라비아",
+   "region": "동남아시아",
    "category": "maritime",
-   "summary": "예멘 후티 반군이 사우디아라비아 리아드를 향해 발사한 미사일이 요격 및 파괴되었으며, 중동 지역 물류 및 에너지 인프라 안보 위협이 지속되고 있습니다.",
+   "summary": "중국 해경선이 남중국해에서 필리핀 선박을 향해 물대포를 발사하는 등 해상 영유권 갈등에 따른 물리적 충돌이 발생함.",
    "impact_industries": [
+    "semiconductor",
+    "automotive",
+    "consumer",
     "energy",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 10,
-    "automotive": 20,
-    "consumer": 20,
-    "energy": 80,
-    "manufacturing": 40,
-    "chemical": 50
-   },
-   "risk_score": 80,
-   "risk_level": "high",
-   "prev_score": 80,
-   "created_at": "2026-12-05T04:26:38.127113+00:00",
-   "insight": {
-    "why_it_matters": "중동 주요 거점에 대한 직접적인 미사일 공격 시도는 중동 역내 원유 생산 및 수출 시설의 물리적 안보 불안을 증대시킵니다.",
-    "business_impact": "중동 의존도가 높은 국내 에너지 및 플랜트 수출 기업의 현장 리스크가 가중됩니다.",
-    "recommended_actions": [
-     "사우디 및 중동 인근 진출 사업장의 보안 태세 점검",
-     "지역 내 물류 이동 경로의 안전성 확인"
-    ],
-    "confidence": 0.8
-   }
-  },
-  {
-   "id": "LIVE-005",
-   "lat": 54.0,
-   "lng": -4.0,
-   "title": "영국, 사이버 공격 피해 기업의 해커 랜섬웨어 지불 금지 추진",
-   "source": "eandt.theiet.org / independent.co.uk",
-   "sources": [
-    {
-     "url": "https://eandt.theiet.org/2026/12/04/power-stations-and-hospitals-be-banned-paying-hackers-after-cyber-attacks",
-     "domain": "eandt.theiet.org"
-    },
-    {
-     "url": "https://www.independent.co.uk/news/uk/home-news/uk-ransomware-payment-ban-public-sector-b3096892.html",
-     "domain": "independent.co.uk"
-    }
-   ],
-   "region": "영국",
-   "category": "cyber",
-   "summary": "영국에서 전력망과 병원 등 주요 기반 시설을 대상으로 한 랜섬웨어 공격 대응의 일환으로 해커에 대한 금전 지급을 금지하는 법안 및 정책이 추진되고 있습니다.",
-   "impact_industries": [
-    "semiconductor",
-    "automotive",
-    "energy",
-    "manufacturing"
-   ],
-   "industry_scores": {
-    "semiconductor": 40,
-    "automotive": 40,
-    "consumer": 30,
-    "energy": 60,
-    "manufacturing": 50,
-    "chemical": 30
-   },
-   "risk_score": 60,
-   "risk_level": "medium",
-   "prev_score": 60,
-   "created_at": "2026-12-05T04:26:38.127113+00:00",
-   "insight": {
-    "why_it_matters": "글로벌 규제 당국이 사이버 공격 대응에 있어 강경 노선을 취함에 따라, 해외에 진출한 제조 및 인프라 관련 기업들의 철저한 보안 체계 구축이 필수가 되고 있습니다.",
-    "business_impact": "사이버 보안 사고 발생 시 대응 지침 변화 및 공급망 연계 기업의 보안 감사 요구가 증가할 수 있습니다.",
-    "recommended_actions": [
-     "해외 법인 및 공장의 랜섬웨어 대비 백업 체계 점검",
-     "글로벌 사이버 보안 규정 준수 여부 자체 진단"
-    ],
-    "confidence": 0.8
-   }
-  },
-  {
-   "id": "LIVE-006",
-   "lat": 38.8951,
-   "lng": -77.0364,
-   "title": "바시코르토스탄·우즈베키스탄 철강 플랜트 및 영국 이스라엘 연계 무기 공장 관련 공급망 마찰",
-   "source": "pravdareport.com / dailymail.com",
-   "sources": [
-    {
-     "url": "https://pravdareport.com/news/world/175717-baskortostan-uzbekistan-steel-plant/",
-     "domain": "pravdareport.com"
-    },
-    {
-     "url": "https://www.dailymail.com/news/article-16346049/Palestine-Action-activists-Israel-linked-arms-factory-convicted.html",
-     "domain": "dailymail.com"
-    }
-   ],
-   "region": "영국",
-   "category": "supply_chain",
-   "summary": "철강 플랜트 프로젝트 및 이스라엘 연계 무기 제조 공장에 대한 환경·반전 운동가들의 활동과 법적 처벌 등 공급망 관련 마찰이 발생하고 있습니다.",
-   "impact_industries": [
-    "manufacturing"
-   ],
-   "industry_scores": {
-    "semiconductor": 10,
-    "automotive": 30,
-    "consumer": 20,
-    "energy": 30,
-    "manufacturing": 60,
-    "chemical": 20
-   },
-   "risk_score": 60,
-   "risk_level": "medium",
-   "prev_score": 60,
-   "created_at": "2026-12-05T04:26:38.127113+00:00",
-   "insight": {
-    "why_it_matters": "지정학적 갈등과 사회적 갈등이 특정 제조 시설이나 플랜트 공급망의 운영 차질로 이어질 수 있어 원부자재 조달 시 평판 및 규제 리스크를 점검해야 합니다.",
-    "business_impact": "글로벌 소재 및 부품 조달처의 사회적 책임(ESG) 이슈와 연계된 공급망 중단 가능성이 제기됩니다.",
-    "recommended_actions": [
-     "철강 및 핵심 원부자재 공급망의 대체처 확보",
-     "협력 업체의 ESG 및 지정학적 리스크 평가"
-    ],
-    "confidence": 0.75
-   }
-  },
-  {
-   "id": "LIVE-004",
-   "lat": 51.5,
-   "lng": -0.116667,
-   "title": "국제해사기구(IMO) 글로벌 해운 탄소 배출 규제 및 수수료 합의 연기",
-   "source": "bnnbloomberg.ca / marinelink.com",
-   "sources": [
-    {
-     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/04/countries-again-delay-decision-on-global-fee-for-shipping-emissions/",
-     "domain": "bnnbloomberg.ca"
-    },
-    {
-     "url": "https://www.marinelink.com/news/imo-talks-end-without-decision-shipping-544813",
-     "domain": "marinelink.com"
-    }
-   ],
-   "region": "영국",
-   "category": "maritime",
-   "summary": "국가들이 해운 탄소 배출에 대한 글로벌 수수료 도입 결정을 다시 한번 연기하면서 해운 물류 비용 체계에 대한 불확실성이 지속되고 있습니다.",
-   "impact_industries": [
-    "consumer",
-    "energy",
-    "manufacturing"
-   ],
-   "industry_scores": {
-    "semiconductor": 10,
-    "automotive": 30,
+    "semiconductor": 50,
+    "automotive": 50,
     "consumer": 40,
     "energy": 40,
-    "manufacturing": 50,
-    "chemical": 30
+    "manufacturing": 45,
+    "chemical": 40
    },
    "risk_score": 50,
    "risk_level": "medium",
    "prev_score": 50,
-   "created_at": "2026-12-05T04:26:38.127113+00:00",
+   "created_at": "2026-12-06T04:00:04.242635+00:00",
    "insight": {
-    "why_it_matters": "해운 탄소 규제 도입 연기는 단기적인 물류비용 급등 압박을 덜어주지만, 장기적인 친환경 선박 전환 및 해상 운임 산정 방식의 변화 예고라는 점에서 지속적인 모니터링이 필요합니다.",
-    "business_impact": "수출입 물류비 예산 수립 시 장기 규제 변화에 따른 운임 변동 가능성을 반영해야 합니다.",
+    "why_it_matters": "남중국해는 글로벌 교역량이 집중되는 핵심 해상 통로로, 해당 지역의 군사적 긴장은 역내 물류 안정성을 저해함.",
+    "business_impact": "아시아 역내 공급망의 해상 운송 불확실성이 증대되어 물류비용 관리에 부담으로 작용함.",
     "recommended_actions": [
-     "해운사별 친환경 부과금 도입 동향 파악",
-     "장기 물류 계약 시 환경 규제 조항 검토"
+     "남중국해 통항 선박의 안전 여부 확인",
+     "역내 물류비 변동성 모니터링",
+     "공급망 다변화 전략 재검토"
     ],
     "confidence": 0.8
    }
