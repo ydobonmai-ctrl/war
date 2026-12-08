@@ -1,98 +1,59 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-07T04:19:37.901577+00:00",
+ "generatedAt": "2026-12-08T08:17:41.009561+00:00",
  "window": {
   "hours": 24,
-  "files": 93,
-  "until": "2026-12-07T04:30:00+00:00"
+  "files": 96,
+  "until": "2026-12-08T08:15:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
  "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 370,
+  "matched_events": 489,
   "by_category": {
-   "fx_macro": 17,
-   "cyber": 23,
-   "oil_commodity": 54,
-   "sanctions": 57,
-   "maritime": 175,
-   "supply_chain": 44
+   "maritime": 224,
+   "supply_chain": 45,
+   "cyber": 14,
+   "sanctions": 90,
+   "oil_commodity": 38,
+   "fx_macro": 78
   },
   "top_places": [
    "United States",
    "Iran",
-   "Saudi Arabia",
+   "United Kingdom",
+   "India",
    "China",
+   "United Arab Emirates",
    "Russia",
-   "Yemen",
-   "Israel",
-   "Philippines"
+   "Israel"
   ],
   "candidates": 30
  },
  "events": [
   {
-   "id": "LIVE-007",
-   "lat": 35.0,
-   "lng": 105.0,
-   "title": "미국 CIA 국장의 엔비디아 관련 대중국 기술 유출 경고",
-   "source": "theepochtimes.com",
+   "id": "LIVE-001",
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "title": "호르무즈 해협 및 중동 해상 물류 차질과 유조선 공격",
+   "source": "newcastleherald.com.au / asiaone.com / seekingalpha.com",
    "sources": [
     {
-     "url": "https://www.theepochtimes.com/us/cia-chief-on-nvidia-scandal-any-chinese-national-must-share-intel-with-ccp-6133493",
-     "domain": "theepochtimes.com"
-    }
-   ],
-   "region": "중국",
-   "category": "sanctions",
-   "summary": "미국 CIA 수장이 중국 내 인력의 기밀 공유 의무 등을 거론하며 엔비디아 등 첨단 기술 관련 중국의 정보 유출 및 안보 위험을 지적했습니다.",
-   "impact_industries": [
-    "semiconductor",
-    "automotive",
-    "manufacturing"
-   ],
-   "industry_scores": {
-    "semiconductor": 95,
-    "automotive": 40,
-    "consumer": 20,
-    "energy": 10,
-    "manufacturing": 40,
-    "chemical": 10
-   },
-   "risk_score": 95,
-   "risk_level": "high",
-   "prev_score": 85,
-   "created_at": "2026-12-07T04:19:37.901577+00:00",
-   "insight": {
-    "why_it_matters": "미·중 기술 패권 경쟁 및 반도체 공급망 통제가 더욱 심화되고 있음을 보여주며, 첨단 반도체 및 인공지능 관련 규제가 강화될 수 있습니다.",
-    "business_impact": "고성능 반도체 조달 및 중국 내 연구개발(R&D) 또는 생산 거점을 둔 국내 IT·반도체 기업의 컴플라이언스 부담이 증가합니다.",
-    "recommended_actions": [
-     "대중국 첨단 반도체 및 AI 칩 수출입 통제 규정 준수 여부 점검",
-     "미국 및 동맹국의 추가 대중 제재 동향 실시간 모니터링",
-     "핵심 기술 인력 관리 및 보안 체계 강화"
-    ],
-    "confidence": 0.85
-   }
-  },
-  {
-   "id": "LIVE-006",
-   "lat": 25.4489,
-   "lng": 57.7939,
-   "title": "UAE 연안 및 오만만 해역 상선 및 유조선 연쇄 공격·차단",
-   "source": "middleeasteye.net / netnewsledger.com",
-   "sources": [
-    {
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-commercial-tanker-violating-naval-blockade-disabled-gulf",
-     "domain": "middleeasteye.net"
+     "url": "https://www.newcastleherald.com.au/story/9404926/iran-says-four-oil-tankers-on-fire-in-strait-of-hormuz/",
+     "domain": "newcastleherald.com.au"
     },
     {
-     "url": "https://www.netnewsledger.com/2026/12/06/three-tankers-attacked-off-uae-coast-in-two-days/",
-     "domain": "netnewsledger.com"
+     "url": "https://www.asiaone.com/asia/us-military-hits-tanker-trying-evade-its-blockade-iranian-ports",
+     "domain": "asiaone.com"
+    },
+    {
+     "url": "https://seekingalpha.com/news/4680173-crude-oil-falls-for-third-straight-session-as-resilient-supply-outweighs-attacks-on-shipping",
+     "domain": "seekingalpha.com"
     }
    ],
-   "region": "아랍에미리트",
+   "region": "중동",
    "category": "maritime",
-   "summary": "오만만 및 UAE 해역에서 상선과 유조선들이 연이어 공격을 받거나 나발 블로커에 의해 차단되는 사건이 발생했습니다.",
+   "summary": "호르무즈 해협 인근에서 유조선 화재 및 해상 공격, 미군의 봉쇄 조치 등이 발생하며 원유 및 에너지 수송 경로에 직접적인 차질이 발생하고 있습니다.",
    "impact_industries": [
     "energy",
     "manufacturing",
@@ -103,304 +64,196 @@ window.LIVE_DATA = {
     "automotive": 30,
     "consumer": 20,
     "energy": 90,
-    "manufacturing": 50,
-    "chemical": 60
+    "manufacturing": 60,
+    "chemical": 50
    },
    "risk_score": 90,
    "risk_level": "high",
-   "prev_score": 80,
-   "created_at": "2026-12-07T04:19:37.901577+00:00",
+   "prev_score": 90,
+   "created_at": "2026-12-08T08:17:41.009561+00:00",
    "insight": {
-    "why_it_matters": "걸프만과 인접한 핵심 해상 교통로에서의 선박 피격은 원유 및 석유화학 제품 수송망에 직접적인 타격을 줍니다.",
-    "business_impact": "중동으로부터의 원유 및 기초유분 도입 차질 우려로 국내 에너지 및 석유화학 업계의 원가 상승 압력이 가중됩니다.",
+    "why_it_matters": "호르무즈 해협은 글로벌 에너지 수송의 핵심 요충지로, 해당 지역의 선박 피격과 군사 충돌은 원유 및 LNG 도입 비용 급등과 공급 불안을 초래합니다.",
+    "business_impact": "국내 에너지 수급 비용이 상승하고 해상 운송 리스크로 인해 화학 및 제조 부문의 원가 부담이 가중될 수 있습니다.",
     "recommended_actions": [
-     "중동 해역 통항 선박의 보안 단계 상향 조정",
-     "원유 및 석유화학 원료 재고 비축 물량 적정성 재검토",
-     "해상 운송 리스크에 따른 비상 대응 매뉴얼 가동 준비"
+     "중동 발 원유 및 LNG 수송 선박의 운항 경로 및 실시간 위치 점검",
+     "비상 대체 수송 루트 및 2~3개월분 원유 재고 수준 확인",
+     "해상 운임(SCFI) 및 중동 지정학 리스크 지표 모니터링 강화"
     ],
-    "confidence": 0.9
+    "confidence": 0.95
    }
   },
   {
    "id": "LIVE-002",
-   "lat": -25.0,
-   "lng": 135.0,
-   "title": "사우디아라비아 수도 리야드 고층 빌딩 및 인프라 피격",
-   "source": "standard.net.au / theguardian.com / freemalaysiatoday.com / houstonpublicmedia.o",
+   "lat": 27.9854,
+   "lng": 116.356,
+   "title": "엔비디아 고성능 칩 및 서버의 대만 우회 및 중국 밀거래 적발",
+   "source": "econotimes.com / en.globes.co.il",
    "sources": [
     {
-     "url": "https://www.standard.net.au/story/9404099/houthi-drone-hits-skyscraper-in-saudi-capital-riyadh/",
-     "domain": "standard.net.au"
+     "url": "https://econotimes.com/Taiwan-Prosecutors-Charge-Eight-Over-Alleged-Diversion-of-130-Servers-With-Nvidia-B300-Chips-1784444",
+     "domain": "econotimes.com"
     },
     {
-     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-     "domain": "theguardian.com"
-    },
-    {
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/houthis-strike-saudi-skyscraper-red-sea-power-plant",
-     "domain": "freemalaysiatoday.com"
-    },
-    {
-     "url": "https://www.houstonpublicmedia.org/npr/2026/12/06/g-s1-157736/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis/",
-     "domain": "houstonpublicmedia.org"
-    },
-    {
-     "url": "https://www.arabnews.com/saudi-arabia/muslim-world-league-gulf-bloc-condemn-houthi-strike-on-riyadh-tower-3015476",
-     "domain": "arabnews.com"
-    },
-    {
-     "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086",
-     "domain": "channelnewsasia.com"
-    },
-    {
-     "url": "https://punchng.com/projectile-hits-saudi-arabia-skyscraper-after-houthi-threat/",
-     "domain": "punchng.com"
+     "url": "https://en.globes.co.il/en/article-to-buy-mellanox-nvidia-made-covert-china-deal-report-1001566652",
+     "domain": "en.globes.co.il"
     }
    ],
-   "region": "사우디아라비아",
-   "category": "maritime",
-   "summary": "후티 반군의 소행으로 추정되는 드론 및 투사체 공격이 사우디아라비아 수도 리야드의 고층 빌딩과 발전소 등 인프라를 타격했습니다.",
+   "region": "대만/중국",
+   "category": "supply_chain",
+   "summary": "대만 검찰이 엔비디아 B300 칩과 서버의 불법 우회 반출 혐의로 관련자들을 기소하고, 중국 대상 밀거래 정황이 보도되었습니다.",
    "impact_industries": [
-    "energy",
-    "chemical"
+    "semiconductor",
+    "manufacturing"
    ],
    "industry_scores": {
-    "semiconductor": 10,
+    "semiconductor": 90,
     "automotive": 20,
     "consumer": 10,
-    "energy": 85,
-    "manufacturing": 30,
-    "chemical": 40
+    "energy": 10,
+    "manufacturing": 40,
+    "chemical": 10
    },
-   "risk_score": 85,
+   "risk_score": 90,
    "risk_level": "high",
-   "prev_score": 85,
-   "created_at": "2026-12-07T04:19:37.901577+00:00",
+   "prev_score": 90,
+   "created_at": "2026-12-08T08:17:41.009561+00:00",
    "insight": {
-    "why_it_matters": "중동 주요 산유국의 핵심 인프라가 직접적인 공격을 받음에 따라 에너지 공급망 안정성에 대한 우려가 커지고 있습니다.",
-    "business_impact": "중동 지역 정세 불안이 심화되면서 에너지 가격 상승 압력과 함께 현지 진출 기업의 보안 리스크가 증대됩니다.",
+    "why_it_matters": "미국의 대중국 반도체 수출 통제망을 우회하려는 불법 유통 시도가 지속됨에 따라 글로벌 반도체 공급망에 대한 규제가 더욱 강화될 가능성이 큽니다.",
+    "business_impact": "첨단 반도체 조달 과정에서 컴플라이언스 리스크가 증가하며, 국내 IT 및 반도체 장비 기업의 우회 거래 연루 여부 점검이 필요합니다.",
     "recommended_actions": [
-     "사우디아라비아 및 중동 지역 현장 임직원 안전 대책 재점검",
-     "에너지 가격 변동에 따른 원가 부담 시뮬레이션 실시",
-     "중동 지역 발주 및 물류 지연 가능성 검토"
+     "첨단 반도체 및 서버 도입 시 최종사용자(End-User) 검증 프로세스 재확인",
+     "미국의 대중국 반도체 제재 확대에 따른 공급망 영향 평가",
+     "협력 업체의 우회 수출 연루 가능성 컴플라이언스 자체 감사"
     ],
     "confidence": 0.9
    }
   },
   {
-   "id": "LIVE-001",
-   "lat": 32.0,
-   "lng": 53.0,
-   "title": "호르무즈 해협 인근 미군 F-16 오인 추락 사건",
-   "source": "10news.com / rnz.co.nz / channelnewsasia.com / arabnews.com",
+   "id": "LIVE-003",
+   "lat": 39.828175,
+   "lng": -98.5795,
+   "title": "글로벌 유통 및 소비재 기업 대상 연쇄 사이버 랜섬웨어 공격",
+   "source": "insurancebusinessmag.com / perthnow.com.au",
    "sources": [
     {
-     "url": "https://www.10news.com/us-news/military/f-16-crashed-near-strait-of-hormuz-due-to-incorrect-targeting-by-friendly-aircraft-military-says",
-     "domain": "10news.com"
+     "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/nespresso-owner-nestle-hit-by-us80-million-cyber-ransom-demand-600248.aspx",
+     "domain": "insurancebusinessmag.com"
     },
     {
-     "url": "https://www.rnz.co.nz/news/world/3062316/us-says-friendly-fire-likely-downed-f-16-near-hormuz",
-     "domain": "rnz.co.nz"
+     "url": "https://www.perthnow.com.au/news/woolworths-website-and-app-down-days-after-major-cyber-breach-c-23268987",
+     "domain": "perthnow.com.au"
     },
     {
-     "url": "https://www.channelnewsasia.com/world/american-f16-jet-brought-down-strait-hormuz-6608216",
-     "domain": "channelnewsasia.com"
-    },
-    {
-     "url": "https://www.arabnews.com/middle-east/us-military-says-f-16-went-down-near-hormuz-strait-after-incorrect-targeting-by-another-us-aircraft-3015486",
-     "domain": "arabnews.com"
+     "url": "https://www.perthnow.com.au/news/business/woolworths-shuts-down-online-shopping-as-it-investigates-further-cyber-security-incident-c-23268796",
+     "domain": "perthnow.com.au"
     }
    ],
-   "region": "이란",
-   "category": "maritime",
-   "summary": "호르무즈 해협 인근 상공에서 아군기의 오인 타격으로 미군 F-16 전투기가 추락하는 사고가 발생했습니다.",
+   "region": "호주/미국",
+   "category": "cyber",
+   "summary": "네슬레(네스프레소)와 호주 울워스 등 주요 글로벌 유통·소비재 기업들이 사이버 공격과 랜섬웨어 요구, 시스템 중단 사태를 겪었습니다.",
    "impact_industries": [
-    "energy",
-    "manufacturing"
+    "consumer"
    ],
    "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 30,
-    "consumer": 10,
-    "energy": 80,
-    "manufacturing": 40,
-    "chemical": 30
+    "semiconductor": 10,
+    "automotive": 10,
+    "consumer": 85,
+    "energy": 10,
+    "manufacturing": 30,
+    "chemical": 10
    },
-   "risk_score": 80,
+   "risk_score": 85,
    "risk_level": "high",
-   "prev_score": 80,
-   "created_at": "2026-12-07T04:19:37.901577+00:00",
+   "prev_score": 85,
+   "created_at": "2026-12-08T08:17:41.009561+00:00",
    "insight": {
-    "why_it_matters": "호르무즈 해협은 글로벌 원유 및 에너지 수송의 핵심 초입으로, 군사적 긴장 고조는 해상 운송 리스크를 직접적으로 증대시킵니다.",
-    "business_impact": "중동발 에너지 수송선 통항 불안정성이 높아져 해상 운임 및 보험료 상승, 유가 변동성 확대 가능성이 존재합니다.",
+    "why_it_matters": "연말 쇼핑 시즌을 앞두고 물류 및 온라인 쇼핑 시스템을 겨냥한 사이버 위협이 급증하여 공급망 전반의 디지털 보안 취약성이 드러났습니다.",
+    "business_impact": "소비재 및 유통 기업의 온라인 주문, 물류 데이터 처리 시스템 마비로 인한 영업 차질 및 고객 정보 유출 리스크가 확대됩니다.",
     "recommended_actions": [
-     "중동 항로를 경유하는 원유 및 원자재 운송 스케줄 점검",
-     "대체 에너지 조달 방안 및 비축유 현황 파악",
-     "해상 운송 보험료 인상 동향 모니터링"
+     "사내 물류 및 이커머스 시스템 보안 취약점 긴급 패치 및 모니터링",
+     "랜섬웨어 대응 백업 시스템 정상 작동 여부 재확인",
+     "사이버 침해 사고 발생 시 대응 매뉴얼(BCP) 점검"
     ],
     "confidence": 0.9
    }
   },
   {
    "id": "LIVE-004",
-   "lat": 28.6667,
-   "lng": 77.4333,
-   "title": "인도 화학 공장 화재 사고 발생",
-   "source": "nyoooz.com",
+   "lat": 41.0,
+   "lng": 75.0,
+   "title": "키르기스스탄의 에너지 음료 수입 6개월 금지 조치",
+   "source": "akipress.com",
    "sources": [
     {
-     "url": "https://www.nyoooz.com/noida/fire-at-greater-noida-chemical-factory-kills-worker-and-2026-12-06",
-     "domain": "nyoooz.com"
+     "url": "https://akipress.com/news:935050:Kyrgyzstan_imposes_six-month_ban_on_energy_drink_imports/",
+     "domain": "akipress.com"
     }
    ],
-   "region": "인도",
-   "category": "supply_chain",
-   "summary": "인도 우타르프라데시주 그레이터 노이다 지역의 한 화학 공장에서 화재가 발생해 인명 피해가 보고되었습니다.",
-   "impact_industries": [
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 10,
-    "automotive": 20,
-    "consumer": 20,
-    "energy": 30,
-    "manufacturing": 50,
-    "chemical": 80
-   },
-   "risk_score": 80,
-   "risk_level": "high",
-   "prev_score": 80,
-   "created_at": "2026-12-07T04:19:37.901577+00:00",
-   "insight": {
-    "why_it_matters": "인도 내 주요 제조 및 화학 거점에서 발생한 사고로, 특정 원료 및 화학제품 공급망에 단기적인 차질이 빚어질 수 있습니다.",
-    "business_impact": "해당 지역에서 생산되는 화학 원부자재의 수급 불안정 및 가격 변동 가능성이 존재합니다.",
-    "recommended_actions": [
-     "인도산 화학 원자재 의존도 높은 품목 리스트업",
-     "대체 공급선 확보 가능성 사전 검토",
-     "협력 업체의 생산 차질 여부 모니터링"
-    ],
-    "confidence": 0.85
-   }
-  },
-  {
-   "id": "LIVE-003",
-   "lat": 50.4333,
-   "lng": 30.5167,
-   "title": "영국, 러시아 위성 통신망 대상 제재 추진",
-   "source": "virginislandsnewsonline.com",
-   "sources": [
-    {
-     "url": "http://www.virginislandsnewsonline.com/en/news/uk-to-sanction-russias-answer-to-starlink-satellite-system",
-     "domain": "virginislandsnewsonline.com"
-    }
-   ],
-   "region": "우크라이나",
+   "region": "키르기스스탄",
    "category": "sanctions",
-   "summary": "영국 정부가 러시아의 스타링크 대항마 격인 위성 통신 시스템에 대한 독자 제재 절차에 착수했습니다.",
+   "summary": "키르기스스탄 정부가 에너지 음료 수입에 대해 6개월간의 한시적 금지 조치를 부과했습니다.",
    "impact_industries": [
-    "semiconductor"
+    "consumer"
    ],
    "industry_scores": {
-    "semiconductor": 40,
-    "automotive": 10,
-    "consumer": 10,
-    "energy": 20,
+    "semiconductor": 0,
+    "automotive": 0,
+    "consumer": 60,
+    "energy": 0,
     "manufacturing": 20,
     "chemical": 10
    },
-   "risk_score": 40,
+   "risk_score": 60,
    "risk_level": "medium",
-   "prev_score": 40,
-   "created_at": "2026-12-07T04:19:37.901577+00:00",
+   "prev_score": 60,
+   "created_at": "2026-12-08T08:17:41.009561+00:00",
    "insight": {
-    "why_it_matters": "대러시아 제재 범위가 우주 및 위성 통신 인프라 분야로까지 확대되며 관련 기술 공급망에 영향을 미치고 있습니다.",
-    "business_impact": "통신 장비 및 위성 부품 관련 글로벌 공급망에서 우회 제재 리스크 점검이 필요해집니다.",
+    "why_it_matters": "중앙아시아 지역 내 특정 소비재 품목에 대한 갑작스러운 수입 제한은 해당 국가로 수출하는 식음료 및 소비재 기업의 판로에 직접적인 타격을 줍니다.",
+    "business_impact": "중앙아시아 시장을 타깃으로 하는 국내 식음료 및 소비재 제조사의 수출 물량 조정 및 대체 시장 발굴이 불가피합니다.",
     "recommended_actions": [
-     "러시아 연관 통신 및 위성 관련 부품 거래처의 제재 저촉 여부 확인",
-     "글로벌 수출입 통제 규정 준수 여부 자체 감사"
+     "중앙아시아 지역 향 소비재 수출 계약 및 통관 현황 점검",
+     "규제 대상 품목 세부 요건 확인 및 대체 수출선 검토",
+     "현지 파트너사를 통한 규제 해제 시점 및 예외 조항 모니터링"
     ],
-    "confidence": 0.8
+    "confidence": 0.85
    }
   },
   {
    "id": "LIVE-005",
-   "lat": 35.0,
-   "lng": 105.0,
-   "title": "남중국해 중국의 선박 대상 물대포 발사",
-   "source": "bordermail.com.au",
+   "lat": 10.0,
+   "lng": 79.75,
+   "title": "스리랑카 해군의 불법 조업 단속 강화 및 인접 해역 통제",
+   "source": "lankanewspapers.com",
    "sources": [
     {
-     "url": "https://www.bordermail.com.au/story/9404007/china-fires-water-cannon-at-vessel-in-south-china-sea/",
-     "domain": "bordermail.com.au"
+     "url": "https://www.lankanewspapers.com/2026/12/08/sri-lanka-navy-arrests-15-indian-fishermen-for-illegal-bottom-trawling-near-delft-island",
+     "domain": "lankanewspapers.com"
     }
    ],
-   "region": "중국",
+   "region": "스리랑카",
    "category": "maritime",
-   "summary": "중국 해경이 남중국해 해역에서 특정 선박을 향해 물대포를 발사하며 영유권 갈등에 따른 해상 긴장이 고조되었습니다.",
-   "impact_industries": [
-    "manufacturing"
-   ],
+   "summary": "스리랑카 해군이 인근 해역에서 불법 저인망 어업 단속을 강화하고 외국 선박을 나포했습니다.",
+   "impact_industries": [],
    "industry_scores": {
-    "semiconductor": 30,
-    "automotive": 30,
+    "semiconductor": 0,
+    "automotive": 0,
     "consumer": 20,
-    "energy": 30,
-    "manufacturing": 40,
-    "chemical": 30
+    "energy": 10,
+    "manufacturing": 10,
+    "chemical": 0
    },
-   "risk_score": 40,
-   "risk_level": "medium",
-   "prev_score": 40,
-   "created_at": "2026-12-07T04:19:37.901577+00:00",
+   "risk_score": 20,
+   "risk_level": "low",
+   "prev_score": 20,
+   "created_at": "2026-12-08T08:17:41.009561+00:00",
    "insight": {
-    "why_it_matters": "세계 물류의 핵심 요충지인 남중국해에서의 우발적 충돌 가능성은 아시아 역내 해상 물류 전반에 위협 요인으로 작용합니다.",
-    "business_impact": "한국 기업의 대(對)아세안 및 유럽 수출입 물류비용 증가와 운송 기간 지연 우려가 있습니다.",
+    "why_it_matters": "남아시아 주요 해상 통로 인근에서의 해군 단속 및 통제 강화는 주변 해역을 지나는 화물선의 운항 환경에 영향을 미칠 수 있습니다.",
+    "business_impact": "직접적인 제조업 타격은 제한적이나, 인도양 연안 해상 물류의 우회 및 통항 지연 가능성을 점검해야 합니다.",
     "recommended_actions": [
-     "남중국해 항로를 이용하는 해상 화물 선적 스케줄 점검",
-     "대체 항로 활용 가능성 및 운송 리스크 분산 방안 검토"
+     "인도양 및 남아시아 해역 통항 선박의 안전 운항 지침 재확인",
+     "현지 항만 당국의 규제 및 단속 동향 파악"
     ],
-    "confidence": 0.85
-   }
-  },
-  {
-   "id": "LIVE-008",
-   "lat": 31.7667,
-   "lng": 35.2333,
-   "title": "요르단강 서안 지역 종교 시설 공격 및 EU의 대이스라엘 제재 검토",
-   "source": "odnako.org",
-   "sources": [
-    {
-     "url": "https://www.odnako.org/west-bank-extremist-settlers-attack-two-churches-and-a-monastery-meloni-considers-tougher-sanctions-with-the-eu/",
-     "domain": "odnako.org"
-    }
-   ],
-   "region": "이스라엘",
-   "category": "sanctions",
-   "summary": "서안 지역 내 극단주의 정착민들의 종교 시설 공격과 관련해 유럽연합(EU) 차원에서 강도 높은 제재 조치가 검토되고 있습니다.",
-   "impact_industries": [
-    "energy"
-   ],
-   "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 20,
-    "consumer": 10,
-    "energy": 40,
-    "manufacturing": 30,
-    "chemical": 30
-   },
-   "risk_score": 40,
-   "risk_level": "medium",
-   "prev_score": 40,
-   "created_at": "2026-12-07T04:19:37.901577+00:00",
-   "insight": {
-    "why_it_matters": "중동 분쟁이 서안 지구 등 인접 지역으로 확산되면서 국제사회의 제재 움직임이 다각화되고 있습니다.",
-    "business_impact": "중동 지역 지정학적 리스크 확대가 글로벌 교역 위축 및 환율·금융시장 변동성에 간접적인 영향을 미칠 수 있습니다.",
-    "recommended_actions": [
-     "이스라엘 및 인근 중동 지역 관련 프로젝트의 계약 조건 및 리스크 검토",
-     "국제 제재 확대에 따른 글로벌 공급망 파급 효과 분석"
-    ],
-    "confidence": 0.8
+    "confidence": 0.75
    }
   }
  ]
