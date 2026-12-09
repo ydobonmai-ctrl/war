@@ -1,59 +1,83 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-08T08:17:41.009561+00:00",
+ "generatedAt": "2026-12-09T07:44:03.348124+00:00",
  "window": {
   "hours": 24,
   "files": 96,
-  "until": "2026-12-08T08:15:00+00:00"
+  "until": "2026-12-09T07:45:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
  "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 489,
+  "matched_events": 503,
   "by_category": {
-   "maritime": 224,
-   "supply_chain": 45,
-   "cyber": 14,
-   "sanctions": 90,
-   "oil_commodity": 38,
-   "fx_macro": 78
+   "supply_chain": 47,
+   "fx_macro": 47,
+   "maritime": 205,
+   "sanctions": 120,
+   "oil_commodity": 52,
+   "cyber": 32
   },
   "top_places": [
    "United States",
+   "Saudi Arabia",
    "Iran",
-   "United Kingdom",
-   "India",
+   "Yemen",
    "China",
-   "United Arab Emirates",
-   "Russia",
-   "Israel"
+   "United Kingdom",
+   "Ukraine",
+   "India"
   ],
   "candidates": 30
  },
  "events": [
   {
    "id": "LIVE-001",
-   "lat": 38.8951,
-   "lng": -77.0364,
-   "title": "호르무즈 해협 및 중동 해상 물류 차질과 유조선 공격",
-   "source": "newcastleherald.com.au / asiaone.com / seekingalpha.com",
+   "lat": 15.3547,
+   "lng": 44.2067,
+   "title": "예멘 후티 반군의 사우디 리야드 랜드마크 및 에너지 시설 공격",
+   "source": "bignewsnetwork.com / thepeninsulaqatar.com / latintimes.com / northerndailyleade",
    "sources": [
     {
-     "url": "https://www.newcastleherald.com.au/story/9404926/iran-says-four-oil-tankers-on-fire-in-strait-of-hormuz/",
-     "domain": "newcastleherald.com.au"
+     "url": "http://www.bignewsnetwork.com/news/279491608/yemen-houthis-threaten-attack-on-kingdom-centre-in-riyadh",
+     "domain": "bignewsnetwork.com"
     },
     {
-     "url": "https://www.asiaone.com/asia/us-military-hits-tanker-trying-evade-its-blockade-iranian-ports",
-     "domain": "asiaone.com"
+     "url": "http://thepeninsulaqatar.com/article/09/12/2026/houthi-projectile-strikes-riyadh-tower-leaving-13-injured",
+     "domain": "thepeninsulaqatar.com"
     },
     {
-     "url": "https://seekingalpha.com/news/4680173-crude-oil-falls-for-third-straight-session-as-resilient-supply-outweighs-attacks-on-shipping",
-     "domain": "seekingalpha.com"
+     "url": "https://www.latintimes.com/houthis-claim-128-saudi-strikes-yemen-602422",
+     "domain": "latintimes.com"
+    },
+    {
+     "url": "https://www.northerndailyleader.com.au/story/9406167/saudi-kingdom-tower-damaged-in-houthi-missile-strike/",
+     "domain": "northerndailyleader.com.au"
+    },
+    {
+     "url": "https://www.wishtv.com/news/international/saudi-arabias-kingdom-tower-damaged-in-suspected-houthi-attack/",
+     "domain": "wishtv.com"
+    },
+    {
+     "url": "https://www.zerohedge.com/geopolitical/saudis-sound-alert-houthis-target-iconic-kingdom-tower-riyadh",
+     "domain": "zerohedge.com"
+    },
+    {
+     "url": "https://www.standardmedia.co.ke/world/article/2001563916/houthis-threaten-riyadh-landmark-after-deadly-strike",
+     "domain": "standardmedia.co.ke"
+    },
+    {
+     "url": "http://thepeninsulaqatar.com/article/08/12/2026/saudi-energy-ministry-operations-suspended-at-khamis-mushaits-al-ahliya-after-houthi-attack",
+     "domain": "thepeninsulaqatar.com"
+    },
+    {
+     "url": "https://www.military.com/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas",
+     "domain": "military.com"
     }
    ],
-   "region": "중동",
+   "region": "사우디아라비아 및 예멘",
    "category": "maritime",
-   "summary": "호르무즈 해협 인근에서 유조선 화재 및 해상 공격, 미군의 봉쇄 조치 등이 발생하며 원유 및 에너지 수송 경로에 직접적인 차질이 발생하고 있습니다.",
+   "summary": "예멘 후티 반군의 공습으로 사우디아라비아 리야드의 킹덤 타워 및 에너지 시설이 피격되어 걸프 지역 에너지 및 해상 물류 인프라 리스크가 고조됨.",
    "impact_industries": [
     "energy",
     "manufacturing",
@@ -62,95 +86,92 @@ window.LIVE_DATA = {
    "industry_scores": {
     "semiconductor": 20,
     "automotive": 30,
-    "consumer": 20,
+    "consumer": 25,
     "energy": 90,
-    "manufacturing": 60,
-    "chemical": 50
+    "manufacturing": 40,
+    "chemical": 60
    },
    "risk_score": 90,
    "risk_level": "high",
    "prev_score": 90,
-   "created_at": "2026-12-08T08:17:41.009561+00:00",
+   "created_at": "2026-12-09T07:44:03.348124+00:00",
    "insight": {
-    "why_it_matters": "호르무즈 해협은 글로벌 에너지 수송의 핵심 요충지로, 해당 지역의 선박 피격과 군사 충돌은 원유 및 LNG 도입 비용 급등과 공급 불안을 초래합니다.",
-    "business_impact": "국내 에너지 수급 비용이 상승하고 해상 운송 리스크로 인해 화학 및 제조 부문의 원가 부담이 가중될 수 있습니다.",
+    "why_it_matters": "중동 지역의 지정학적 긴장이 고조되면서 걸프 해역 및 주변국의 에너지 시설과 물류망 안전이 위협받고 있으며, 이는 원유 수급 및 관련 화학 공급망에 직간접적 충격을 줄 수 있음.",
+    "business_impact": "중동산 원유 및 석유화학 원자재 수급 불안정성 확대, 해상 운송 경로 우회 검토 필요성 증가.",
     "recommended_actions": [
-     "중동 발 원유 및 LNG 수송 선박의 운항 경로 및 실시간 위치 점검",
-     "비상 대체 수송 루트 및 2~3개월분 원유 재고 수준 확인",
-     "해상 운임(SCFI) 및 중동 지정학 리스크 지표 모니터링 강화"
+     "중동 발 원유 및 석유화학 제품 수송 선박의 운항 경로 모니터링",
+     "대체 원유 도입선 확보 가능성 검토",
+     "사우디 진출 자산 및 임직원 안전 대책 재점검"
     ],
     "confidence": 0.95
    }
   },
   {
-   "id": "LIVE-002",
-   "lat": 27.9854,
-   "lng": 116.356,
-   "title": "엔비디아 고성능 칩 및 서버의 대만 우회 및 중국 밀거래 적발",
-   "source": "econotimes.com / en.globes.co.il",
+   "id": "LIVE-004",
+   "lat": 24.0,
+   "lng": 121.0,
+   "title": "미국 당국의 엔비디아 칩 우회 유출 관련 중국계 임원 기소",
+   "source": "ghanamma.com",
    "sources": [
     {
-     "url": "https://econotimes.com/Taiwan-Prosecutors-Charge-Eight-Over-Alleged-Diversion-of-130-Servers-With-Nvidia-B300-Chips-1784444",
-     "domain": "econotimes.com"
-    },
-    {
-     "url": "https://en.globes.co.il/en/article-to-buy-mellanox-nvidia-made-covert-china-deal-report-1001566652",
-     "domain": "en.globes.co.il"
+     "url": "https://www.ghanamma.com/2026/12/09/us-charges-chinese-executive-in-nvidia-chip-diversion-case/",
+     "domain": "ghanamma.com"
     }
    ],
-   "region": "대만/중국",
+   "region": "대만 및 미국",
    "category": "supply_chain",
-   "summary": "대만 검찰이 엔비디아 B300 칩과 서버의 불법 우회 반출 혐의로 관련자들을 기소하고, 중국 대상 밀거래 정황이 보도되었습니다.",
+   "summary": "미국 법무부가 엔비디아 반도체 칩의 불법 우회 유출 혐의로 중국계 경영진을 기소하며 첨단 기술 공급망 통제를 강화함.",
    "impact_industries": [
     "semiconductor",
+    "automotive",
     "manufacturing"
    ],
    "industry_scores": {
     "semiconductor": 90,
-    "automotive": 20,
-    "consumer": 10,
+    "automotive": 40,
+    "consumer": 20,
     "energy": 10,
-    "manufacturing": 40,
+    "manufacturing": 50,
     "chemical": 10
    },
    "risk_score": 90,
    "risk_level": "high",
    "prev_score": 90,
-   "created_at": "2026-12-08T08:17:41.009561+00:00",
+   "created_at": "2026-12-09T07:44:03.348124+00:00",
    "insight": {
-    "why_it_matters": "미국의 대중국 반도체 수출 통제망을 우회하려는 불법 유통 시도가 지속됨에 따라 글로벌 반도체 공급망에 대한 규제가 더욱 강화될 가능성이 큽니다.",
-    "business_impact": "첨단 반도체 조달 과정에서 컴플라이언스 리스크가 증가하며, 국내 IT 및 반도체 장비 기업의 우회 거래 연루 여부 점검이 필요합니다.",
+    "why_it_matters": "미·중 간 반도체 수출 통제 및 우회 수출 단속이 엄격해짐에 따라 글로벌 반도체 및 첨단 제조 공급망 전반의 규제 준수 압박이 심화됨.",
+    "business_impact": "첨단 반도체 조달 과정에서의 규제 리스크 증가 및 물류 지연 가능성",
     "recommended_actions": [
-     "첨단 반도체 및 서버 도입 시 최종사용자(End-User) 검증 프로세스 재확인",
-     "미국의 대중국 반도체 제재 확대에 따른 공급망 영향 평가",
-     "협력 업체의 우회 수출 연루 가능성 컴플라이언스 자체 감사"
+     "첨단 반도체 및 관련 부품의 조달 경로 투명성 검증",
+     "미국의 대중국 수출 통제 규정 개정 사항 모니터링",
+     "사내 수출입 통제 컴플라이언스 시스템 점검"
     ],
-    "confidence": 0.9
+    "confidence": 0.85
    }
   },
   {
-   "id": "LIVE-003",
-   "lat": 39.828175,
-   "lng": -98.5795,
-   "title": "글로벌 유통 및 소비재 기업 대상 연쇄 사이버 랜섬웨어 공격",
-   "source": "insurancebusinessmag.com / perthnow.com.au",
+   "id": "LIVE-002",
+   "lat": -33.8833,
+   "lng": 151.217,
+   "title": "호주 대형 유통망 대상 연쇄 사이버 공격으로 인한 온라인 서비스 중단",
+   "source": "zerohedge.com / itwire.com / dailymail.com",
    "sources": [
     {
-     "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/nespresso-owner-nestle-hit-by-us80-million-cyber-ransom-demand-600248.aspx",
-     "domain": "insurancebusinessmag.com"
+     "url": "https://www.zerohedge.com/technology/australias-biggest-grocer-goes-dark-online-after-second-hack-four-days",
+     "domain": "zerohedge.com"
     },
     {
-     "url": "https://www.perthnow.com.au/news/woolworths-website-and-app-down-days-after-major-cyber-breach-c-23268987",
-     "domain": "perthnow.com.au"
+     "url": "https://itwire.com/business-it-news/security/woolworths-switches-off-online-shopping-in-australia-and-new-zealand-as-its-cyber-crisis-spreads",
+     "domain": "itwire.com"
     },
     {
-     "url": "https://www.perthnow.com.au/news/business/woolworths-shuts-down-online-shopping-as-it-investigates-further-cyber-security-incident-c-23268796",
-     "domain": "perthnow.com.au"
+     "url": "https://www.dailymail.com/news/article-16355579/Australians-warned-government-three-things-cyber-attacks-strike.html",
+     "domain": "dailymail.com"
     }
    ],
-   "region": "호주/미국",
+   "region": "호주 및 뉴질랜드",
    "category": "cyber",
-   "summary": "네슬레(네스프레소)와 호주 울워스 등 주요 글로벌 유통·소비재 기업들이 사이버 공격과 랜섬웨어 요구, 시스템 중단 사태를 겪었습니다.",
+   "summary": "호주 최대 유통업체들이 잇따른 사이버 공격으로 인해 온라인 쇼핑 시스템을 차단하고 운영에 차질을 빚음.",
    "impact_industries": [
     "consumer"
    ],
@@ -159,101 +180,78 @@ window.LIVE_DATA = {
     "automotive": 10,
     "consumer": 85,
     "energy": 10,
-    "manufacturing": 30,
+    "manufacturing": 20,
     "chemical": 10
    },
    "risk_score": 85,
    "risk_level": "high",
    "prev_score": 85,
-   "created_at": "2026-12-08T08:17:41.009561+00:00",
+   "created_at": "2026-12-09T07:44:03.348124+00:00",
    "insight": {
-    "why_it_matters": "연말 쇼핑 시즌을 앞두고 물류 및 온라인 쇼핑 시스템을 겨냥한 사이버 위협이 급증하여 공급망 전반의 디지털 보안 취약성이 드러났습니다.",
-    "business_impact": "소비재 및 유통 기업의 온라인 주문, 물류 데이터 처리 시스템 마비로 인한 영업 차질 및 고객 정보 유출 리스크가 확대됩니다.",
+    "why_it_matters": "소비재 및 유통망을 겨냥한 대규모 사이버 공격이 공급망의 디지털 취약성을 드러내며, 현지 영업망 및 물류 유통에 직접적인 타격을 입힘.",
+    "business_impact": "오세아니아 지역 소비재 수출 기업의 현지 유통 및 판매 차질 발생",
     "recommended_actions": [
-     "사내 물류 및 이커머스 시스템 보안 취약점 긴급 패치 및 모니터링",
-     "랜섬웨어 대응 백업 시스템 정상 작동 여부 재확인",
-     "사이버 침해 사고 발생 시 대응 매뉴얼(BCP) 점검"
+     "오세아니아 파트너사 및 바이어의 IT 시스템 보안 상태 확인",
+     "소비재 수출 물량의 물류 및 배송 지연 가능성 대비",
+     "사이버 보안 사고 발생 시 대응 매뉴얼 점검"
     ],
     "confidence": 0.9
    }
   },
   {
-   "id": "LIVE-004",
-   "lat": 41.0,
-   "lng": 75.0,
-   "title": "키르기스스탄의 에너지 음료 수입 6개월 금지 조치",
-   "source": "akipress.com",
+   "id": "LIVE-003",
+   "lat": 32.0,
+   "lng": 53.0,
+   "title": "미국의 대이란 추가 제재 단행 및 국제 유가 변동성 확대",
+   "source": "asiaone.com:443 / punchng.com / iranherald.com / wandtv.com",
    "sources": [
     {
-     "url": "https://akipress.com/news:935050:Kyrgyzstan_imposes_six-month_ban_on_energy_drink_imports/",
-     "domain": "akipress.com"
+     "url": "https://www.asiaone.com:443/money/oil-edges-lower-us-crude-and-fuel-inventories-rise",
+     "domain": "asiaone.com:443"
+    },
+    {
+     "url": "https://punchng.com/crude-falls-below-90-petrol-prices-remain-high/",
+     "domain": "punchng.com"
+    },
+    {
+     "url": "http://www.iranherald.com/news/279491197/us-imposes-new-iran-related-sanctions",
+     "domain": "iranherald.com"
+    },
+    {
+     "url": "https://www.wandtv.com/2026/12/08/us-sanctions-shipping-network-over-iranian-oil-treasury-says/",
+     "domain": "wandtv.com"
     }
    ],
-   "region": "키르기스스탄",
+   "region": "이란 및 미국",
    "category": "sanctions",
-   "summary": "키르기스스탄 정부가 에너지 음료 수입에 대해 6개월간의 한시적 금지 조치를 부과했습니다.",
+   "summary": "미국 재무부가 이란 관련 해운 네트워크 및 기관을 상대로 신규 제재를 단행한 가운데, 국제 유가와 재고량 변동이 이어지고 있음.",
    "impact_industries": [
-    "consumer"
+    "consumer",
+    "energy",
+    "manufacturing",
+    "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 0,
-    "automotive": 0,
-    "consumer": 60,
-    "energy": 0,
-    "manufacturing": 20,
-    "chemical": 10
+    "semiconductor": 20,
+    "automotive": 30,
+    "consumer": 40,
+    "energy": 85,
+    "manufacturing": 60,
+    "chemical": 75
    },
-   "risk_score": 60,
-   "risk_level": "medium",
-   "prev_score": 60,
-   "created_at": "2026-12-08T08:17:41.009561+00:00",
+   "risk_score": 85,
+   "risk_level": "high",
+   "prev_score": 85,
+   "created_at": "2026-12-09T07:44:03.348124+00:00",
    "insight": {
-    "why_it_matters": "중앙아시아 지역 내 특정 소비재 품목에 대한 갑작스러운 수입 제한은 해당 국가로 수출하는 식음료 및 소비재 기업의 판로에 직접적인 타격을 줍니다.",
-    "business_impact": "중앙아시아 시장을 타깃으로 하는 국내 식음료 및 소비재 제조사의 수출 물량 조정 및 대체 시장 발굴이 불가피합니다.",
+    "why_it_matters": "이란 관련 해운 및 원유 공급망에 대한 제재 강화는 글로벌 에너지 가격 변동성을 높이고, 원유 및 기초화학 원료를 사용하는 제조·화학 기업의 비용 압박을 가중시킴.",
+    "business_impact": "에너지 및 석유화학 원자재 비용 상승 압력, 대이란 제재 관련 컴플라이언스 리스크 준수 필요성 증대",
     "recommended_actions": [
-     "중앙아시아 지역 향 소비재 수출 계약 및 통관 현황 점검",
-     "규제 대상 품목 세부 요건 확인 및 대체 수출선 검토",
-     "현지 파트너사를 통한 규제 해제 시점 및 예외 조항 모니터링"
+     "원유 및 화학 원료 조달 단가 변동 모니터링",
+     "해운사 및 거래처의 대이란 제재 저촉 여부 컴플라이언스 점검",
+     "에너지 비용 상승에 따른 원가 절감 방안 강구"
     ],
-    "confidence": 0.85
-   }
-  },
-  {
-   "id": "LIVE-005",
-   "lat": 10.0,
-   "lng": 79.75,
-   "title": "스리랑카 해군의 불법 조업 단속 강화 및 인접 해역 통제",
-   "source": "lankanewspapers.com",
-   "sources": [
-    {
-     "url": "https://www.lankanewspapers.com/2026/12/08/sri-lanka-navy-arrests-15-indian-fishermen-for-illegal-bottom-trawling-near-delft-island",
-     "domain": "lankanewspapers.com"
-    }
-   ],
-   "region": "스리랑카",
-   "category": "maritime",
-   "summary": "스리랑카 해군이 인근 해역에서 불법 저인망 어업 단속을 강화하고 외국 선박을 나포했습니다.",
-   "impact_industries": [],
-   "industry_scores": {
-    "semiconductor": 0,
-    "automotive": 0,
-    "consumer": 20,
-    "energy": 10,
-    "manufacturing": 10,
-    "chemical": 0
-   },
-   "risk_score": 20,
-   "risk_level": "low",
-   "prev_score": 20,
-   "created_at": "2026-12-08T08:17:41.009561+00:00",
-   "insight": {
-    "why_it_matters": "남아시아 주요 해상 통로 인근에서의 해군 단속 및 통제 강화는 주변 해역을 지나는 화물선의 운항 환경에 영향을 미칠 수 있습니다.",
-    "business_impact": "직접적인 제조업 타격은 제한적이나, 인도양 연안 해상 물류의 우회 및 통항 지연 가능성을 점검해야 합니다.",
-    "recommended_actions": [
-     "인도양 및 남아시아 해역 통항 선박의 안전 운항 지침 재확인",
-     "현지 항만 당국의 규제 및 단속 동향 파악"
-    ],
-    "confidence": 0.75
+    "confidence": 0.9
    }
   }
  ]
