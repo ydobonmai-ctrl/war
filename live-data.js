@@ -1,32 +1,32 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-13T10:03:03.884715+00:00",
+ "generatedAt": "2026-12-14T10:50:59.712525+00:00",
  "window": {
   "hours": 24,
   "files": 96,
-  "until": "2026-12-13T10:00:00+00:00"
+  "until": "2026-12-14T11:00:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
- "model": "gemini-2.5-flash-lite",
+ "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 291,
+  "matched_events": 376,
   "by_category": {
-   "oil_commodity": 18,
-   "maritime": 114,
-   "cyber": 33,
-   "supply_chain": 88,
-   "sanctions": 31,
-   "fx_macro": 7
+   "sanctions": 73,
+   "cyber": 65,
+   "maritime": 102,
+   "fx_macro": 12,
+   "oil_commodity": 47,
+   "supply_chain": 77
   },
   "top_places": [
-   "Yemen",
-   "United States",
-   "Saudi Arabia",
-   "Serbia",
-   "China",
-   "Israel",
+   "Russia",
    "Iran",
-   "United Kingdom"
+   "India",
+   "Yemen",
+   "United Kingdom",
+   "United States",
+   "Ukraine",
+   "Israel"
   ],
   "candidates": 30
  },
@@ -35,389 +35,359 @@ window.LIVE_DATA = {
    "id": "LIVE-002",
    "lat": 26.1799,
    "lng": 56.2477,
-   "title": "호르무즈 해협 유조선 피격 및 폭발 사고",
-   "source": "moneycontrol.com / siasat.com / dawn.com / gulfnews.com",
+   "title": "오만 인근 해상 유조선 피격 및 호르무즈 해협 긴장 고조",
+   "source": "gulfnews.com / shipandbunker.com",
    "sources": [
     {
-     "url": "https://www.moneycontrol.com/news/india/two-strikes-21-days-apart-oil-tanker-carrying-19-indians-hit-again-in-strait-of-hormuz-all-safe-14102605.html",
-     "domain": "moneycontrol.com"
-    },
-    {
-     "url": "https://www.siasat.com/tanker-carrying-19-indians-targeted-in-strait-of-hormuz-3599633/",
-     "domain": "siasat.com"
-    },
-    {
-     "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz",
-     "domain": "dawn.com"
-    },
-    {
-     "url": "https://gulfnews.com/uae/uae-residents-update-houthi-missiles-at-riyadh-tanker-hit-near-hormuz-and-eu-gcc-talks-1.500781503",
+     "url": "https://gulfnews.com/world/mena/unknown-projectile-strikes-tanker-near-oman-as-hormuz-tensions-persist-1.500782692",
      "domain": "gulfnews.com"
+    },
+    {
+     "url": "https://shipandbunker.com/news/world/410250-tanker-hit-off-the-coast-of-oman",
+     "domain": "shipandbunker.com"
     }
    ],
-   "region": "호르무즈 해협",
+   "region": "오만",
    "category": "maritime",
-   "summary": "호르무즈 해협 인근에서 유조선이 두 차례 공격받았으며, 한 건에서는 2백만 배럴의 원유를 실은 슈퍼탱커가 폭발했습니다. 피격된 유조선에는 인도 국적 선원들이 탑승하고 있었으나 모두 안전한 것으로 알려졌습니다.",
+   "summary": "오만 해역 인근에서 정체불명의 발사체가 유조선을 타격했으며, 호르무즈 해협 주변의 지정학적 긴장이 지속되고 있습니다.",
    "impact_industries": [
-    "energy"
+    "consumer",
+    "energy",
+    "manufacturing",
+    "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 5,
-    "automotive": 10,
-    "consumer": 15,
+    "semiconductor": 20,
+    "automotive": 30,
+    "consumer": 40,
     "energy": 90,
-    "manufacturing": 20,
-    "chemical": 10
+    "manufacturing": 70,
+    "chemical": 80
    },
    "risk_score": 90,
    "risk_level": "high",
    "prev_score": 90,
-   "created_at": "2026-12-13T10:03:03.884715+00:00",
+   "created_at": "2026-12-14T10:50:59.712525+00:00",
    "insight": {
-    "why_it_matters": "호르무즈 해협은 전 세계 원유 수송의 주요 경로이므로, 이 지역에서의 사건은 국제 유가 및 에너지 공급망에 즉각적인 영향을 미칩니다.",
-    "business_impact": "국제 유가 상승 및 에너지 공급 불안정으로 이어질 수 있으며, 해상 운송 비용 증가 및 보험료 인상 가능성이 있습니다.",
+    "why_it_matters": "중동 해상 물류 요충지에서의 선박 피격은 에너지 및 원자재 운송 항로에 직접적인 위협이 되어 원유 및 석유화학 원료 가격 변동성을 확대합니다.",
+    "business_impact": "중동발 에너지 및 화학 원료 수급의 불확실성이 커지고 해상 운송 보험료 및 운임 상승 압력이 가중됩니다.",
     "recommended_actions": [
-     "국제 유가 및 에너지 시장 동향 주시",
-     "해상 운송 경로 및 비용 변동성 모니터링",
-     "비상 시 에너지 비축분 활용 계획 검토"
+     "중동 노선 해상 화물 및 유조선 운항 상황 실시간 추적",
+     "석유화학 원자재 및 에너지 조달 다변화 검토",
+     "해상 운송 보험료 인상 분에 따른 물류비용 점검"
     ],
     "confidence": 0.9
    }
   },
   {
-   "id": "LIVE-001",
-   "lat": 47.5,
-   "lng": 19.0833,
-   "title": "세르비아 폭발물 공장 폭발 사고",
-   "source": "wach.com / yourlocalguardian.co.uk / pajhwok.com / newstalkzb.co.nz",
+   "id": "LIVE-003",
+   "lat": 37.4536,
+   "lng": 126.732,
+   "title": "삼성전자, 보안 우려로 칩 생산 시설 내 스마트 안경 반입 금지",
+   "source": "koreatimes.co.kr",
    "sources": [
     {
-     "url": "https://wach.com/news/nation-world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1770",
-     "domain": "wach.com"
-    },
-    {
-     "url": "https://www.yourlocalguardian.co.uk/news/national/26813433.deadly-blasts-level-serbian-explosives-factory/",
-     "domain": "yourlocalguardian.co.uk"
-    },
-    {
-     "url": "https://pajhwok.com/2026/12/13/11-killed-over-1700-injured-in-serbia-explosives-plant-blasts/",
-     "domain": "pajhwok.com"
-    },
-    {
-     "url": "https://www.newstalkzb.co.nz/news/world/serbia-declares-three-days-of-mourning-after-11-killed-in-prva-iskra-factory-explosions/",
-     "domain": "newstalkzb.co.nz"
+     "url": "https://www.koreatimes.co.kr/business/companies/20261214/samsung-bans-smart-glasses-at-chip-facilities-over-security-concerns",
+     "domain": "koreatimes.co.kr"
     }
    ],
-   "region": "세르비아",
+   "region": "대한민국",
    "category": "supply_chain",
-   "summary": "세르비아의 한 폭발물 공장에서 대규모 폭발이 발생하여 최소 11명이 사망하고 1700명 이상이 부상당했습니다. 이 사고로 공장이 완전히 파괴되었습니다.",
+   "summary": "삼성전자가 보안 유출 방지를 위해 반도체 제조 및 생산 시설 내 스마트 안경 반입을 전면 금지했습니다.",
    "impact_industries": [
+    "semiconductor",
+    "manufacturing"
+   ],
+   "industry_scores": {
+    "semiconductor": 90,
+    "automotive": 20,
+    "consumer": 10,
+    "energy": 10,
+    "manufacturing": 60,
+    "chemical": 20
+   },
+   "risk_score": 90,
+   "risk_level": "high",
+   "prev_score": 90,
+   "created_at": "2026-12-14T10:50:59.712525+00:00",
+   "insight": {
+    "why_it_matters": "첨단 제조 공정에서의 보안 강화 조치는 기술 유출 방지를 위한 필수 절차이나, 현장 엔지니어의 원격 협업 및 스마트 기기 활용 프로세스에 영향을 줍니다.",
+    "business_impact": "보안 규정 강화로 인해 반도체 및 첨단 제조 공장 내외부의 커뮤니케이션 및 유지보수 절차가 일부 조정될 수 있습니다.",
+    "recommended_actions": [
+     "사내 첨단 제조 시설 보안 규정 및 웨어러블 기기 반입 지침 재확인",
+     "공장 내 보안 솔루션 및 출입 통제 절차 점검",
+     "협력사의 보안 준수 여부 모니터링"
+    ],
+    "confidence": 0.95
+   }
+  },
+  {
+   "id": "LIVE-005",
+   "lat": 54.0,
+   "lng": -4.0,
+   "title": "영국의 대러시아 제재 강화 및 에너지 부문 사이버 공격 배후 지목",
+   "source": "en.apa.az / theguardian.com / news.az / moneycontrol.com",
+   "sources": [
+    {
+     "url": "https://en.apa.az/europe/uk-imposes-sanctions-on-russias-federal-security-service-542048",
+     "domain": "en.apa.az"
+    },
+    {
+     "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+     "domain": "theguardian.com"
+    },
+    {
+     "url": "https://news.az/news/russia-was-behind-cyber-attack-on-uk-energy-sector-burnham-says",
+     "domain": "news.az"
+    },
+    {
+     "url": "https://www.moneycontrol.com/world/uk-almost-certain-russia-behind-cyberattack-on-energy-sector-says-burnham-article-14103241.html",
+     "domain": "moneycontrol.com"
+    }
+   ],
+   "region": "영국",
+   "category": "sanctions",
+   "summary": "영국 정부가 러시아 연방보안국을 상대로 제재를 부과하고, 러시아가 자국 에너지 부문 주요 사이버 공격의 배후라고 공식 비판했습니다.",
+   "impact_industries": [
+    "energy",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 10,
-    "automotive": 20,
-    "consumer": 15,
-    "energy": 5,
-    "manufacturing": 70,
-    "chemical": 80
+    "semiconductor": 20,
+    "automotive": 30,
+    "consumer": 20,
+    "energy": 80,
+    "manufacturing": 50,
+    "chemical": 40
    },
    "risk_score": 80,
    "risk_level": "high",
-   "prev_score": 90,
-   "created_at": "2026-12-13T10:03:03.884715+00:00",
+   "prev_score": 80,
+   "created_at": "2026-12-14T10:50:59.712525+00:00",
    "insight": {
-    "why_it_matters": "폭발물 제조 시설의 파괴는 관련 산업의 생산 능력에 직접적인 영향을 미치며, 원자재 공급망에도 차질을 줄 수 있습니다.",
-    "business_impact": "폭발물 및 관련 화학 물질 공급에 차질이 발생할 수 있으며, 해당 지역의 산업 생산성에도 부정적인 영향을 미칠 수 있습니다.",
+    "why_it_matters": "지정학적 갈등과 대러시아 제재의 심화는 글로벌 에너지 시장의 불안정성을 높이고 사이버 보안 위협을 고조시킵니다.",
+    "business_impact": "유럽 시장을 겨냥한 사이버 보안 규제가 강화될 수 있으며, 에너지 가격 변동에 따른 제조 원가 압박이 발생할 수 있습니다.",
     "recommended_actions": [
-     "폭발물 및 관련 화학 물질 공급망 현황 점검",
-     "대체 공급처 확보 방안 검토",
-     "세르비아 지역 내 원자재 수급 상황 모니터링"
-    ],
-    "confidence": 0.8
-   }
-  },
-  {
-   "id": "LIVE-003",
-   "lat": 15.3547,
-   "lng": 44.2067,
-   "title": "예멘 후티 반군의 사우디아라비아 및 예멘 해안 지역 공격",
-   "source": "siasat.com / dailytimes.com.pk / eurasiareview.com / middleeasteye.net / english",
-   "sources": [
-    {
-     "url": "https://www.siasat.com/houthi-drone-targeting-riyadh-intercepted-by-saudi-air-defences-3599877/",
-     "domain": "siasat.com"
-    },
-    {
-     "url": "https://dailytimes.com.pk/1595264/four-killed-in-houthi-attack-on-aden-coast-guard-headquarters/",
-     "domain": "dailytimes.com.pk"
-    },
-    {
-     "url": "https://www.eurasiareview.com/13122026-yemens-army-says-houthis-attack-coast-guard-headquarters-in-aden-with-3-drones/",
-     "domain": "eurasiareview.com"
-    },
-    {
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline",
-     "domain": "middleeasteye.net"
-    },
-    {
-     "url": "https://english.globalarabnetwork.com/2026/12/12/violent-explosions-rock-aden-following-houthi-strike/",
-     "domain": "english.globalarabnetwork.com"
-    }
-   ],
-   "region": "예멘, 사우디아라비아",
-   "category": "maritime",
-   "summary": "예멘의 후티 반군이 사우디아라비아의 리야드와 제다항, 그리고 예멘 아덴의 해안 경비대 본부를 드론과 미사일로 공격했습니다. 이 공격으로 아덴에서는 격렬한 폭발이 발생했습니다.",
-   "impact_industries": [
-    "energy"
-   ],
-   "industry_scores": {
-    "semiconductor": 5,
-    "automotive": 10,
-    "consumer": 10,
-    "energy": 60,
-    "manufacturing": 15,
-    "chemical": 5
-   },
-   "risk_score": 60,
-   "risk_level": "medium",
-   "prev_score": 60,
-   "created_at": "2026-12-13T10:03:03.884715+00:00",
-   "insight": {
-    "why_it_matters": "사우디아라비아의 주요 항구와 석유 시설에 대한 공격은 중동 지역의 지정학적 긴장을 고조시키고 에너지 공급에 영향을 줄 수 있습니다.",
-    "business_impact": "중동 지역의 지정학적 리스크 증가로 인한 원유 가격 변동성 확대 및 공급망 불안정 가능성이 있습니다.",
-    "recommended_actions": [
-     "중동 지역 지정학적 리스크 및 유가 변동성 모니터링",
-     "사우디아라비아 및 주변국 관련 공급망 리스크 평가",
-     "해상 운송 경로 안전성 재확인"
+     "유럽 지역 진출 기업의 사이버 보안 인프라 방어태세 점검",
+     "대러 제재 품목 관련 컴플라이언스 재확인",
+     "에너지 가격 변동성에 따른 비용 시뮬레이션"
     ],
     "confidence": 0.85
    }
   },
   {
-   "id": "LIVE-008",
-   "lat": 17.3753,
-   "lng": 78.4744,
-   "title": "인도 AI 반도체 시장 진출",
-   "source": "cambodiantimes.com",
+   "id": "LIVE-001",
+   "lat": 20.0,
+   "lng": 77.0,
+   "title": "마이크로소프트 클라우드 서비스 장애로 인한 글로벌 항공 및 기업 IT 마비",
+   "source": "freemalaysiatoday.com / siasat.com / dailymail.com / theguardian.com / news.az /",
    "sources": [
     {
-     "url": "http://www.cambodiantimes.com/news/279499384/dr-kanishk-agrawal-launches-path-in-ai-as-founder-and-ceo-enters-india-ai-semiconductor-space",
-     "domain": "cambodiantimes.com"
-    }
-   ],
-   "region": "인도",
-   "category": "supply_chain",
-   "summary": "닥터 카니쉬크 아그라왈이 AI 반도체 분야에 창업가이자 CEO로 진출하며 인도 AI 반도체 시장에 새로운 바람을 예고했습니다.",
-   "impact_industries": [
-    "semiconductor"
-   ],
-   "industry_scores": {
-    "semiconductor": 60,
-    "automotive": 20,
-    "consumer": 10,
-    "energy": 0,
-    "manufacturing": 10,
-    "chemical": 0
-   },
-   "risk_score": 60,
-   "risk_level": "medium",
-   "prev_score": 60,
-   "created_at": "2026-12-13T10:03:03.884715+00:00",
-   "insight": {
-    "why_it_matters": "인도의 AI 반도체 시장 진출은 글로벌 반도체 공급망의 다변화 가능성을 시사하며, 향후 기술 개발 및 시장 경쟁 구도에 영향을 미칠 수 있습니다.",
-    "business_impact": "새로운 반도체 기술 및 솔루션의 등장으로 경쟁 환경 변화 가능성이 있으며, 장기적으로 공급망 안정화에 기여할 수 있습니다.",
-    "recommended_actions": [
-     "인도 AI 반도체 시장 동향 및 기술 개발 현황 파악",
-     "잠재적 파트너십 또는 공급망 협력 기회 모색",
-     "글로벌 반도체 시장 경쟁 구도 변화 주시"
-    ],
-    "confidence": 0.6
-   }
-  },
-  {
-   "id": "LIVE-004",
-   "lat": -34.2333,
-   "lng": 140.567,
-   "title": "호주 및 영국 등에서의 사이버 공격 심화",
-   "source": "macleayargus.com.au / dailymail.com / stawelltimes.com.au / timesofmalta.com",
-   "sources": [
-    {
-     "url": "https://www.macleayargus.com.au/story/9407950/fears-cyberattacks-here-to-stay-as-hacks-deepen/",
-     "domain": "macleayargus.com.au"
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/indigo-cancels-flights-amid-microsoft-services-outage",
+     "domain": "freemalaysiatoday.com"
     },
     {
-     "url": "https://www.dailymail.com/news/article-16365383/microsoft-brad-smith-australia-cyber-nightmare-albanese-g20.html",
+     "url": "https://www.siasat.com/azure-outage-services-restored-residual-impact-being-fixed-3600670/",
+     "domain": "siasat.com"
+    },
+    {
+     "url": "https://www.dailymail.com/news/article-16367687/New-Look-suspends-online-orders-website-hit-cyber-attack-just-days-Christmas.html",
      "domain": "dailymail.com"
     },
     {
-     "url": "https://www.stawelltimes.com.au/fears-cyberattacks-here-to-stay-as-hacks-deepen-2026-12-13",
-     "domain": "stawelltimes.com.au"
+     "url": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+     "domain": "theguardian.com"
     },
     {
-     "url": "https://timesofmalta.com/article/uk-nuclear-agency-says-cyber-security-incident-contained.1138508",
-     "domain": "timesofmalta.com"
+     "url": "https://news.az/news/russia-was-behind-cyber-attack-on-uk-energy-sector-burnham-says",
+     "domain": "news.az"
+    },
+    {
+     "url": "https://www.outlookindia.com/national/breaking-news-india-world-live-updates-g20-summit-microsoft-azure-outage-indigo-flight-cancellations-bengal-coal-mine-explosion-up-punjab-election-2027-dec-14",
+     "domain": "outlookindia.com"
+    },
+    {
+     "url": "https://www.mid-day.com/news/india-news/article/indigo-flight-disruptions-more-than-280-flights-cancelled-after-global-microsoft-service-outage-23663939",
+     "domain": "mid-day.com"
+    },
+    {
+     "url": "https://www.business-standard.com/industry/aviation/indigo-cancels-over-270-flights-amid-microsoft-outage-all-you-need-to-know-126121400202_1.html",
+     "domain": "business-standard.com"
+    },
+    {
+     "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+     "domain": "cnbc.com"
+    },
+    {
+     "url": "https://www.businesstoday.in/markets/stocks/story/indigo-shares-in-focus-after-airline-cancels-269-flights-amid-microsoft-outage-details-572988-2026-12-14",
+     "domain": "businesstoday.in"
     }
    ],
-   "region": "호주, 영국",
+   "region": "글로벌",
    "category": "cyber",
-   "summary": "호주에서는 사이버 공격이 심화되고 있으며, 마이크로소프트의 고위 임원이 이에 대한 우려를 표했습니다. 영국 원자력 기관 또한 사이버 보안 사고를 겪었으나 통제된 것으로 알려졌습니다.",
+   "summary": "마이크로소프트 서비스 장애와 사이버 공격 연계 정황으로 인해 인도 인디고 항공의 대규모 결항 및 영국 뉴룩의 온라인 주문 중단 등 글로벌 기업들의 운영 차질이 발생했습니다.",
    "impact_industries": [
     "semiconductor",
+    "automotive",
     "consumer",
+    "energy",
     "manufacturing"
    ],
    "industry_scores": {
     "semiconductor": 40,
-    "automotive": 30,
-    "consumer": 50,
-    "energy": 20,
-    "manufacturing": 40,
+    "automotive": 50,
+    "consumer": 70,
+    "energy": 60,
+    "manufacturing": 50,
     "chemical": 30
    },
-   "risk_score": 50,
-   "risk_level": "medium",
-   "prev_score": 50,
-   "created_at": "2026-12-13T10:03:03.884715+00:00",
+   "risk_score": 70,
+   "risk_level": "high",
+   "prev_score": 70,
+   "created_at": "2026-12-14T10:50:59.712525+00:00",
    "insight": {
-    "why_it_matters": "주요 국가의 인프라 및 기업을 대상으로 한 사이버 공격 증가는 데이터 유출, 운영 중단, 지적 재산권 침해 등 심각한 비즈니스 영향을 초래할 수 있습니다.",
-    "business_impact": "데이터 유출, 시스템 마비, 생산 중단, 고객 신뢰도 하락 등의 위험이 있으며, 복구 및 보안 강화에 상당한 비용이 소요될 수 있습니다.",
+    "why_it_matters": "클라우드 인프라 장애는 물류, 유통, 항공 등 전 산업의 실시간 운영 시스템에 즉각적인 마비 효과를 초래하므로 공급망 가시성 확보에 치명적입니다.",
+    "business_impact": "글로벌 물류 및 항공편 차질로 인해 부품 및 완제품 배송 지연 가능성이 높으며, 소비재 기업의 온라인 판매 및 고객 서비스에 일시적 타격이 예상됩니다.",
     "recommended_actions": [
-     "기업 내부 사이버 보안 시스템 점검 및 강화",
-     "최신 사이버 위협 동향 및 취약점 정보 업데이트",
-     "데이터 백업 및 복구 계획 재확인"
+     "사내 및 협력사의 클라우드 서비스 종속성 점검",
+     "핵심 물류 시스템의 이중화 및 백업 체계 확인",
+     "글로벌 운송 파트너사의 IT 시스템 장애 여부 모니터링"
     ],
-    "confidence": 0.75
+    "confidence": 0.85
+   }
+  },
+  {
+   "id": "LIVE-004",
+   "lat": 44.8186,
+   "lng": 20.4681,
+   "title": "세르비아 폭발물 공장 대형 폭발 사고 발생",
+   "source": "winnipegfreepress.com / khaama.com",
+   "sources": [
+    {
+     "url": "https://www.winnipegfreepress.com/world/2026/12/14/serbia-grapples-with-aftermath-of-massive-explosives-factory-blast-that-killed-14-people",
+     "domain": "winnipegfreepress.com"
+    },
+    {
+     "url": "https://www.khaama.com/serbia-factory-explosions-kill-14-injure-1700/",
+     "domain": "khaama.com"
+    }
+   ],
+   "region": "세르비아",
+   "category": "supply_chain",
+   "summary": "세르비아의 대규모 폭발물 및 관련 제조 공장에서 대형 폭발 사고가 발생하여 인명 피해와 함께 공장 가동에 차질이 빚어졌습니다.",
+   "impact_industries": [
+    "energy",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 10,
+    "automotive": 30,
+    "consumer": 10,
+    "energy": 40,
+    "manufacturing": 60,
+    "chemical": 70
+   },
+   "risk_score": 70,
+   "risk_level": "high",
+   "prev_score": 80,
+   "created_at": "2026-12-14T10:50:59.712525+00:00",
+   "insight": {
+    "why_it_matters": "특수 제조 공장의 사고는 특정 산업용 소재 및 화학 물질의 글로벌 공급망에 국지적인 병목 현상을 유발할 수 있습니다.",
+    "business_impact": "유럽발 연관 제조 소재의 수급 불안정 가능성이 있으며, 대체 공급처 확보가 필요할 수 있습니다.",
+    "recommended_actions": [
+     "유럽 지역 제조 부품 및 화학 소재 공급망 리스크 점검",
+     "대체 공급선 리스트 최신화",
+     "재고 수준 적정성 검토"
+    ],
+    "confidence": 0.8
    }
   },
   {
    "id": "LIVE-006",
-   "lat": 31.5497,
-   "lng": 74.3436,
-   "title": "파키스탄 밀 무역 규제 완화 및 이란 에너지 부족 관련 갈등",
-   "source": "tribune.com.pk / peakoil.com",
+   "lat": 24.7863,
+   "lng": 67.133,
+   "title": "파키스탄 카라치 플라스틱 공장 대형 화재 발생",
+   "source": "arynews.tv",
    "sources": [
     {
-     "url": "https://tribune.com.pk/story/2645300/lhc-strikes-down-curbs-on-inter-provincial-wheat-trade",
-     "domain": "tribune.com.pk"
-    },
-    {
-     "url": "https://peakoil.com/publicpolicy/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts",
-     "domain": "peakoil.com"
+     "url": "https://arynews.tv/two-dead-as-fire-erupts-at-plastic-factory-in-korangi-karachi",
+     "domain": "arynews.tv"
     }
    ],
-   "region": "파키스탄, 이란",
-   "category": "oil_commodity",
-   "summary": "파키스탄에서는 주 간 밀 무역에 대한 규제가 완화되었습니다. 이란은 에너지 부족 및 정전에 대한 미국의 비난에 반박하며 대응하고 있습니다.",
+   "region": "파키스탄",
+   "category": "supply_chain",
+   "summary": "파키스탄 신드주 카라치의 플라스틱 제조 공장에서 화재가 발생하여 인명 피해와 함께 생산 시설 소실이 발생했습니다.",
    "impact_industries": [
-    "energy"
+    "consumer",
+    "manufacturing",
+    "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 5,
-    "automotive": 5,
-    "consumer": 20,
-    "energy": 50,
-    "manufacturing": 10,
-    "chemical": 10
+    "semiconductor": 10,
+    "automotive": 30,
+    "consumer": 40,
+    "energy": 20,
+    "manufacturing": 50,
+    "chemical": 70
    },
-   "risk_score": 50,
-   "risk_level": "medium",
-   "prev_score": 50,
-   "created_at": "2026-12-13T10:03:03.884715+00:00",
+   "risk_score": 70,
+   "risk_level": "high",
+   "prev_score": 70,
+   "created_at": "2026-12-14T10:50:59.712525+00:00",
    "insight": {
-    "why_it_matters": "식량 및 에너지 공급 관련 규제 완화 또는 갈등은 해당 상품의 가격 및 가용성에 영향을 미치며, 관련 산업의 비용 구조에 변화를 줄 수 있습니다.",
-    "business_impact": "곡물 및 에너지 가격 변동성 증가, 공급망 불안정 가능성이 있으며, 관련 기업의 원가 부담이 가중될 수 있습니다.",
+    "why_it_matters": "개별 공장의 화재 사고이나, 지역 내 플라스틱 및 포장재 원부자재 수급에 단기적인 차질을 줄 수 있습니다.",
+    "business_impact": "특정 지역의 플라스틱 가공 및 포장 관련 원부자재 조달 단가에 미미한 영향이 있을 수 있습니다.",
     "recommended_actions": [
-     "곡물 및 에너지 시장 가격 및 수급 동향 모니터링",
-     "이란 및 파키스탄 관련 원자재 공급망 리스크 평가",
-     "에너지 효율성 증대 및 대체 에너지원 확보 방안 검토"
+     "포장재 및 플라스틱 부품 조달처 다변화 여부 확인",
+     "사내외 제조 시설 화재 예방 및 안전 점검 실시"
     ],
-    "confidence": 0.65
+    "confidence": 0.8
    }
   },
   {
    "id": "LIVE-007",
-   "lat": 3.16667,
-   "lng": 101.7,
-   "title": "말레이시아 쿠알라룸푸르 육류 가공 공장 폐쇄",
-   "source": "thestar.com.my",
+   "lat": 8.0,
+   "lng": -2.0,
+   "title": "가나 고무 수출 금지 조치 및 할당제 전환 논란",
+   "source": "ghanamma.com",
    "sources": [
     {
-     "url": "https://www.thestar.com.my/news/nation/2026/12/13/environment-dept-shuts-down-chicken-processing-plant-in-kl",
-     "domain": "thestar.com.my"
+     "url": "https://www.ghanamma.com/2026/12/14/traders-challenge-basis-for-rubber-export-ban-push-for-quota-system/",
+     "domain": "ghanamma.com"
     }
    ],
-   "region": "쿠알라룸푸르, 말레이시아",
-   "category": "supply_chain",
-   "summary": "말레이시아 환경부가 쿠알라룸푸르에서 육류 가공 공장을 폐쇄했습니다.",
+   "region": "가나",
+   "category": "sanctions",
+   "summary": "가나의 트레이더들이 고무 수출 금지 조치에 반발하며 할당제 도입을 촉구하고 나섰습니다.",
    "impact_industries": [
-    "consumer"
+    "automotive",
+    "consumer",
+    "manufacturing",
+    "chemical"
    ],
    "industry_scores": {
     "semiconductor": 0,
-    "automotive": 0,
+    "automotive": 60,
     "consumer": 40,
-    "energy": 0,
-    "manufacturing": 30,
-    "chemical": 10
+    "energy": 10,
+    "manufacturing": 50,
+    "chemical": 70
    },
-   "risk_score": 40,
-   "risk_level": "medium",
-   "prev_score": 40,
-   "created_at": "2026-12-13T10:03:03.884715+00:00",
+   "risk_score": 70,
+   "risk_level": "high",
+   "prev_score": 70,
+   "created_at": "2026-12-14T10:50:59.712525+00:00",
    "insight": {
-    "why_it_matters": "식품 가공 공장의 폐쇄는 해당 제품의 공급망에 직접적인 영향을 미치며, 소비자 물가 및 가용성에 영향을 줄 수 있습니다.",
-    "business_impact": "육류 제품 공급 차질 및 가격 상승 가능성이 있으며, 관련 유통 및 소매업체에도 영향을 미칠 수 있습니다.",
+    "why_it_matters": "천연고무 등 핵심 원자재의 수출 통제 및 규제 변화는 자동차 타이어 및 관련 고무 제품 제조사의 원가 및 수급에 직결됩니다.",
+    "business_impact": "천연고무 원료 수급 지연 및 가격 상승 압력이 발생하여 자동차 부품 및 소비재 제조 원가에 부담을 줍니다.",
     "recommended_actions": [
-     "말레이시아 육류 공급망 현황 점검",
-     "대체 육류 공급처 확보 방안 검토",
-     "소비재 가격 변동성 모니터링"
+     "천연고무 및 관련 원부자재 재고 현황 파악",
+     "아프리카 외 대체 산지(동남아 등) 공급망 계약 조건 점검",
+     "원가 상승에 따른 가격 전가 가능성 검토"
     ],
-    "confidence": 0.7
-   }
-  },
-  {
-   "id": "LIVE-005",
-   "lat": 7.0,
-   "lng": 81.0,
-   "title": "스리랑카 항공사 세금 미납 및 영국-아르헨티나 제재 갈등",
-   "source": "sundaytimes.lk / en.mercopress.com",
-   "sources": [
-    {
-     "url": "https://www.sundaytimes.lk/261213/business-times/airlines-face-litigation-in-unpaid-sri-lankan-airport-taxes-666439.html",
-     "domain": "sundaytimes.lk"
-    },
-    {
-     "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions",
-     "domain": "en.mercopress.com"
-    }
-   ],
-   "region": "스리랑카, 영국, 아르헨티나",
-   "category": "sanctions",
-   "summary": "스리랑카 공항 당국이 항공사들의 미납된 세금 문제로 소송을 제기했습니다. 한편, 영국은 포클랜드 석유 제재와 관련하여 아르헨티나에 대한 보복 계획을 세우고 있습니다.",
-   "impact_industries": [],
-   "industry_scores": {
-    "semiconductor": 5,
-    "automotive": 10,
-    "consumer": 10,
-    "energy": 20,
-    "manufacturing": 15,
-    "chemical": 5
-   },
-   "risk_score": 20,
-   "risk_level": "low",
-   "prev_score": 20,
-   "created_at": "2026-12-13T10:03:03.884715+00:00",
-   "insight": {
-    "why_it_matters": "국가 간의 제재 및 무역 분쟁은 해당 국가와의 교역에 영향을 미치며, 관련 산업의 공급망 및 시장 접근성에 불확실성을 야기합니다.",
-    "business_impact": "무역 제한, 통관 지연, 투자 위축 등의 영향을 받을 수 있으며, 관련 기업의 수익성에 부정적인 영향을 미칠 수 있습니다.",
-    "recommended_actions": [
-     "영국, 아르헨티나, 스리랑카 관련 무역 규제 및 제재 동향 모니터링",
-     "해당 국가와의 거래 및 투자 리스크 재평가",
-     "대체 시장 또는 공급처 확보 방안 검토"
-    ],
-    "confidence": 0.7
+    "confidence": 0.75
    }
   }
  ]
