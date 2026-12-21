@@ -1,169 +1,77 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-20T01:58:53.349663+00:00",
+ "generatedAt": "2026-12-21T02:17:48.529830+00:00",
  "window": {
   "hours": 24,
-  "files": 93,
-  "until": "2026-12-20T02:00:00+00:00"
+  "files": 95,
+  "until": "2026-12-21T02:15:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
  "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 358,
+  "matched_events": 274,
   "by_category": {
-   "fx_macro": 41,
-   "maritime": 146,
-   "cyber": 9,
-   "supply_chain": 48,
-   "oil_commodity": 15,
-   "sanctions": 99
+   "cyber": 22,
+   "supply_chain": 30,
+   "maritime": 125,
+   "oil_commodity": 18,
+   "sanctions": 43,
+   "fx_macro": 36
   },
   "top_places": [
-   "United States",
    "Saudi Arabia",
-   "Russia",
-   "Romania",
+   "United States",
+   "China",
    "Yemen",
    "Iran",
-   "China",
-   "Nigeria"
+   "Romania",
+   "Russia",
+   "India"
   ],
   "candidates": 30
  },
  "events": [
   {
-   "id": "LIVE-001",
-   "lat": 55.7522,
-   "lng": 37.6156,
-   "title": "흑해 및 호르무즈 해협 상선·유조선 연쇄 공격과 해상 물류 차질",
-   "source": "ksevradio.com / ghanamma.com / news.az / econotimes.com / nypost.com / idrw.org ",
+   "id": "LIVE-002",
+   "lat": 35.0,
+   "lng": 105.0,
+   "title": "미국의 대중국 반도체 및 AI 칩 수출 통제 강화와 블랙리스트 확대",
+   "source": "wwmt.com / businesstimes.com.sg / bostonherald.com / chicagotribune.com / cnbc.c",
    "sources": [
     {
-     "url": "https://ksevradio.com/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea/",
-     "domain": "ksevradio.com"
+     "url": "https://wwmt.com/news/nation-world/not-the-whole-truth-scott-raises-alarm-over-lutnicks-china-chip-testimony",
+     "domain": "wwmt.com"
     },
     {
-     "url": "https://www.ghanamma.com/2026/12/20/eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters/",
-     "domain": "ghanamma.com"
+     "url": "https://www.businesstimes.com.sg/international/global/us-blacklists-megaspeeds-indonesian-unit-and-46-others-amid-nvidia-chip-crackdown",
+     "domain": "businesstimes.com.sg"
     },
     {
-     "url": "https://news.az/news/romania-s-president-accuses-russia-of-black-sea-drone-strikes-on-ships",
-     "domain": "news.az"
+     "url": "https://www.bostonherald.com/2026/12/20/chips-export-control-bill-on-the-move/",
+     "domain": "bostonherald.com"
     },
     {
-     "url": "https://econotimes.com/Romanian-President-Blames-Russia-for-Strikes-on-Three-Ships-in-Romanian-Waters-1788151",
-     "domain": "econotimes.com"
+     "url": "https://www.chicagotribune.com/2026/12/20/congress-tighten-ai-export-controls/",
+     "domain": "chicagotribune.com"
     },
     {
-     "url": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/",
-     "domain": "nypost.com"
-    },
-    {
-     "url": "https://idrw.org/all-15-indian-nationals-safe-shipping-minister-on-oil-tanker-attack-in-strait-of-hormuz/",
-     "domain": "idrw.org"
-    },
-    {
-     "url": "https://canadianinquirer.net/2026/12/19/dmw-confirms-no-filipino-seafarers-aboard-tanker-attacked-in-arabian-gulf/",
-     "domain": "canadianinquirer.net"
-    },
-    {
-     "url": "https://www.timesofearth.com/2026/12/19/eight-nations-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin/",
-     "domain": "timesofearth.com"
-    },
-    {
-     "url": "https://www.independent.co.uk/news/world/middle-east/iran-oil-tankers-strikes-hormuz-war-b3105440.html",
-     "domain": "independent.co.uk"
-    },
-    {
-     "url": "https://www.qatar-tribune.com/article/270487/latest-news/qatar-condemns-continued-houthi-attacks-on-saudi-arabia",
-     "domain": "qatar-tribune.com"
-    },
-    {
-     "url": "https://www.al-monitor.com/originals/2026/12/iran-touts-ai-drone-upgrade-it-renews-threats-over-strait-hormuz",
-     "domain": "al-monitor.com"
-    },
-    {
-     "url": "https://www.arabtimesonline.com/news/iran-war-disrupts-gulf-shipping-as-200-attacks-target-commercial-vessels/",
-     "domain": "arabtimesonline.com"
-    },
-    {
-     "url": "https://www.eurasiareview.com/19122026-eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb/",
-     "domain": "eurasiareview.com"
+     "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+     "domain": "cnbc.com"
     }
    ],
-   "region": "중동 및 흑해",
-   "category": "maritime",
-   "summary": "흑해 루마니아 영해 내 상선에 대한 러시아의 드론 공격과 호르무즈 해협·아라비아만 인근 유조선 및 상선 대상 공격이 지속되면서 글로벌 해상 물류와 에너지 수송망에 큰 차질이 발생하고 있습니다.",
-   "impact_industries": [
-    "automotive",
-    "energy",
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 40,
-    "consumer": 30,
-    "energy": 95,
-    "manufacturing": 50,
-    "chemical": 60
-   },
-   "risk_score": 95,
-   "risk_level": "high",
-   "prev_score": 95,
-   "created_at": "2026-12-20T01:58:53.349663+00:00",
-   "insight": {
-    "why_it_matters": "호르무즈 해협과 흑해는 원유 및 주요 화물이 지나는 핵심 해상 초입으로, 해당 지역의 연쇄 공격은 에너지 수급 불안과 해상 운임 상승을 직접적으로 유발합니다.",
-    "business_impact": "에너지 원자재 수입 비용 증가 및 국내외 제조·화학 기업의 원가 부담 심화, 대체 항로 이용에 따른 운송 지연이 발생할 수 있습니다.",
-    "recommended_actions": [
-     "중동 및 흑해 항로 경유 선박의 실시간 위치 및 안전 상태 확인",
-     "에너지 및 원자재 수급선 다변화 검토",
-     "해상 운임 변동성에 따른 물류비 예산 재점검",
-     "비상 상황 발생 시 대체 운송 경로 플랜 가동 준비"
-    ],
-    "confidence": 0.9
-   }
-  },
-  {
-   "id": "LIVE-003",
-   "lat": 24.0,
-   "lng": 121.0,
-   "title": "미국의 대만 및 중국 기업 대상 신규 기술 블랙리스트 지정 및 조사",
-   "source": "english.aawsat.com / arabnews.com / thenews.com.pk / businessghana.com / busines",
-   "sources": [
-    {
-     "url": "https://english.aawsat.com/technology/5354628-taiwan-investigate-companies-named-new-us-tech-blacklist",
-     "domain": "english.aawsat.com"
-    },
-    {
-     "url": "https://www.arabnews.com/world/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist-3017073",
-     "domain": "arabnews.com"
-    },
-    {
-     "url": "https://www.thenews.com.pk/latest/1428288-taiwan-launches-probe-into-local-firms-blacklisted-by-us-over-ai-chip-diversion",
-     "domain": "thenews.com.pk"
-    },
-    {
-     "url": "http://www.businessghana.com/site/news/technology/361774/Nvidia%E2%80%99s-board-told-to-testify-publicly-about-chip-smuggling-next-year",
-     "domain": "businessghana.com"
-    },
-    {
-     "url": "https://www.business-standard.com/world-news/us-targets-megaspeed-affiliates-in-fresh-crackdown-on-nvidia-chip-exports-126121900121_1.html",
-     "domain": "business-standard.com"
-    }
-   ],
-   "region": "대만 및 중국",
+   "region": "중국/미국",
    "category": "sanctions",
-   "summary": "미국이 AI 칩 우회 수출 및 통제 위반과 관련하여 대만과 중국 내 관련 기업들을 신규 기술 블랙리스트에 올리고, 대만 당국이 이에 대한 자체 조사에 착수했습니다.",
+   "summary": "미국 의회와 정부가 중국을 겨냥한 첨단 AI 칩 및 반도체 수출 통제 법안 추진과 기업 제재를 강화하면서 글로벌 반도체 공급망 재편 압력이 가중되고 있습니다.",
    "impact_industries": [
     "semiconductor",
     "automotive",
+    "consumer",
     "manufacturing"
    ],
    "industry_scores": {
     "semiconductor": 95,
     "automotive": 50,
-    "consumer": 30,
+    "consumer": 40,
     "energy": 10,
     "manufacturing": 60,
     "chemical": 20
@@ -171,89 +79,120 @@ window.LIVE_DATA = {
    "risk_score": 95,
    "risk_level": "high",
    "prev_score": 95,
-   "created_at": "2026-12-20T01:58:53.349663+00:00",
+   "created_at": "2026-12-21T02:17:48.529830+00:00",
    "insight": {
-    "why_it_matters": "반도체 공급망 전반에 대한 미국의 규제와 현지 조사는 글로벌 IT·제조업체의 부품 조달 및 컴플라이언스 리스크를 급격히 높입니다.",
-    "business_impact": "반도체 및 관련 첨단 부품의 공급망 불확실성이 증대되며, 우회 수출 연루 기업과 거래하는 경우 제재 리스크에 노출될 수 있습니다.",
+    "why_it_matters": "첨단 반도체 및 관련 장비의 대중국 수출 제한은 글로벌 IT 및 전장 부품 공급망에 직접적인 연쇄 타격을 주며 국내 기업의 부품 조달 전략에 영향을 미칩니다.",
+    "business_impact": "중국 내 생산 거점을 둔 국내 반도체 및 관련 제조업체들의 규제 준수 비용이 증가하고 부품 수급의 불확실성이 커질 수 있습니다.",
     "recommended_actions": [
-     "협력업체 및 밸류체인 내 신규 미국 블랙리스트 포함 여부 검증",
-     "반도체 및 AI 칩 조달 다변화 방안 마련",
-     "수출입 통제 컴플라이언스 기준 준수 여부 재점검"
-    ],
-    "confidence": 0.9
-   }
-  },
-  {
-   "id": "LIVE-002",
-   "lat": 39.828175,
-   "lng": -98.5795,
-   "title": "칠레 로스 브론세스 구리 광산 환경 문제로 인한 조업 정지",
-   "source": "wsau.com / cedarnews.net",
-   "sources": [
-    {
-     "url": "https://wsau.com/2026/12/19/chile-orders-suspension-of-anglo-americans-los-bronces-copper-mine-over-environmental-damage/",
-     "domain": "wsau.com"
-    },
-    {
-     "url": "https://cedarnews.net/newstasks/1307660/anglo-american-copper-mine-chile-ordered-suspend/",
-     "domain": "cedarnews.net"
-    }
-   ],
-   "region": "칠레",
-   "category": "oil_commodity",
-   "summary": "칠레 당국이 환경 파괴 문제를 이유로 앵글로 아메리칸의 로스 브론세스 구리 광산에 대한 조업 중단 명령을 내렸습니다.",
-   "impact_industries": [
-    "semiconductor",
-    "automotive",
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 40,
-    "automotive": 60,
-    "consumer": 20,
-    "energy": 30,
-    "manufacturing": 80,
-    "chemical": 50
-   },
-   "risk_score": 80,
-   "risk_level": "high",
-   "prev_score": 80,
-   "created_at": "2026-12-20T01:58:53.349663+00:00",
-   "insight": {
-    "why_it_matters": "구리는 제조업, 자동차, 전기·전자 산업의 필수 기초 원자재로, 주요 광산의 가동 중단은 원자재 가격 상승과 공급 부족 우려로 직결됩니다.",
-    "business_impact": "구리 및 관련 비철금속 가격 변동성이 확대되어 제조 부문의 원가 상승 압력이 커질 수 있습니다.",
-    "recommended_actions": [
-     "현재 구리 재고 수준 및 공급선 안정성 점검",
-     "주요 원자재 가격 추이 모니터링 강화",
-     "장기 공급 계약 물량 확보 여부 확인"
+     "미국의 대중국 반도체 및 AI 칩 수출 통제 규제 법안 내용 분석",
+     "대중국 의존도가 높은 핵심 부품 및 장비의 공급망 다변화 검토",
+     "글로벌 규제 준수(Compliance) 전담 조직을 통한 리스크 점검 강화"
     ],
     "confidence": 0.85
    }
   },
   {
-   "id": "LIVE-004",
+   "id": "LIVE-001",
    "lat": 32.0,
    "lng": 53.0,
-   "title": "이란산 원유 및 쿠바 정권 대상 미국의 추가 제재 압박 강화",
-   "source": "news.az / gulfnews.com / foxnews.com",
+   "title": "중동 호르무즈 해협 및 주요 항구·선박 공격으로 인한 해상 물류 및 에너지 공급 리스크 고조",
+   "source": "gulfnews.com / businesstimes.com.sg / oilprice.com / arabnews.com / news.az / bi",
    "sources": [
     {
-     "url": "https://news.az/news/us-expands-pressure-on-buyers-and-intermediaries-of-iranian-oil",
-     "domain": "news.az"
-    },
-    {
-     "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
+     "url": "https://gulfnews.com/uae/uae-residents-update-regional-tensions-hormuz-shipping-and-flight-updates-1.500790636",
      "domain": "gulfnews.com"
     },
     {
-     "url": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
-     "domain": "foxnews.com"
+     "url": "https://www.businesstimes.com.sg/international/two-tankers-hit-iraq-attacks-mideast-ships-intensify",
+     "domain": "businesstimes.com.sg"
+    },
+    {
+     "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
+     "domain": "oilprice.com"
+    },
+    {
+     "url": "https://www.arabnews.com/saudi-arabia/pier-at-jazan-port-attacked-by-houthis-coalition-3017215",
+     "domain": "arabnews.com"
+    },
+    {
+     "url": "https://news.az/news/what-does-the-reported-houthi-attack-on-jeddah-mean-for-regional-energy-security",
+     "domain": "news.az"
+    },
+    {
+     "url": "http://www.bignewsnetwork.com/news/279515309/oil-tanker-attacked-by-unidentified-drone-in-iraqi-waters",
+     "domain": "bignewsnetwork.com"
+    },
+    {
+     "url": "https://peakoil.com/publicpolicy/saudi-gas-facility-hit-as-escalating-houthi-attacks-threaten-gulf-energy-trade",
+     "domain": "peakoil.com"
+    },
+    {
+     "url": "https://english.aawsat.com/arab-world/5354933-drone-hits-oil-tanker-iraq",
+     "domain": "english.aawsat.com"
+    },
+    {
+     "url": "https://drudge.com/news/296221/iran-hits-eight-oil-tankers-one-day",
+     "domain": "drudge.com"
+    },
+    {
+     "url": "https://www.arabtimesonline.com/news/drone-targets-oil-tanker-in-iraqi-waters-debris-hits-another-vessel/",
+     "domain": "arabtimesonline.com"
     }
    ],
-   "region": "이란 및 쿠바",
-   "category": "sanctions",
-   "summary": "미국 행정부가 이란산 원유 구매자와 중개상에 대한 압박을 확대하고, 쿠바 정권을 겨냥한 새로운 라운드의 제재를 추진하고 있습니다.",
+   "region": "중동",
+   "category": "maritime",
+   "summary": "호르무즈 해협 지역의 긴장 고조와 유조선 및 사우디 항만·가스 시설을 겨냥한 드론·무장 공격이 잇따르며 중동발 에너지 수송과 해상 물류의 불확실성이 커지고 있습니다.",
+   "impact_industries": [
+    "energy",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 20,
+    "automotive": 30,
+    "consumer": 25,
+    "energy": 90,
+    "manufacturing": 60,
+    "chemical": 70
+   },
+   "risk_score": 90,
+   "risk_level": "high",
+   "prev_score": 90,
+   "created_at": "2026-12-21T02:17:48.529830+00:00",
+   "insight": {
+    "why_it_matters": "중동 지역의 해상 물류 및 에너지 인프라 타격은 원유 및 가스 수급 차질로 이어져 글로벌 에너지 가격 상승과 제조업 원가 압박을 초래할 수 있습니다.",
+    "business_impact": "국내 에너지 수급 비용이 상승하고 해상 운송 경로 변경이나 보험료 할증으로 인해 물류비 부담이 가중될 우려가 있습니다.",
+    "recommended_actions": [
+     "중동 경유 해상 운송 노선의 실시간 보안 및 운항 현황 점검",
+     "원유 및 석유화학 원료의 대체 조달선 및 비축량 확보 계획 검토",
+     "해상 화물 운송 계약의 보험 조건 및 운임 변동 리스크 모니터링"
+    ],
+    "confidence": 0.85
+   }
+  },
+  {
+   "id": "LIVE-003",
+   "lat": 32.0,
+   "lng": 53.0,
+   "title": "이란의 에너지 부족 및 대내외 제재 대응에 따른 정부 업무 제한·휴무 실시",
+   "source": "inquisitr.com / aol.com / cbsnews.com",
+   "sources": [
+    {
+     "url": "https://www.inquisitr.com/iran-shuts-government-offices-gas-shortage/",
+     "domain": "inquisitr.com"
+    },
+    {
+     "url": "https://www.aol.com/articles/iran-orders-one-day-government-140905000.html",
+     "domain": "aol.com"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
+     "domain": "cbsnews.com"
+    }
+   ],
+   "region": "이란",
+   "category": "supply_chain",
+   "summary": "이란이 가스 부족과 미국의 제재 여파로 인해 정부 기관 폐쇄 및 비상 운영 조치를 단행하며 현지 경제 및 산업 활동이 제한되고 있습니다.",
    "impact_industries": [
     "energy",
     "manufacturing",
@@ -261,8 +200,8 @@ window.LIVE_DATA = {
    ],
    "industry_scores": {
     "semiconductor": 10,
-    "automotive": 30,
-    "consumer": 20,
+    "automotive": 20,
+    "consumer": 15,
     "energy": 70,
     "manufacturing": 40,
     "chemical": 50
@@ -270,57 +209,57 @@ window.LIVE_DATA = {
    "risk_score": 70,
    "risk_level": "high",
    "prev_score": 70,
-   "created_at": "2026-12-20T01:58:53.349663+00:00",
+   "created_at": "2026-12-21T02:17:48.529830+00:00",
    "insight": {
-    "why_it_matters": "미국의 대이란·대쿠바 제재 강화는 글로벌 에너지 시장과 연관된 간접적 무역 금융 및 물류 경로에 영향을 미칠 수 있습니다.",
-    "business_impact": "중동 지역 원유 수급 경로 및 연관 금융 거래 시 세컨더리 제재 리스크가 높아질 수 있습니다.",
+    "why_it_matters": "이란 내 에너지 및 행정 인프라의 마비는 현지 진출 기업의 운영 차질과 중동 지역 경제 불안정성 확대로 이어질 수 있습니다.",
+    "business_impact": "이란 인근 지역과 연계된 자원 공급망 및 현지 영업 활동에 일시적인 차질이 발생할 수 있습니다.",
     "recommended_actions": [
-     "중동 지역 거래처의 지배구조 및 제재 대상 연관성 확인",
-     "에너지 관련 계약서 내 제재 대응 조항 검토",
-     "글로벌 제재 동향 모니터링 체계 유지"
+     "이란 및 인근 중동 지역 진출 기업의 현지 법인 운영 상황 파악",
+     "현지 행정 마비에 따른 물류 통관 및 서류 처리 지연 가능성 대비"
     ],
     "confidence": 0.8
    }
   },
   {
-   "id": "LIVE-005",
-   "lat": 1.34167,
-   "lng": 103.964,
-   "title": "말레이시아 은행권, 사이버 위협 증가로 인한 임시 거래 한도 설정",
-   "source": "straitstimes.com",
+   "id": "LIVE-004",
+   "lat": 5.55,
+   "lng": -0.216667,
+   "title": "가나 MTN 통신망 장애 발생에 따른 정치적 후폭풍 및 통신 인프라 리스크",
+   "source": "ghanamma.com",
    "sources": [
     {
-     "url": "https://www.straitstimes.com/asia/se-asia/malaysian-banks-impose-temporary-3100-transaction-limit-amid-rising-cyber-threats",
-     "domain": "straitstimes.com"
+     "url": "https://www.ghanamma.com/2026/12/21/mtn-ghana-outage-triggers-political-fallout-45/",
+     "domain": "ghanamma.com"
+    },
+    {
+     "url": "https://www.ghanamma.com/2026/12/21/mtn-ghana-outage-triggers-political-fallout-44/",
+     "domain": "ghanamma.com"
     }
    ],
-   "region": "말레이시아",
+   "region": "가나",
    "category": "cyber",
-   "summary": "말레이시아 은행들이 증가하는 사이버 위협에 대응하기 위해 일시적인 거래 한도를 설정하며 금융 보안 조치를 강화했습니다.",
-   "impact_industries": [
-    "consumer"
-   ],
+   "summary": "가나에서 대규모 통신 장애가 발생하여 정치적 파장이 일어나는 등 현지 디지털 인프라의 안정성에 경고등이 켜졌습니다.",
+   "impact_industries": [],
    "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 20,
-    "consumer": 40,
-    "energy": 20,
-    "manufacturing": 30,
+    "semiconductor": 5,
+    "automotive": 10,
+    "consumer": 30,
+    "energy": 10,
+    "manufacturing": 20,
     "chemical": 10
    },
-   "risk_score": 40,
-   "risk_level": "medium",
-   "prev_score": 40,
-   "created_at": "2026-12-20T01:58:53.349663+00:00",
+   "risk_score": 30,
+   "risk_level": "low",
+   "prev_score": 30,
+   "created_at": "2026-12-21T02:17:48.529830+00:00",
    "insight": {
-    "why_it_matters": "동남아 지역 금융망의 보안 조치 강화는 해당 지역에 진출한 국내 기업의 자금 이체 및 결제 프로세스에 지연을 초래할 수 있습니다.",
-    "business_impact": "말레이시아 현지 법인의 자금 송금 및 대금 결제 과정에서 일시적 지연이나 한도 제한으로 인한 유동성 관리 차질 발생 가능성이 있습니다.",
+    "why_it_matters": "아프리카 지역의 통신 및 네트워크 인프라 장애는 현지 진출 소비재 기업의 물류 관리, 디지털 마케팅 및 현지 법인 소통에 장애를 유발할 수 있습니다.",
+    "business_impact": "가나 및 서아프리카 지역 소비재 시장의 매출 집계 및 현지 실시간 공급망 커뮤니케이션에 일시적 차질이 발생할 수 있습니다.",
     "recommended_actions": [
-     "말레이시아 현지 법인의 자금 이체 한도 및 규정 변경 사항 확인",
-     "현지 거래처와의 대금 결제 일정 사전 조율",
-     "동남아 지역 사이버 보안 및 IT 인프라 점검"
+     "가나 현지 파트너사 및 법인의 통신망 백업 시스템 점검",
+     "아프리카 지역 디지털 인프라 리스크에 대비한 대체 연락망 확보"
     ],
-    "confidence": 0.8
+    "confidence": 0.75
    }
   }
  ]
