@@ -1,157 +1,96 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-23T03:23:11.565957+00:00",
+ "generatedAt": "2026-12-24T03:25:55.027615+00:00",
  "window": {
   "hours": 24,
-  "files": 92,
-  "until": "2026-12-23T03:30:00+00:00"
+  "files": 95,
+  "until": "2026-12-24T03:30:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
  "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 493,
+  "matched_events": 415,
   "by_category": {
+   "cyber": 38,
+   "sanctions": 101,
+   "supply_chain": 70,
    "oil_commodity": 48,
-   "fx_macro": 37,
-   "cyber": 31,
-   "supply_chain": 94,
-   "maritime": 194,
-   "sanctions": 89
+   "maritime": 129,
+   "fx_macro": 29
   },
   "top_places": [
    "United States",
    "Iran",
    "Yemen",
-   "Saudi Arabia",
-   "India",
+   "Iraq",
    "China",
-   "Ghana",
-   "Lebanon"
+   "Israel",
+   "Spain",
+   "Saudi Arabia"
   ],
   "candidates": 30
  },
  "events": [
   {
-   "id": "LIVE-001",
-   "lat": 36.17,
-   "lng": -119.746,
-   "title": "미국의 대중국 AI 반도체 수출 통제 강화 및 관련 공급망 위협",
-   "source": "ksat.com / inquisitr.com",
+   "id": "LIVE-008",
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "title": "미국 반도체 수출 제한으로 인한 글로벌 공급망 차질 우려",
+   "source": "techcentral.ie",
    "sources": [
     {
-     "url": "https://www.ksat.com/business/2026/12/22/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain/",
-     "domain": "ksat.com"
-    },
-    {
-     "url": "https://www.inquisitr.com/nvidia-chips-iranian-drones-us-forces/",
-     "domain": "inquisitr.com"
+     "url": "https://www.techcentral.ie/us-chip-export-restrictions-threaten-to-disrupt-global-supply-chains-asml-warns/",
+     "domain": "techcentral.ie"
     }
    ],
-   "region": "미국, 중국",
+   "region": "미국",
    "category": "supply_chain",
-   "summary": "미국의 AI 칩 수출 통제 강화에 대해 중국과 유럽연합이 비판하고 있으며, 캘리포니아 등지에서는 AI 칩 절도 사건이 발생하는 등 첨단 반도체 공급망의 취약성이 노출됨.",
+   "summary": "미국의 반도체 수출 제한 조치가 글로벌 공급망을 교란할 수 있다고 ASML이 경고함.",
    "impact_industries": [
     "semiconductor",
     "automotive",
+    "consumer",
     "manufacturing"
    ],
    "industry_scores": {
     "semiconductor": 95,
-    "automotive": 40,
-    "consumer": 30,
+    "automotive": 60,
+    "consumer": 40,
     "energy": 20,
-    "manufacturing": 50,
-    "chemical": 10
+    "manufacturing": 70,
+    "chemical": 30
    },
    "risk_score": 95,
    "risk_level": "high",
    "prev_score": 95,
-   "created_at": "2026-12-23T03:23:11.565957+00:00",
+   "created_at": "2026-12-24T03:25:55.027615+00:00",
    "insight": {
-    "why_it_matters": "AI 및 첨단 반도체 공급망에 대한 규제 강화와 물리적 보안 취약성은 국내 반도체 및 관련 IT 제조업체의 조달 계획에 직접적인 차질을 초래할 수 있음.",
-    "business_impact": "고성능 반도체 수급 불안정성 증대 및 규제 리스크로 인한 비용 상승 가능성",
+    "why_it_matters": "핵심 반도체 장비 및 칩에 대한 규제가 확대되면서 전방 산업 전반의 장비 수급 및 생산 차질 리스크가 커집니다.",
+    "business_impact": "반도체 장비 조달 지연 및 이를 활용하는 IT·자동차·제조업의 생산 계획에 차질이 생길 수 있습니다.",
     "recommended_actions": [
-     "첨단 AI 반도체 재고 현황 점검",
-     "미국의 대중국 수출 통제 규제 변화 모니터링",
-     "물류 창고 및 공급망 보안 체계 강화"
-    ],
-    "confidence": 0.85
-   }
-  },
-  {
-   "id": "LIVE-003",
-   "lat": 31.4167,
-   "lng": 34.3333,
-   "title": "중동 분격 격화로 인한 국제 유가 급등",
-   "source": "rte.ie",
-   "sources": [
-    {
-     "url": "https://www.rte.ie/news/business/2026/1222/1603830-oil-prices-jump-3-on-escalating-middle-east-attacks/",
-     "domain": "rte.ie"
-    }
-   ],
-   "region": "중동, 이스라엘",
-   "category": "oil_commodity",
-   "summary": "중동 지역의 무력 충돌 격화 소식에 따라 국제 유가가 단기 급등세를 기록함.",
-   "impact_industries": [
-    "automotive",
-    "consumer",
-    "energy",
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 50,
-    "consumer": 60,
-    "energy": 95,
-    "manufacturing": 80,
-    "chemical": 85
-   },
-   "risk_score": 95,
-   "risk_level": "high",
-   "prev_score": 95,
-   "created_at": "2026-12-23T03:23:11.565957+00:00",
-   "insight": {
-    "why_it_matters": "유가 상승은 제조원가 전반에 직접적인 영향을 미치며, 특히 석유화학 및 에너지 집약적 제조 산업의 수익성을 압박함.",
-    "business_impact": "제조 원가 상승 및 완제품 가격 경쟁력 약화 우려",
-    "recommended_actions": [
-     "원유 및 에너지 가격 변동에 따른 원가 구조 시뮬레이션",
-     "에너지 효율화 및 비용 절감 방안 점검",
-     "주요 원자재 계약 조건 및 가격 연동제 검토"
+     "핵심 반도체 장비 및 부품 재고 파악",
+     "수출 통제 대상 품목 실시간 확인",
+     "대체 장비 및 공급선 확보 가능성 검토"
     ],
     "confidence": 0.85
    }
   },
   {
    "id": "LIVE-002",
-   "lat": 24.3,
-   "lng": 82.3,
-   "title": "오만만 및 호르무즈 해협 유조선 피격 및 중동 해상 물류 위기",
-   "source": "austinglobe.com / freepressjournal.in / islamicinvitationturkey.com / en.apa.az",
+   "lat": 29.5,
+   "lng": 47.75,
+   "title": "호르무즈 해협 등지 보복 경고로 인한 해상 물류 리스크",
+   "source": "bankingnews.gr",
    "sources": [
     {
-     "url": "http://www.austinglobe.com/news/279519315/liberia-flagged-tanker-carrying-two-indian-seafarers-hit-by-projectile-in-gulf-of-oman-crew-safe-shipping-minister",
-     "domain": "austinglobe.com"
-    },
-    {
-     "url": "https://www.freepressjournal.in/world/3-tankers-carrying-indian-seafarers-hit-by-projectiles-in-gulf-waters-india-closely-monitors-situation-amid-maritime-security-concerns",
-     "domain": "freepressjournal.in"
-    },
-    {
-     "url": "https://www.islamicinvitationturkey.com/us-drone-shot-down-as-tanker-accused-of-violations-catches-fire-in-strait-of-hormuz/",
-     "domain": "islamicinvitationturkey.com"
-    },
-    {
-     "url": "https://en.apa.az/asia/irgc-explosions-reported-aboard-four-oil-tankers-in-strait-of-hormuz-543813",
-     "domain": "en.apa.az"
+     "url": "https://www.bankingnews.gr/diethni/articles/918881/trump-is-untrustworthy-sweeping-retaliation-iran-will-not-only-hit-us-bases-and-ships-in-hormuz%20title=",
+     "domain": "bankingnews.gr"
     }
    ],
-   "region": "중동, 인도, 오만만",
+   "region": "쿠웨이트/중동",
    "category": "maritime",
-   "summary": "호르무즈 해협과 오만만 일대에서 유조선 및 화물선이 피격되는 사건이 연이어 발생하며 해상 물류 보안 우려가 급증하고 인도 등이 상황을 예의주시함.",
+   "summary": "이란 관련 보복 조치로 호르무즈 해협 내 미군 기지 및 선박이 위협받을 수 있다는 우려가 제기됨.",
    "impact_industries": [
-    "consumer",
     "energy",
     "manufacturing",
     "chemical"
@@ -159,41 +98,92 @@ window.LIVE_DATA = {
    "industry_scores": {
     "semiconductor": 10,
     "automotive": 30,
-    "consumer": 40,
+    "consumer": 20,
     "energy": 90,
-    "manufacturing": 60,
-    "chemical": 70
+    "manufacturing": 50,
+    "chemical": 60
    },
    "risk_score": 90,
    "risk_level": "high",
    "prev_score": 90,
-   "created_at": "2026-12-23T03:23:11.565957+00:00",
+   "created_at": "2026-12-24T03:25:55.027615+00:00",
    "insight": {
-    "why_it_matters": "중동 해상 교통 요충지의 안보 불안은 원유 및 주요 원자재 수송 경로를 차단하거나 지연시켜 에너지 가격 변동성을 극대화함.",
-    "business_impact": "유가 상승에 따른 에너지 및 석유화학 원료 비용 부담 증가와 해상 운송 지연",
+    "why_it_matters": "중동 해상 물류의 핵심 목구멍인 호르무즈 해협의 긴장 고조는 원유 및 화학 제품 운송 차질로 직결됩니다.",
+    "business_impact": "중동으로부터의 원유 및 기초유화물 수송 비용 상승 및 운항 지연 가능성이 커집니다.",
     "recommended_actions": [
-     "중동 경유 해상 운송 노선 안전성 재검토",
-     "대체 원유 및 원자재 조달선 확보 방안 검토",
-     "에너지 및 물류 비용 상승에 따른 리스크 관리 계획 수립"
+     "중동 항로 운항 선박 실시간 위치 및 안전 확인",
+     "비상 해상 운송 루트 검토",
+     "유가 변동성에 따른 원부자재 비용 추적"
     ],
-    "confidence": 0.9
+    "confidence": 0.75
+   }
+  },
+  {
+   "id": "LIVE-007",
+   "lat": 35.75,
+   "lng": 51.5148,
+   "title": "이라크 바스라 항구 인근 유조선 및 선박 피격",
+   "source": "thefrontierpost.com / middleeasteye.net",
+   "sources": [
+    {
+     "url": "https://thefrontierpost.com/three-oil-tankers-attacked-off-iraqs-basra-port/",
+     "domain": "thefrontierpost.com"
+    },
+    {
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-attacked-iraqs-basra-port",
+     "domain": "middleeasteye.net"
+    },
+    {
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-another-vessel-hit-near-iraqs-basra",
+     "domain": "middleeasteye.net"
+    }
+   ],
+   "region": "이라크",
+   "category": "maritime",
+   "summary": "이라크 바스라 항구 인근에서 유조선들이 공격을 받고 해상 선박이 피격되는 사건이 발생함.",
+   "impact_industries": [
+    "energy",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 0,
+    "automotive": 20,
+    "consumer": 10,
+    "energy": 90,
+    "manufacturing": 40,
+    "chemical": 60
+   },
+   "risk_score": 90,
+   "risk_level": "high",
+   "prev_score": 90,
+   "created_at": "2026-12-24T03:25:55.027615+00:00",
+   "insight": {
+    "why_it_matters": "중동 주요 산유국의 항구 및 인근 해역에서의 직접적인 선박 피격은 페르시아만 원유 수출 인프라에 직접적인 위협이 됩니다.",
+    "business_impact": "중동 지역 원유 도입선 및 해상 운송의 안전 비용이 급증할 수 있습니다.",
+    "recommended_actions": [
+     "바스라 인근 항해 선박 안전 조치 강화",
+     "원유 도입 포트폴리오 리스크 분산 검토",
+     "해상 보험사 위험 평가 확인"
+    ],
+    "confidence": 0.8
    }
   },
   {
    "id": "LIVE-004",
    "lat": 0,
    "lng": 0,
-   "title": "세르비아 폭발물 공장 폭발 사고와 사보타주 우려",
-   "source": "foxnews.com",
+   "title": "중국 산시성 화학공장 폭발 사고",
+   "source": "bignewsnetwork.com",
    "sources": [
     {
-     "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
-     "domain": "foxnews.com"
+     "url": "http://www.bignewsnetwork.com/news/279521687/5-missing-1-injured-after-chemical-plant-explosion-in-north-china-shanxi",
+     "domain": "bignewsnetwork.com"
     }
    ],
-   "region": "세르비아",
+   "region": "중국",
    "category": "supply_chain",
-   "summary": "세르비아의 한 폭발물 제조 공장에서 치명적인 폭발 사고가 발생하여 러시아의 사보타주 가능성에 대한 우려가 제기됨.",
+   "summary": "중국 북부 산시성의 한 화학공장에서 폭발 사고가 발생해 인명 피해가 발생함.",
    "impact_industries": [
     "manufacturing",
     "chemical"
@@ -203,100 +193,212 @@ window.LIVE_DATA = {
     "automotive": 20,
     "consumer": 10,
     "energy": 30,
-    "manufacturing": 70,
-    "chemical": 80
+    "manufacturing": 50,
+    "chemical": 85
    },
-   "risk_score": 80,
+   "risk_score": 85,
    "risk_level": "high",
-   "prev_score": 80,
-   "created_at": "2026-12-23T03:23:11.565957+00:00",
+   "prev_score": 85,
+   "created_at": "2026-12-24T03:25:55.027615+00:00",
    "insight": {
-    "why_it_matters": "유럽 내 핵심 화학 및 폭발물 관련 제조 시설의 사고는 특정 산업 소재의 글로벌 공급 차질로 이어질 수 있음.",
-    "business_impact": "유럽발 특정 화학 소재 및 관련 부품의 공급 지연 가능성",
+    "why_it_matters": "중국 내 화학공장 사고 발생 시 해당 지역 또는 전국 단위의 안전 점검 강화로 이어져 관련 화학 원료 생산에 차질이 생길 수 있습니다.",
+    "business_impact": "중국산 기초 화학 원료 및 중간재 수급에 일시적 차질 및 가격 변동성이 발생할 수 있습니다.",
     "recommended_actions": [
-     "유럽 지역 주요 화학 소재 공급처 다변화 현황 점검",
-     "대체 공급선 리스트 확보 및 재고 수준 확인"
-    ],
-    "confidence": 0.7
-   }
-  },
-  {
-   "id": "LIVE-005",
-   "lat": 25.5333,
-   "lng": 88.1333,
-   "title": "인도 철강 공장 가스 누출 사고 발생",
-   "source": "ianslive.in",
-   "sources": [
-    {
-     "url": "https://ianslive.in/four-killed-in-gas-leak-at-steel-factory-in-bengas-durgapur--20261222234821",
-     "domain": "ianslive.in"
-    }
-   ],
-   "region": "인도",
-   "category": "supply_chain",
-   "summary": "인도 두르가푸르의 철강 공장에서 가스 누출 사고가 발생해 인명 피해와 함께 조업 차질이 발생함.",
-   "impact_industries": [
-    "automotive",
-    "manufacturing"
-   ],
-   "industry_scores": {
-    "semiconductor": 0,
-    "automotive": 40,
-    "consumer": 10,
-    "energy": 20,
-    "manufacturing": 75,
-    "chemical": 30
-   },
-   "risk_score": 75,
-   "risk_level": "high",
-   "prev_score": 75,
-   "created_at": "2026-12-23T03:23:11.565957+00:00",
-   "insight": {
-    "why_it_matters": "철강 등 기초 소재 생산 시설의 사고는 자동차 및 일반 제조업의 원자재 수급에 단기적인 병목 현상을 유발할 수 있음.",
-    "business_impact": "기초 금속 및 철강 소재 가격 변동성 및 수급 지연 가능성",
-    "recommended_actions": [
-     "인도 및 아시아 지역 철강 및 기초 소재 조달선 모니터링",
-     "안전 사고에 따른 공급망 영향 평가"
+     "중국산 화학 원료 재고 수준 점검",
+     "대체 공급처 다변화 검토",
+     "현지 공장 안전 규정 준수 여부 재확인"
     ],
     "confidence": 0.75
    }
   },
   {
    "id": "LIVE-006",
-   "lat": 40.1811,
-   "lng": 44.5136,
-   "title": "러시아 제재 여파로 인한 아르메니아 농산물 수출 급감",
-   "source": "mirrorspectator.com",
+   "lat": 32.0,
+   "lng": 53.0,
+   "title": "미국의 대이란 봉쇄 및 유럽 천연가스 가격 변동",
+   "source": "politicalwire.com / hellenicshippingnews.com",
    "sources": [
     {
-     "url": "https://mirrorspectator.com/2026/12/22/armenian-agricultural-exports-tumble-after-russian-sanctions/",
-     "domain": "mirrorspectator.com"
+     "url": "https://politicalwire.com/2026/12/23/how-the-u-s-blockade-has-crushed-irans-oil-exports/",
+     "domain": "politicalwire.com"
+    },
+    {
+     "url": "https://www.hellenicshippingnews.com/european-natural-gas-prices-slip-with-trump-iran-comments-storage-levels-in-focus/",
+     "domain": "hellenicshippingnews.com"
     }
    ],
-   "region": "아르메니아, 러시아",
-   "category": "sanctions",
-   "summary": "대러시아 제재의 여파로 아르메니아의 농산물 등 수출이 큰 타격을 입고 급감함.",
+   "region": "이란/유럽",
+   "category": "oil_commodity",
+   "summary": "미국의 봉쇄 조치로 이란의 석유 수출이 타격을 입은 가운데, 관련 코멘트와 저장 수준에 따라 유럽 천연가스 가격이 하락함.",
    "impact_industries": [
-    "consumer"
+    "energy",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 10,
+    "automotive": 20,
+    "consumer": 30,
+    "energy": 85,
+    "manufacturing": 60,
+    "chemical": 70
+   },
+   "risk_score": 85,
+   "risk_level": "high",
+   "prev_score": 85,
+   "created_at": "2026-12-24T03:25:55.027615+00:00",
+   "insight": {
+    "why_it_matters": "에너지 공급 제재와 수급 상황에 따라 글로벌 에너지 원자재 가격 변동성이 커지고 있습니다.",
+    "business_impact": "에너지 집약적 제조 공정을 가진 기업들의 에너지 비용 예측에 영향을 미칩니다.",
+    "recommended_actions": [
+     "에너지 가격 변동성에 따른 비용 예산 조정",
+     "글로벌 에너지 재고 수준 모니터링",
+     "에너지 효율화 대책 점검"
+    ],
+    "confidence": 0.75
+   }
+  },
+  {
+   "id": "LIVE-001",
+   "lat": 39.9289,
+   "lng": 116.388,
+   "title": "이란 드론에서 엔비디아 칩 발견",
+   "source": "local12.com / myanmarnews.net",
+   "sources": [
+    {
+     "url": "https://local12.com/news/nation-world/nvidia-chips-were-found-in-iranian-drones-used-to-attack-us-forces-southeast-asia-china-russia-donald-trump-chinese-communist-party-rrt",
+     "domain": "local12.com"
+    },
+    {
+     "url": "http://www.myanmarnews.net/news/279519932/us-intelligence-finds-nvidia-chips-in-iranian-drones-used-against-american-forces-report",
+     "domain": "myanmarnews.net"
+    }
+   ],
+   "region": "중국/미국",
+   "category": "supply_chain",
+   "summary": "미국 정보당국이 미군 공격에 사용된 이란산 드론에서 엔비디아 반도체 칩이 사용된 것을 발견함.",
+   "impact_industries": [
+    "semiconductor",
+    "manufacturing"
+   ],
+   "industry_scores": {
+    "semiconductor": 80,
+    "automotive": 20,
+    "consumer": 10,
+    "energy": 30,
+    "manufacturing": 40,
+    "chemical": 10
+   },
+   "risk_score": 80,
+   "risk_level": "high",
+   "prev_score": 80,
+   "created_at": "2026-12-24T03:25:55.027615+00:00",
+   "insight": {
+    "why_it_matters": "반도체 수출 통제 및 공급망 우회 경로에 대한 규제가 강화될 가능성이 있으며 글로벌 반도체 기업들의 컴플라이언스 리스크가 증가합니다.",
+    "business_impact": "대미 반도체 수출 기업 및 글로벌 공급망을 운영하는 제조 기업에 대한 2차 제재 및 수출 통제 감시가 엄격해질 수 있습니다.",
+    "recommended_actions": [
+     "최종사용자 확인 절차 강화",
+     "반도체 우회 수출 경로 점검",
+     "미국 수출 통제 규정 모니터링"
+    ],
+    "confidence": 0.8
+   }
+  },
+  {
+   "id": "LIVE-003",
+   "lat": 15.5,
+   "lng": 47.5,
+   "title": "예멘 후티 반군의 공격 및 타즈 지역 물류·의료난",
+   "source": "middleeasteye.net / arabnews.com",
+   "sources": [
+    {
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz",
+     "domain": "middleeasteye.net"
+    },
+    {
+     "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-launched-toward-riyadh-3017507",
+     "domain": "arabnews.com"
+    },
+    {
+     "url": "https://www.arabnews.com/middle-east/taiz-hospitals-days-from-running-out-of-fuel-medicine-officials-warn-as-houthi-siege-tightens-3017575",
+     "domain": "arabnews.com"
+    }
+   ],
+   "region": "예멘/사우디아라비아",
+   "category": "maritime",
+   "summary": "후티 반군의 민간인 공격 및 홍해·인근 지역 드론 공격이 지속되며 예멘 지역의 물류 및 연료 공급이 압박을 받고 있음.",
+   "impact_industries": [
+    "energy",
+    "chemical"
    ],
    "industry_scores": {
     "semiconductor": 0,
-    "automotive": 0,
-    "consumer": 40,
-    "energy": 10,
-    "manufacturing": 20,
-    "chemical": 10
+    "automotive": 20,
+    "consumer": 10,
+    "energy": 80,
+    "manufacturing": 30,
+    "chemical": 40
    },
-   "risk_score": 40,
-   "risk_level": "medium",
-   "prev_score": 40,
-   "created_at": "2026-12-23T03:23:11.565957+00:00",
+   "risk_score": 80,
+   "risk_level": "high",
+   "prev_score": 80,
+   "created_at": "2026-12-24T03:25:55.027615+00:00",
    "insight": {
-    "why_it_matters": "제재 조치의 확산은 인접 국가들의 경제 구조와 특정 품목의 교역 흐름을 변화시켜 간접적인 공급망 변동을 야기함.",
-    "business_impact": "유럽 및 CIS 지역 농산물 및 관련 가공식품 공급망의 간접적 변동",
+    "why_it_matters": "홍해 및 아덴만 인근의 지정학적 불안정이 지속되면서 해운 안전에 부담을 주고 있습니다.",
+    "business_impact": "유럽 및 중동을 잇는 해상 운송 루트의 리스크 프리미엄이 유지되거나 확대될 수 있습니다.",
     "recommended_actions": [
-     "CIS 지역 연계 원료 수급 현황 파악",
-     "대체 농수산물 조달 경로 검토"
+     "홍해 통과 선박의 보안 등급 상향",
+     "대체 항로(희망봉 우회 등) 소요 시간 재산정",
+     "해상보험료 변동 추이 모니터링"
+    ],
+    "confidence": 0.8
+   }
+  },
+  {
+   "id": "LIVE-005",
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "title": "미국 희토류 관련 기업 인수 및 주가 변동",
+   "source": "investmentwatchblog.com / fool.com",
+   "sources": [
+    {
+     "url": "https://www.investmentwatchblog.com/who-owns-the-750-million-pentagon-backed-company-buying-usa-rare-earths-minerals/",
+     "domain": "investmentwatchblog.com"
+    },
+    {
+     "url": "https://www.fool.com/investing/2026/12/23/why-usa-rare-earth-stock-popped-on-wednesday/",
+     "domain": "fool.com"
+    }
+   ],
+   "region": "미국",
+   "category": "supply_chain",
+   "summary": "미국 국방부 지원을 받는 기업의 미국산 희토류 광물 인수 및 관련 기업 주가 변동이 발생함.",
+   "impact_industries": [
+    "semiconductor",
+    "automotive",
+    "energy",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 60,
+    "automotive": 70,
+    "consumer": 20,
+    "energy": 50,
+    "manufacturing": 80,
+    "chemical": 40
+   },
+   "risk_score": 80,
+   "risk_level": "high",
+   "prev_score": 80,
+   "created_at": "2026-12-24T03:25:55.027615+00:00",
+   "insight": {
+    "why_it_matters": "핵심 광물 및 희토류 공급망의 탈중국화 및 미국 내재화 움직임이 가속화되고 있음을 보여줍니다.",
+    "business_impact": "배터리, 모터, 반도체 제조에 필수적인 희토류 및 핵심 광물의 글로벌 조달 구조에 영향을 미칠 수 있습니다.",
+    "recommended_actions": [
+     "희토류 및 핵심 광물 공급망 리스크 평가",
+     "미국 중심의 공급망 재편 동향 파악",
+     "장기 조달 계약 조건 검토"
     ],
     "confidence": 0.7
    }
