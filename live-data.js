@@ -1,137 +1,65 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-25T03:12:03.663461+00:00",
+ "generatedAt": "2026-12-26T03:06:44.547556+00:00",
  "window": {
   "hours": 24,
   "files": 96,
-  "until": "2026-12-25T03:15:00+00:00"
+  "until": "2026-12-26T03:15:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
  "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 427,
+  "matched_events": 197,
   "by_category": {
-   "supply_chain": 71,
-   "sanctions": 89,
-   "maritime": 145,
-   "cyber": 38,
-   "oil_commodity": 54,
-   "fx_macro": 30
+   "maritime": 93,
+   "cyber": 19,
+   "sanctions": 42,
+   "oil_commodity": 14,
+   "supply_chain": 21,
+   "fx_macro": 8
   },
   "top_places": [
-   "United States",
-   "Iran",
-   "China",
-   "Saudi Arabia",
-   "Oman",
    "Yemen",
+   "Iran",
+   "United States",
+   "China",
    "India",
-   "Russia"
+   "Israel",
+   "Saudi Arabia",
+   "Australia"
   ],
   "candidates": 30
  },
  "events": [
   {
    "id": "LIVE-001",
-   "lat": 35.0,
-   "lng": 105.0,
-   "title": "미국 대중 반도체 수출 통제 법안 서명 및 추가 규제",
-   "source": "wonw1280.iheart.com / econotimes.com / newindianexpress.com",
+   "lat": 32.0,
+   "lng": 53.0,
+   "title": "호르무즈 해협 인근 유조선 공격 및 기뢰 폭발 발생",
+   "source": "aol.co.uk / iraqsun.com / thenationalnews.com / newdelhitimes.com",
    "sources": [
     {
-     "url": "https://wonw1280.iheart.com/content/2026-12-24-trump-to-sign-sweeping-export-controls-bill-despite-concerns/",
-     "domain": "wonw1280.iheart.com"
+     "url": "https://www.aol.co.uk/articles/horror-iran-launches-strikes-tanker-155900000.html",
+     "domain": "aol.co.uk"
     },
     {
-     "url": "https://econotimes.com/Trump-Backs-China-Chip-Curbs-as-Trade-Truce-Is-Extended-1789688",
-     "domain": "econotimes.com"
+     "url": "http://www.iraqsun.com/news/279524722/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc",
+     "domain": "iraqsun.com"
     },
     {
-     "url": "https://www.newindianexpress.com/world/2026/Dec/24/trump-says-will-not-veto-us-chip-export-control-bill-passed-by-congress",
-     "domain": "newindianexpress.com"
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+     "domain": "thenationalnews.com"
+    },
+    {
+     "url": "https://www.newdelhitimes.com/iran-says-mines-hit-four-more-tankers-strait-of-hormuz/",
+     "domain": "newdelhitimes.com"
     }
    ],
-   "region": "중국",
-   "category": "sanctions",
-   "summary": "미국 행정부가 대중국 반도체 수출 통제 법안에 서명하고 관련 규제를 강화하는 동시에 무역 협조 기조를 유지함.",
+   "region": "이란",
+   "category": "maritime",
+   "summary": "호르무즈 해협 인근에서 유조선 공격과 기뢰 폭발로 인한 선박 화재가 발생하며 중동 해상 물류 및 에너지 공급망 리스크가 고조되고 있음.",
    "impact_industries": [
     "semiconductor",
-    "automotive",
-    "consumer",
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 95,
-    "automotive": 70,
-    "consumer": 50,
-    "energy": 30,
-    "manufacturing": 80,
-    "chemical": 40
-   },
-   "risk_score": 95,
-   "risk_level": "high",
-   "prev_score": 95,
-   "created_at": "2026-12-25T03:12:03.663461+00:00",
-   "insight": {
-    "why_it_matters": "한국 반도체 및 첨단 제조 기업의 대중국 장비 및 부품 수출 공급망에 직접적인 타격을 줄 수 있으며, 미중 기술 패권 경쟁에 따른 대체 공급망 확보가 시급함.",
-    "business_impact": "중국 내 생산 시설을 둔 국내 기업의 부품 조달 및 완제품 출하 과정에서 규제 리스크가 확대됨.",
-    "recommended_actions": [
-     "대중국 수출 품목의 미국 통제 대상 해당 여부 전수 조사",
-     "미국 규제에 대비한 대체 공급망 및 우회 수출 경로 검토",
-     "현지 법인의 컴플라이언스 조직과 연계한 실시간 모니터링 체계 구축"
-    ],
-    "confidence": 0.95
-   }
-  },
-  {
-   "id": "LIVE-002",
-   "lat": 22.5,
-   "lng": 51.0,
-   "title": "예멘 후티 반군의 오만만 및 사우디 에너지 시설 공격",
-   "source": "thecourier.com.au / bignewsnetwork.com / en.apa.az / newsx.com / middleeasteye.n",
-   "sources": [
-    {
-     "url": "https://www.thecourier.com.au/story/9414055/yemens-houthis-claim-new-attacks-against-saudi-arabia/",
-     "domain": "thecourier.com.au"
-    },
-    {
-     "url": "http://www.bignewsnetwork.com/news/279522033/houthis-claim-attacks-on-riyadh-power-station-2-saudi-refineries",
-     "domain": "bignewsnetwork.com"
-    },
-    {
-     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341",
-     "domain": "en.apa.az"
-    },
-    {
-     "url": "http://www.bignewsnetwork.com/news/279523543/yemen-houthis-claim-strategic-gains-as-battle-for-taiz-intensifies",
-     "domain": "bignewsnetwork.com"
-    },
-    {
-     "url": "https://www.newsx.com/world/oil-tanker-carrying-13-indian-sailors-hit-by-projectile-near-oman-8-make-it-to-safety-but-2-remain-missing-heres-what-happened-301046/",
-     "domain": "newsx.com"
-    },
-    {
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-indian-crew-members-injured-two-missing-tanker-attack-oman",
-     "domain": "middleeasteye.net"
-    },
-    {
-     "url": "https://organiser.org/2026/12/24/434400/international/houthis-attack-saudi-power-station-oic-condemns-strikes-as-terrorism-amid-escalating-west-asia-crisis/",
-     "domain": "organiser.org"
-    },
-    {
-     "url": "https://timesofoman.com/article/180790-two-indian-crew-members-missing-after-vessel-incident-near-shinas",
-     "domain": "timesofoman.com"
-    },
-    {
-     "url": "https://dailypioneer.com/world/2-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-coast",
-     "domain": "dailypioneer.com"
-    }
-   ],
-   "region": "오만",
-   "category": "maritime",
-   "summary": "오만 인근 해상에서 유조선이 피격되고 사우디아라비아의 전력 시설과 정유 시설이 공격받아 해상 물류와 에너지 공급 안보에 적신호가 켜짐.",
-   "impact_industries": [
     "automotive",
     "consumer",
     "energy",
@@ -139,129 +67,96 @@ window.LIVE_DATA = {
     "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 40,
-    "consumer": 50,
+    "semiconductor": 40,
+    "automotive": 50,
+    "consumer": 60,
     "energy": 90,
-    "manufacturing": 75,
+    "manufacturing": 80,
     "chemical": 85
    },
    "risk_score": 90,
    "risk_level": "high",
    "prev_score": 90,
-   "created_at": "2026-12-25T03:12:03.663461+00:00",
+   "created_at": "2026-12-26T03:06:44.547556+00:00",
    "insight": {
-    "why_it_matters": "중동 지역의 지정학적 긴장 고조로 호르무즈 해협 및 인근 해역의 해상 물류 차질과 유가 변동성 확대가 예상됨.",
-    "business_impact": "중동발 원유 및 석유화학 원자재 수송 지연으로 국내 에너지 가격 상승 및 운송비용 증가 우려.",
+    "why_it_matters": "호르무즈 해협은 글로벌 원유 및 석유화학 원료 수송의 핵심 요충지로, 해당 지역의 선박 피습과 기뢰 폭발은 에너지 가격 변동성을 확대하고 해상 운송 차질을 초래합니다.",
+    "business_impact": "원유 및 나프타 등 기초유분 수입 비용 증가로 이어져 국내 에너지 및 석유화학 산업의 원가 부담이 커지고, 물류비 상승으로 제조·소비재 전반의 수익성이 악화될 수 있습니다.",
     "recommended_actions": [
-     "중동 항로를 이용하는 선박의 대체 경로 및 안전 현황 점검",
-     "원유 및 기초화학 원자재 재고 수준 점검 및 추가 확보",
-     "해상 운송 보험료 및 할증료 변동 추이 모니터링"
-    ],
-    "confidence": 0.9
-   }
-  },
-  {
-   "id": "LIVE-007",
-   "lat": 24.3183,
-   "lng": 118.007,
-   "title": "싱가포르 법원의 엔비디아 칩 밀수 의혹 관련 심리",
-   "source": "theepochtimes.com",
-   "sources": [
-    {
-     "url": "https://www.theepochtimes.com/world/megaspeed-to-face-singapore-court-amid-nvidia-chip-smuggling-probe-6141118",
-     "domain": "theepochtimes.com"
-    }
-   ],
-   "region": "중국",
-   "category": "supply_chain",
-   "summary": "싱가포르 법원에서 엔비디아 반도체 밀수 의혹과 연관된 기업에 대한 심리가 진행됨.",
-   "impact_industries": [
-    "semiconductor",
-    "manufacturing"
-   ],
-   "industry_scores": {
-    "semiconductor": 90,
-    "automotive": 30,
-    "consumer": 20,
-    "energy": 10,
-    "manufacturing": 50,
-    "chemical": 10
-   },
-   "risk_score": 90,
-   "risk_level": "high",
-   "prev_score": 85,
-   "created_at": "2026-12-25T03:12:03.663461+00:00",
-   "insight": {
-    "why_it_matters": "글로벌 반도체 우회 수출 및 불법 밀수 경로에 대한 사법 당국의 단속이 강화되고 있음을 보여줌.",
-    "business_impact": "제3국을 경유하는 반도체 유통망에 대한 규제 당국의 감시가 엄격해져 관련 물류 지연 가능성 증가.",
-    "recommended_actions": [
-     "제3국 경유 반도체 거래처의 적법성 및 최종 사용자 확인 철저",
-     "반도체 및 고부가가치 부품 유통망의 투명성 검증"
-    ],
-    "confidence": 0.8
-   }
-  },
-  {
-   "id": "LIVE-003",
-   "lat": -33.45,
-   "lng": -70.6667,
-   "title": "칠레 영국계 구리 광산 독성 유출 사고로 가동 중단 연장",
-   "source": "winnipegfreepress.com",
-   "sources": [
-    {
-     "url": "https://www.winnipegfreepress.com/arts-and-life/life/greenpage/2026/12/24/british-copper-mine-in-chile-behind-major-toxic-spill-will-remain-closed-for-3-more-weeks",
-     "domain": "winnipegfreepress.com"
-    }
-   ],
-   "region": "칠레",
-   "category": "oil_commodity",
-   "summary": "환경 오염 사고로 인해 칠레 소재 주요 구리 광산의 폐쇄 기간이 연장됨.",
-   "impact_industries": [
-    "semiconductor",
-    "automotive",
-    "energy",
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 60,
-    "automotive": 70,
-    "consumer": 30,
-    "energy": 40,
-    "manufacturing": 85,
-    "chemical": 50
-   },
-   "risk_score": 85,
-   "risk_level": "high",
-   "prev_score": 85,
-   "created_at": "2026-12-25T03:12:03.663461+00:00",
-   "insight": {
-    "why_it_matters": "글로벌 구리 원자재 공급 차질로 인해 제조업 및 전기·전자 부품의 원가 압박이 가중됨.",
-    "business_impact": "비철금속 가격 변동성에 따른 부품 제조 원가 상승 압력 발생.",
-    "recommended_actions": [
-     "구리 등 주요 비철금속 원자재 계약 단가 및 장기 공급 계약 현황 점검",
-     "대체 광산 및 재활용 원자재 조달 가능성 검토",
-     "원자재 가격 상승분의 완제품 가격 반영 여부 검토"
+     "중동 노선 해상 운송편의 실시간 운항 상황 및 보안 등급 모니터링",
+     "에너지 및 화학 원부자재 재고 수준 점검 및 대체 공급선 검토",
+     "해상 운임 및 보험료 변동 추이에 따른 물류비 예산 재산정"
     ],
     "confidence": 0.85
    }
   },
   {
-   "id": "LIVE-006",
-   "lat": 35.0,
-   "lng": 105.0,
-   "title": "중국 석유 수요 급감 및 탄소 배출량 감소세",
-   "source": "baystreet.ca",
+   "id": "LIVE-002",
+   "lat": 52.5,
+   "lng": 5.75,
+   "title": "미국의 대중국 AI 반도체 및 장비 수출 규제 법안 추진과 중국의 보복 경고",
+   "source": "tomshardware.com / legalinsurrection.com / channelnewsasia.com",
    "sources": [
     {
-     "url": "https://baystreet.ca/articles/commodities/126218/Chinas-Carbon-Emissions-Set-for-First-Drop-in-a-Decade-as-Oil-Demand-Slumps",
-     "domain": "baystreet.ca"
+     "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+     "domain": "tomshardware.com"
+    },
+    {
+     "url": "https://legalinsurrection.com/2026/12/china-threatens-resolute-countermeasures-over-u-s-ai-chip-export-restrictions/",
+     "domain": "legalinsurrection.com"
+    },
+    {
+     "url": "https://www.channelnewsasia.com/watch/us-china-tensions-beijing-warns-retaliation-if-trump-passes-bill-restrict-chips-china-6737016",
+     "domain": "channelnewsasia.com"
     }
    ],
    "region": "중국",
+   "category": "supply_chain",
+   "summary": "미국이 AI 반도체 및 관련 장비 수출을 제한하는 포괄적 법안 추진을 예고하자, 중국이 이에 대한 단호한 보복 조치를 경고하며 기술 공급망 불확실성이 커지고 있음.",
+   "impact_industries": [
+    "semiconductor",
+    "automotive",
+    "consumer",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 90,
+    "automotive": 70,
+    "consumer": 50,
+    "energy": 30,
+    "manufacturing": 75,
+    "chemical": 40
+   },
+   "risk_score": 90,
+   "risk_level": "high",
+   "prev_score": 90,
+   "created_at": "2026-12-26T03:06:44.547556+00:00",
+   "insight": {
+    "why_it_matters": "미·중 간 반도체 및 첨단 기술 패권 경쟁이 심화되면서 글로벌 부품 수급과 장비 조달에 직접적인 차질이 발생할 수 있습니다.",
+    "business_impact": "반도체 수급 불안정은 전방 산업인 자동차 및 제조 기업의 생산 차질로 이어질 수 있으며, 중국의 보복 조치 구체화 시 현지 진출 기업의 운영 리스크가 증대됩니다.",
+    "recommended_actions": [
+     "미국의 대중국 반도체 수출 통제 법안의 세부 내용 및 통과 동향 파악",
+     "중국산 범용 부품 및 핵심 소재에 대한 의존도 분석 및 다변화 방안 수립",
+     "첨단 반도체 및 관련 장비 조달 계획 점검"
+    ],
+    "confidence": 0.85
+   }
+  },
+  {
+   "id": "LIVE-003",
+   "lat": 49.9808,
+   "lng": 36.2527,
+   "title": "우크라이나 발전소 공습 발생",
+   "source": "express.co.uk",
+   "sources": [
+    {
+     "url": "https://www.express.co.uk/news/world/2277091/russia-attacks-ukraine-power-plants-kharkiv-kyiv-amid-trump-energy-ceasefire",
+     "domain": "express.co.uk"
+    }
+   ],
+   "region": "우크라이나",
    "category": "oil_commodity",
-   "summary": "중국의 석유 수요 부진과 함께 탄소 배출량이 수십 년 만에 감소세를 기록함.",
+   "summary": "우크라이나 내 주요 발전소와 에너지 시설이 공격을 받으면서 전력 공급 인프라가 타격을 입음.",
    "impact_industries": [
     "automotive",
     "consumer",
@@ -271,145 +166,161 @@ window.LIVE_DATA = {
    ],
    "industry_scores": {
     "semiconductor": 30,
-    "automotive": 50,
-    "consumer": 40,
-    "energy": 85,
-    "manufacturing": 60,
-    "chemical": 75
+    "automotive": 40,
+    "consumer": 45,
+    "energy": 75,
+    "manufacturing": 65,
+    "chemical": 60
    },
-   "risk_score": 85,
+   "risk_score": 75,
    "risk_level": "high",
-   "prev_score": 85,
-   "created_at": "2026-12-25T03:12:03.663461+00:00",
+   "prev_score": 75,
+   "created_at": "2026-12-26T03:06:44.547556+00:00",
    "insight": {
-    "why_it_matters": "중국 내수 경기 둔화 및 에너지 전환 가속화가 글로벌 에너지 및 석유화학 시장의 수급 구조에 변화를 유발함.",
-    "business_impact": "중국향 석유화학 제품 및 에너지 수요 정체에 따른 수출 전략 재조정 필요.",
+    "why_it_matters": "동유럽 지역의 에너지 인프라 파괴는 지역 내 에너지 수급 불안을 야기하고 글로벌 에너지 및 원자재 시장 심리에 간접적인 영향을 미칩니다.",
+    "business_impact": "유럽 현지 공장을 운영하는 제조 및 화학 기업의 경우 전력 공급 불안정에 따른 가동 차질 가능성을 점검해야 합니다.",
     "recommended_actions": [
-     "중국 시장 내 석유화학 및 에너지 제품 수요 전망치 하향 조정 검토",
-     "비중국 지역으로의 수출 다변화 전략 점검"
-    ],
-    "confidence": 0.85
-   }
-  },
-  {
-   "id": "LIVE-008",
-   "lat": 52.35,
-   "lng": 4.91667,
-   "title": "네덜란드 법원의 메타 스마트글래스 판매 금지 판결",
-   "source": "politico.eu",
-   "sources": [
-    {
-     "url": "https://www.politico.eu/article/dutch-court-bans-sales-of-meta-smartglasses/",
-     "domain": "politico.eu"
-    }
-   ],
-   "region": "네덜란드",
-   "category": "sanctions",
-   "summary": "네덜란드 법원이 특정 스마트 기기의 판매 금지 처분을 내림.",
-   "impact_industries": [
-    "semiconductor",
-    "consumer"
-   ],
-   "industry_scores": {
-    "semiconductor": 40,
-    "automotive": 20,
-    "consumer": 70,
-    "energy": 10,
-    "manufacturing": 30,
-    "chemical": 10
-   },
-   "risk_score": 70,
-   "risk_level": "high",
-   "prev_score": 70,
-   "created_at": "2026-12-25T03:12:03.663461+00:00",
-   "insight": {
-    "why_it_matters": "유럽 시장 내 IT 하드웨어 및 웨어러블 기기에 대한 규제 리스크가 현실화됨.",
-    "business_impact": "유럽향 IT 기기 및 스마트 디바이스 관련 부품 공급망에 일시적인 수요 정체 발생 가능.",
-    "recommended_actions": [
-     "유럽 지역 IT 가전 및 웨어러블 규제 동향 모니터링",
-     "유럽향 제품의 현지 규격 및 컴플라이언스 사전 점검"
+     "유럽 지역 법인 및 협력업체의 에너지 공급망 안정성 확인",
+     "에너지 가격 변동에 따른 원가 영향 분석"
     ],
     "confidence": 0.75
    }
   },
   {
    "id": "LIVE-004",
-   "lat": 49.0,
-   "lng": 32.0,
-   "title": "러시아의 대EU 제재 대응 입국 금지 확대",
-   "source": "russiaherald.com",
+   "lat": 15.3547,
+   "lng": 44.2067,
+   "title": "예멘 연료 항구 공습으로 인명 피해 발생",
+   "source": "aljazeera.com",
    "sources": [
     {
-     "url": "http://www.russiaherald.com/news/279523557/russia-expands-entry-ban-list-in-response-to-eu-sanctions",
-     "domain": "russiaherald.com"
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+     "domain": "aljazeera.com"
     }
    ],
-   "region": "우크라이나",
-   "category": "sanctions",
-   "summary": "유럽연합의 대러시아 제재에 대응하여 러시아가 입국 금지 명단을 확대함.",
+   "region": "예멘",
+   "category": "maritime",
+   "summary": "예멘의 주요 연료 항구가 공격을 받아 인명 피해가 발생하며 홍해 인근 해상 및 항만 물류의 위험성이 지속되고 있음.",
    "impact_industries": [
+    "consumer",
     "energy",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 10,
-    "automotive": 20,
-    "consumer": 20,
-    "energy": 60,
-    "manufacturing": 40,
-    "chemical": 40
+    "semiconductor": 20,
+    "automotive": 30,
+    "consumer": 40,
+    "energy": 70,
+    "manufacturing": 60,
+    "chemical": 65
    },
-   "risk_score": 60,
-   "risk_level": "medium",
-   "prev_score": 60,
-   "created_at": "2026-12-25T03:12:03.663461+00:00",
+   "risk_score": 70,
+   "risk_level": "high",
+   "prev_score": 70,
+   "created_at": "2026-12-26T03:06:44.547556+00:00",
    "insight": {
-    "why_it_matters": "러시아와 서방 간의 제재 보복 악순환이 지속되면서 유럽 및 러시아 연계 공급망의 불확실성이 지속됨.",
-    "business_impact": "러시아-유럽 간 인력 이동 및 물류 서비스에 간접적인 지연 요인으로 작용.",
+    "why_it_matters": "홍해 및 아덴만 인근 항만 시설의 불안정성은 아시아와 유럽을 잇는 해상 물류 대동맥의 정상 가동을 방해합니다.",
+    "business_impact": "선박 우회 운항 강제로 인한 운송 기간 연장 및 물류비 상승 압력이 지속됩니다.",
     "recommended_actions": [
-     "러시아 및 인근 지역 출장자 안전 가이드라인 재점검",
-     "유럽-러시아 접경 지역 물류 이동 경로 리스크 확인"
+     "홍해 경유 노선의 우회 항로 유지 여부 및 스케줄 확인",
+     "해상 운송 지연을 반영한 안전 재고 확보"
+    ],
+    "confidence": 0.8
+   }
+  },
+  {
+   "id": "LIVE-006",
+   "lat": -42.0,
+   "lng": 174.0,
+   "title": "글로벌 사이버 보안 위협 고조 및 주요 기관 랜섬웨어 공격 발생",
+   "source": "odt.co.nz / tag911.ae / digit.in",
+   "sources": [
+    {
+     "url": "https://www.odt.co.nz/news/dunedin/allied-media-cyber-attack-holds-lessons-for-likely-ai-led-digital-hacker-pandemic-igghb9bo",
+     "domain": "odt.co.nz"
+    },
+    {
+     "url": "https://www.tag911.ae/news/local-news/cyber-security-council-urges-heightened-alert-over-potential-cyberattacks/",
+     "domain": "tag911.ae"
+    },
+    {
+     "url": "https://www.digit.in/news/general/rajasthan-govt-takes-down-over-100-websites-after-suspected-ransomware-attack-all-you-need-to-know.html",
+     "domain": "digit.in"
+    }
+   ],
+   "region": "인도",
+   "category": "cyber",
+   "summary": "인도 지역 내 대규모 웹사이트가 랜섬웨어 공격으로 다운되는 등 글로벌 각국에서 사이버 보안 경계령이 내려짐.",
+   "impact_industries": [
+    "semiconductor",
+    "automotive",
+    "consumer",
+    "energy",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 60,
+    "automotive": 60,
+    "consumer": 50,
+    "energy": 65,
+    "manufacturing": 70,
+    "chemical": 55
+   },
+   "risk_score": 70,
+   "risk_level": "high",
+   "prev_score": 70,
+   "created_at": "2026-12-26T03:06:44.547556+00:00",
+   "insight": {
+    "why_it_matters": "랜섬웨어 및 사이버 공격의 빈발은 기업의 IT 인프라와 공급망 데이터 관리 시스템에 직접적인 위협이 됩니다.",
+    "business_impact": "생산 관리 시스템(MES)이나 공급망 관리(SCM) 시스템이 사이버 공격을 받을 경우 조업 중단 및 기밀 유출로 인한 막대한 영업 손실이 발생할 수 있습니다.",
+    "recommended_actions": [
+     "전사 IT 및 OT(운영 기술) 보안 시스템 패치 상태 점검",
+     "핵심 공급망 데이터 및 백업 시스템의 오프라인 격리 상태 확인",
+     "임직원 대상 피싱 및 랜섬웨어 감염 예방 교육 실시"
     ],
     "confidence": 0.8
    }
   },
   {
    "id": "LIVE-005",
-   "lat": 5.55,
-   "lng": -0.216667,
-   "title": "가나 통신망 장애로 인한 정치·경제적 파장",
-   "source": "ghanamma.com",
+   "lat": 49.0,
+   "lng": 32.0,
+   "title": "러시아, 일본인 대상 무기한 입국 금지 조치 실시",
+   "source": "japantoday.com",
    "sources": [
     {
-     "url": "https://www.ghanamma.com/2026/12/24/mtn-ghana-outage-triggers-political-fallout-93/",
-     "domain": "ghanamma.com"
+     "url": "https://japantoday.com/category/politics/corrected-update1-russia-bars-15-japanese-from-entry-indefinitely-over-japan-sanctions",
+     "domain": "japantoday.com"
     }
    ],
-   "region": "가나",
-   "category": "cyber",
-   "summary": "가나 주요 통신사의 대규모 통신 장애 발생으로 현지 사회적 혼란과 정치적 파장이 일어남.",
-   "impact_industries": [],
+   "region": "러시아",
+   "category": "sanctions",
+   "summary": "러시아가 일본의 대러시아 제재에 대한 대응으로 일본인들에 대한 무기한 입국 금지 조치를 단행함.",
+   "impact_industries": [
+    "energy"
+   ],
    "industry_scores": {
-    "semiconductor": 10,
-    "automotive": 10,
-    "consumer": 30,
-    "energy": 20,
-    "manufacturing": 30,
-    "chemical": 10
+    "semiconductor": 20,
+    "automotive": 30,
+    "consumer": 20,
+    "energy": 40,
+    "manufacturing": 35,
+    "chemical": 30
    },
-   "risk_score": 30,
-   "risk_level": "low",
-   "prev_score": 30,
-   "created_at": "2026-12-25T03:12:03.663461+00:00",
+   "risk_score": 40,
+   "risk_level": "medium",
+   "prev_score": 40,
+   "created_at": "2026-12-26T03:06:44.547556+00:00",
    "insight": {
-    "why_it_matters": "아프리카 신흥 시장 내 인프라 취약성에 따른 비즈니스 연속성 중단 리스크를 시사함.",
-    "business_impact": "가나 현지 법인 및 파트너사의 통신 두절로 인한 업무 마비 및 물류 추적 차질.",
+    "why_it_matters": "러시아와 일본 간의 외교적 제재 및 맞대응 조치는 양국 간 비즈니스 환경과 인력 이동에 제약을 가합니다.",
+    "business_impact": "러시아 및 인접 지역에서 사업을 영위하거나 일본 파트너와 협력하는 기업의 인력 파견 및 관리 측면에서 간접적인 행정적 불편이 발생할 수 있습니다.",
     "recommended_actions": [
-     "가나 현지 법인 및 대리점과의 비상 연락망 점검",
-     "현지 통신 인프라 장애 대비 백업 통신 수단 마련"
+     "러시아-일본 간 제재 확산에 따른 인력 이동 및 출장 계획 점검",
+     "현지 법인의 규제 준수 여부 재확인"
     ],
-    "confidence": 0.75
+    "confidence": 0.7
    }
   }
  ]
