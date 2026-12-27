@@ -1,326 +1,258 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-26T03:06:44.547556+00:00",
+ "generatedAt": "2026-12-27T02:39:17.799406+00:00",
  "window": {
   "hours": 24,
   "files": 96,
-  "until": "2026-12-26T03:15:00+00:00"
+  "until": "2026-12-27T02:45:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
  "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 197,
+  "matched_events": 196,
   "by_category": {
-   "maritime": 93,
-   "cyber": 19,
-   "sanctions": 42,
-   "oil_commodity": 14,
-   "supply_chain": 21,
-   "fx_macro": 8
+   "supply_chain": 17,
+   "maritime": 113,
+   "sanctions": 32,
+   "oil_commodity": 12,
+   "fx_macro": 7,
+   "cyber": 15
   },
   "top_places": [
-   "Yemen",
-   "Iran",
-   "United States",
-   "China",
-   "India",
-   "Israel",
    "Saudi Arabia",
-   "Australia"
+   "Yemen",
+   "United States",
+   "Iran",
+   "India",
+   "China",
+   "Iraq",
+   "Cuba"
   ],
   "candidates": 30
  },
  "events": [
   {
-   "id": "LIVE-001",
-   "lat": 32.0,
-   "lng": 53.0,
-   "title": "호르무즈 해협 인근 유조선 공격 및 기뢰 폭발 발생",
-   "source": "aol.co.uk / iraqsun.com / thenationalnews.com / newdelhitimes.com",
-   "sources": [
-    {
-     "url": "https://www.aol.co.uk/articles/horror-iran-launches-strikes-tanker-155900000.html",
-     "domain": "aol.co.uk"
-    },
-    {
-     "url": "http://www.iraqsun.com/news/279524722/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc",
-     "domain": "iraqsun.com"
-    },
-    {
-     "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
-     "domain": "thenationalnews.com"
-    },
-    {
-     "url": "https://www.newdelhitimes.com/iran-says-mines-hit-four-more-tankers-strait-of-hormuz/",
-     "domain": "newdelhitimes.com"
-    }
-   ],
-   "region": "이란",
-   "category": "maritime",
-   "summary": "호르무즈 해협 인근에서 유조선 공격과 기뢰 폭발로 인한 선박 화재가 발생하며 중동 해상 물류 및 에너지 공급망 리스크가 고조되고 있음.",
-   "impact_industries": [
-    "semiconductor",
-    "automotive",
-    "consumer",
-    "energy",
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 40,
-    "automotive": 50,
-    "consumer": 60,
-    "energy": 90,
-    "manufacturing": 80,
-    "chemical": 85
-   },
-   "risk_score": 90,
-   "risk_level": "high",
-   "prev_score": 90,
-   "created_at": "2026-12-26T03:06:44.547556+00:00",
-   "insight": {
-    "why_it_matters": "호르무즈 해협은 글로벌 원유 및 석유화학 원료 수송의 핵심 요충지로, 해당 지역의 선박 피습과 기뢰 폭발은 에너지 가격 변동성을 확대하고 해상 운송 차질을 초래합니다.",
-    "business_impact": "원유 및 나프타 등 기초유분 수입 비용 증가로 이어져 국내 에너지 및 석유화학 산업의 원가 부담이 커지고, 물류비 상승으로 제조·소비재 전반의 수익성이 악화될 수 있습니다.",
-    "recommended_actions": [
-     "중동 노선 해상 운송편의 실시간 운항 상황 및 보안 등급 모니터링",
-     "에너지 및 화학 원부자재 재고 수준 점검 및 대체 공급선 검토",
-     "해상 운임 및 보험료 변동 추이에 따른 물류비 예산 재산정"
-    ],
-    "confidence": 0.85
-   }
-  },
-  {
    "id": "LIVE-002",
-   "lat": 52.5,
-   "lng": 5.75,
-   "title": "미국의 대중국 AI 반도체 및 장비 수출 규제 법안 추진과 중국의 보복 경고",
-   "source": "tomshardware.com / legalinsurrection.com / channelnewsasia.com",
+   "lat": 39.9289,
+   "lng": 116.388,
+   "title": "미국의 대중국 AI 반도체 수출 통제 강화 및 중국의 보복 경고",
+   "source": "politicalwire.com / wattsupwiththat.com / thestar.com.my / ibtimes.co.uk",
    "sources": [
     {
-     "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
-     "domain": "tomshardware.com"
+     "url": "https://politicalwire.com/2026/12/26/china-threatens-retaliation-over-ai-chip-restrictions/",
+     "domain": "politicalwire.com"
     },
     {
-     "url": "https://legalinsurrection.com/2026/12/china-threatens-resolute-countermeasures-over-u-s-ai-chip-export-restrictions/",
-     "domain": "legalinsurrection.com"
+     "url": "https://wattsupwiththat.com/2026/12/26/china-threatens-resolute-countermeasures-over-u-s-ai-chip-export-restrictions/",
+     "domain": "wattsupwiththat.com"
     },
     {
-     "url": "https://www.channelnewsasia.com/watch/us-china-tensions-beijing-warns-retaliation-if-trump-passes-bill-restrict-chips-china-6737016",
-     "domain": "channelnewsasia.com"
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/us-defence-bill-stalls-but-bundled-ai-chip-curbs-survive-what-comes-next",
+     "domain": "thestar.com.my"
+    },
+    {
+     "url": "https://www.ibtimes.co.uk/china-retaliation-us-ai-chip-export-bill-1841006",
+     "domain": "ibtimes.co.uk"
     }
    ],
    "region": "중국",
    "category": "supply_chain",
-   "summary": "미국이 AI 반도체 및 관련 장비 수출을 제한하는 포괄적 법안 추진을 예고하자, 중국이 이에 대한 단호한 보복 조치를 경고하며 기술 공급망 불확실성이 커지고 있음.",
+   "summary": "미국이 AI 반도체 관련 규제를 추진하고 있으며 이에 대해 중국 정부가 강력한 보복 조치를 예고함",
    "impact_industries": [
     "semiconductor",
     "automotive",
-    "consumer",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
     "semiconductor": 90,
-    "automotive": 70,
-    "consumer": 50,
-    "energy": 30,
-    "manufacturing": 75,
+    "automotive": 50,
+    "consumer": 30,
+    "energy": 20,
+    "manufacturing": 60,
     "chemical": 40
    },
    "risk_score": 90,
    "risk_level": "high",
    "prev_score": 90,
-   "created_at": "2026-12-26T03:06:44.547556+00:00",
+   "created_at": "2026-12-27T02:39:17.799406+00:00",
    "insight": {
-    "why_it_matters": "미·중 간 반도체 및 첨단 기술 패권 경쟁이 심화되면서 글로벌 부품 수급과 장비 조달에 직접적인 차질이 발생할 수 있습니다.",
-    "business_impact": "반도체 수급 불안정은 전방 산업인 자동차 및 제조 기업의 생산 차질로 이어질 수 있으며, 중국의 보복 조치 구체화 시 현지 진출 기업의 운영 리스크가 증대됩니다.",
+    "why_it_matters": "반도체 및 첨단 기술 공급망에 직접적인 타격을 주며 관련 전방 산업 전반으로 규제 리스크가 확산될 가능성 존재",
+    "business_impact": "첨단 반도체 조달 차질 및 미중 무역 갈등 심화에 따른 공급망 불확실성 증대",
     "recommended_actions": [
-     "미국의 대중국 반도체 수출 통제 법안의 세부 내용 및 통과 동향 파악",
-     "중국산 범용 부품 및 핵심 소재에 대한 의존도 분석 및 다변화 방안 수립",
-     "첨단 반도체 및 관련 장비 조달 계획 점검"
+     "AI 및 반도체 관련 부품 재고 수준 점검",
+     "미·중 수출입 규제 법안의 세부 내용 및 시행 시기 모니터링",
+     "대체 공급처 다변화 전략 수립"
+    ],
+    "confidence": 0.9
+   }
+  },
+  {
+   "id": "LIVE-003",
+   "lat": 60.0,
+   "lng": 100.0,
+   "title": "유럽연합(EU)의 러시아산 LNG 수입 금지 임박에 따른 러시아산 물량 급증",
+   "source": "gcaptain.com / moneycontrol.com",
+   "sources": [
+    {
+     "url": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/",
+     "domain": "gcaptain.com"
+    },
+    {
+     "url": "https://www.moneycontrol.com/world/russian-lng-tankers-race-to-reach-europe-before-january-1-import-ban-article-14111725.html",
+     "domain": "moneycontrol.com"
+    }
+   ],
+   "region": "러시아/유럽",
+   "category": "oil_commodity",
+   "summary": "EU의 수입 금지 조치 시행을 앞두고 러시아산 LNG 탱커들이 유럽으로 급히 이동 중",
+   "impact_industries": [
+    "energy",
+    "manufacturing",
+    "chemical"
+   ],
+   "industry_scores": {
+    "semiconductor": 10,
+    "automotive": 20,
+    "consumer": 25,
+    "energy": 80,
+    "manufacturing": 50,
+    "chemical": 60
+   },
+   "risk_score": 80,
+   "risk_level": "high",
+   "prev_score": 80,
+   "created_at": "2026-12-27T02:39:17.799406+00:00",
+   "insight": {
+    "why_it_matters": "글로벌 에너지 시장의 수급 구조 재편과 단기 가격 변동성을 유발하여 에너지 집약적 산업에 영향",
+    "business_impact": "글로벌 LNG 및 에너지 가격의 단기적 수급 불안 및 물류비용 변동",
+    "recommended_actions": [
+     "글로벌 에너지 및 LNG 가격 동향 추적",
+     "에너지 비용 변동에 따른 제조 원가 영향 분석",
+     "장기 에너지 조달 계약 조건 재검토"
     ],
     "confidence": 0.85
    }
   },
   {
-   "id": "LIVE-003",
-   "lat": 49.9808,
-   "lng": 36.2527,
-   "title": "우크라이나 발전소 공습 발생",
-   "source": "express.co.uk",
+   "id": "LIVE-001",
+   "lat": 24.6408,
+   "lng": 46.7728,
+   "title": "예멘 후티 반군의 사우디 리야드 미사일 공격으로 인명 피해 발생",
+   "source": "bignewsnetwork.com / zerohedge.com / thepeninsulaqatar.com / al-monitor.com / en",
    "sources": [
     {
-     "url": "https://www.express.co.uk/news/world/2277091/russia-attacks-ukraine-power-plants-kharkiv-kyiv-amid-trump-energy-ceasefire",
-     "domain": "express.co.uk"
+     "url": "http://www.bignewsnetwork.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd",
+     "domain": "bignewsnetwork.com"
+    },
+    {
+     "url": "https://www.zerohedge.com/geopolitical/houthi-cruise-missile-attack-riyadh-kills-two-women-injures-24",
+     "domain": "zerohedge.com"
+    },
+    {
+     "url": "http://thepeninsulaqatar.com/article/26/12/2026/qatar-strongly-condemns-houthi-attack-on-saudi-arabias-riyadh-region",
+     "domain": "thepeninsulaqatar.com"
+    },
+    {
+     "url": "https://www.al-monitor.com/originals/2026/12/two-women-killed-riyadh-shrapnel-intercepted-houthi-missile",
+     "domain": "al-monitor.com"
+    },
+    {
+     "url": "https://en.dailypakistan.com.pk/26-Dec-2026/riyadh-under-fire-as-houthi-missile-interception-leaves-2-women-dead-over-20-injured",
+     "domain": "en.dailypakistan.com.pk"
+    },
+    {
+     "url": "https://gulfnews.com/world/gulf/saudi/two-women-killed-24-injured-by-debris-from-intercepted-houthi-missile-in-riyadh-1.500796910",
+     "domain": "gulfnews.com"
+    },
+    {
+     "url": "https://kvia.com/news/us-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/",
+     "domain": "kvia.com"
+    },
+    {
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/",
+     "domain": "thenationalnews.com"
+    },
+    {
+     "url": "https://article.wn.com/view/2026/12/26/2_women_killed_24_injured_after_debris_from_Houthi_missile_f/",
+     "domain": "article.wn.com"
+    },
+    {
+     "url": "https://www.siasat.com/saudi-arabia-shoot-down-houthi-cruise-missile-bound-for-riyadh-3608562/",
+     "domain": "siasat.com"
     }
    ],
-   "region": "우크라이나",
-   "category": "oil_commodity",
-   "summary": "우크라이나 내 주요 발전소와 에너지 시설이 공격을 받으면서 전력 공급 인프라가 타격을 입음.",
+   "region": "사우디아라비아",
+   "category": "maritime",
+   "summary": "예멘 후티 반군이 발사한 미사일/잔해로 인해 사우디아라비아 리야드에서 사망자와 부상자가 발생하며 중동 지역 지정학적 긴장이 고조됨",
    "impact_industries": [
-    "automotive",
-    "consumer",
     "energy",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 30,
-    "automotive": 40,
-    "consumer": 45,
+    "semiconductor": 10,
+    "automotive": 20,
+    "consumer": 15,
     "energy": 75,
-    "manufacturing": 65,
-    "chemical": 60
+    "manufacturing": 40,
+    "chemical": 45
    },
    "risk_score": 75,
    "risk_level": "high",
    "prev_score": 75,
-   "created_at": "2026-12-26T03:06:44.547556+00:00",
+   "created_at": "2026-12-27T02:39:17.799406+00:00",
    "insight": {
-    "why_it_matters": "동유럽 지역의 에너지 인프라 파괴는 지역 내 에너지 수급 불안을 야기하고 글로벌 에너지 및 원자재 시장 심리에 간접적인 영향을 미칩니다.",
-    "business_impact": "유럽 현지 공장을 운영하는 제조 및 화학 기업의 경우 전력 공급 불안정에 따른 가동 차질 가능성을 점검해야 합니다.",
+    "why_it_matters": "중동 지역의 안보 불안은 원유 공급망과 해상 물류의 변동성을 직접적으로 자극하여 에너지 및 제조 원가에 영향을 미침",
+    "business_impact": "중동발 에너지 수급 불안정화로 인한 유가 변동성 확대 및 해상 운송 리스크 증가",
     "recommended_actions": [
-     "유럽 지역 법인 및 협력업체의 에너지 공급망 안정성 확인",
-     "에너지 가격 변동에 따른 원가 영향 분석"
+     "중동 경유 해상 운송 경로의 실시간 보안 상황 모니터링",
+     "원유 및 에너지 수급 계약의 비상 대응 계획 점검",
+     "대체 운송 경로 및 공급선 검토"
     ],
-    "confidence": 0.75
+    "confidence": 0.85
    }
   },
   {
    "id": "LIVE-004",
-   "lat": 15.3547,
-   "lng": 44.2067,
-   "title": "예멘 연료 항구 공습으로 인명 피해 발생",
-   "source": "aljazeera.com",
+   "lat": 18.975,
+   "lng": 72.8258,
+   "title": "오만 인근 해상 선박 공격 및 인도 선원 실종 사건 발생",
+   "source": "arabnews.com",
    "sources": [
     {
-     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-     "domain": "aljazeera.com"
+     "url": "https://www.arabnews.com/world/indian-seafarers-groups-raise-concerns-after-sailors-go-missing-following-vessel-attack-off-oman-3017842",
+     "domain": "arabnews.com"
     }
    ],
-   "region": "예멘",
+   "region": "오만",
    "category": "maritime",
-   "summary": "예멘의 주요 연료 항구가 공격을 받아 인명 피해가 발생하며 홍해 인근 해상 및 항만 물류의 위험성이 지속되고 있음.",
+   "summary": "오만 인근 해역에서 선박이 공격을 받아 선원이 실종되는 등 중동 해상 항로의 안전 위험 노출",
    "impact_industries": [
-    "consumer",
     "energy",
-    "manufacturing",
-    "chemical"
+    "manufacturing"
    ],
    "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 30,
-    "consumer": 40,
-    "energy": 70,
-    "manufacturing": 60,
-    "chemical": 65
+    "semiconductor": 10,
+    "automotive": 20,
+    "consumer": 15,
+    "energy": 60,
+    "manufacturing": 40,
+    "chemical": 35
    },
-   "risk_score": 70,
-   "risk_level": "high",
-   "prev_score": 70,
-   "created_at": "2026-12-26T03:06:44.547556+00:00",
-   "insight": {
-    "why_it_matters": "홍해 및 아덴만 인근 항만 시설의 불안정성은 아시아와 유럽을 잇는 해상 물류 대동맥의 정상 가동을 방해합니다.",
-    "business_impact": "선박 우회 운항 강제로 인한 운송 기간 연장 및 물류비 상승 압력이 지속됩니다.",
-    "recommended_actions": [
-     "홍해 경유 노선의 우회 항로 유지 여부 및 스케줄 확인",
-     "해상 운송 지연을 반영한 안전 재고 확보"
-    ],
-    "confidence": 0.8
-   }
-  },
-  {
-   "id": "LIVE-006",
-   "lat": -42.0,
-   "lng": 174.0,
-   "title": "글로벌 사이버 보안 위협 고조 및 주요 기관 랜섬웨어 공격 발생",
-   "source": "odt.co.nz / tag911.ae / digit.in",
-   "sources": [
-    {
-     "url": "https://www.odt.co.nz/news/dunedin/allied-media-cyber-attack-holds-lessons-for-likely-ai-led-digital-hacker-pandemic-igghb9bo",
-     "domain": "odt.co.nz"
-    },
-    {
-     "url": "https://www.tag911.ae/news/local-news/cyber-security-council-urges-heightened-alert-over-potential-cyberattacks/",
-     "domain": "tag911.ae"
-    },
-    {
-     "url": "https://www.digit.in/news/general/rajasthan-govt-takes-down-over-100-websites-after-suspected-ransomware-attack-all-you-need-to-know.html",
-     "domain": "digit.in"
-    }
-   ],
-   "region": "인도",
-   "category": "cyber",
-   "summary": "인도 지역 내 대규모 웹사이트가 랜섬웨어 공격으로 다운되는 등 글로벌 각국에서 사이버 보안 경계령이 내려짐.",
-   "impact_industries": [
-    "semiconductor",
-    "automotive",
-    "consumer",
-    "energy",
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 60,
-    "automotive": 60,
-    "consumer": 50,
-    "energy": 65,
-    "manufacturing": 70,
-    "chemical": 55
-   },
-   "risk_score": 70,
-   "risk_level": "high",
-   "prev_score": 70,
-   "created_at": "2026-12-26T03:06:44.547556+00:00",
-   "insight": {
-    "why_it_matters": "랜섬웨어 및 사이버 공격의 빈발은 기업의 IT 인프라와 공급망 데이터 관리 시스템에 직접적인 위협이 됩니다.",
-    "business_impact": "생산 관리 시스템(MES)이나 공급망 관리(SCM) 시스템이 사이버 공격을 받을 경우 조업 중단 및 기밀 유출로 인한 막대한 영업 손실이 발생할 수 있습니다.",
-    "recommended_actions": [
-     "전사 IT 및 OT(운영 기술) 보안 시스템 패치 상태 점검",
-     "핵심 공급망 데이터 및 백업 시스템의 오프라인 격리 상태 확인",
-     "임직원 대상 피싱 및 랜섬웨어 감염 예방 교육 실시"
-    ],
-    "confidence": 0.8
-   }
-  },
-  {
-   "id": "LIVE-005",
-   "lat": 49.0,
-   "lng": 32.0,
-   "title": "러시아, 일본인 대상 무기한 입국 금지 조치 실시",
-   "source": "japantoday.com",
-   "sources": [
-    {
-     "url": "https://japantoday.com/category/politics/corrected-update1-russia-bars-15-japanese-from-entry-indefinitely-over-japan-sanctions",
-     "domain": "japantoday.com"
-    }
-   ],
-   "region": "러시아",
-   "category": "sanctions",
-   "summary": "러시아가 일본의 대러시아 제재에 대한 대응으로 일본인들에 대한 무기한 입국 금지 조치를 단행함.",
-   "impact_industries": [
-    "energy"
-   ],
-   "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 30,
-    "consumer": 20,
-    "energy": 40,
-    "manufacturing": 35,
-    "chemical": 30
-   },
-   "risk_score": 40,
+   "risk_score": 60,
    "risk_level": "medium",
-   "prev_score": 40,
-   "created_at": "2026-12-26T03:06:44.547556+00:00",
+   "prev_score": 60,
+   "created_at": "2026-12-27T02:39:17.799406+00:00",
    "insight": {
-    "why_it_matters": "러시아와 일본 간의 외교적 제재 및 맞대응 조치는 양국 간 비즈니스 환경과 인력 이동에 제약을 가합니다.",
-    "business_impact": "러시아 및 인접 지역에서 사업을 영위하거나 일본 파트너와 협력하는 기업의 인력 파견 및 관리 측면에서 간접적인 행정적 불편이 발생할 수 있습니다.",
+    "why_it_matters": "중동 및 아시아를 잇는 주요 해상 물류 요충지에서의 안보 위협은 화물 운송 지연 및 보험료 상승으로 직결됨",
+    "business_impact": "해상 운송 보험료 인상 압박 및 물류비 상승, 화물 인도 지연 리스크",
     "recommended_actions": [
-     "러시아-일본 간 제재 확산에 따른 인력 이동 및 출장 계획 점검",
-     "현지 법인의 규제 준수 여부 재확인"
+     "해운사를 통한 해당 해역 운항 선박 안전 현황 확인",
+     "해상 적하보험 요율 변동 추이 모니터링",
+     "비상 대체 항로 수립 여부 점검"
     ],
-    "confidence": 0.7
+    "confidence": 0.8
    }
   }
  ]
