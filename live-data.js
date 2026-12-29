@@ -1,167 +1,145 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-28T02:54:35.967213+00:00",
+ "generatedAt": "2026-12-29T04:41:46.606709+00:00",
  "window": {
   "hours": 24,
   "files": 96,
-  "until": "2026-12-28T03:00:00+00:00"
+  "until": "2026-12-29T04:45:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
  "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 316,
+  "matched_events": 412,
   "by_category": {
-   "maritime": 129,
-   "sanctions": 55,
-   "fx_macro": 8,
-   "oil_commodity": 21,
-   "supply_chain": 53,
-   "cyber": 50
+   "sanctions": 89,
+   "maritime": 112,
+   "oil_commodity": 40,
+   "supply_chain": 88,
+   "fx_macro": 51,
+   "cyber": 32
   },
   "top_places": [
    "United States",
-   "Yemen",
-   "India",
    "China",
-   "Saudi Arabia",
    "Cuba",
-   "Russia",
-   "Iran"
+   "Iran",
+   "India",
+   "Mozambique",
+   "Saudi Arabia",
+   "Yemen"
   ],
   "candidates": 30
  },
  "events": [
   {
-   "id": "LIVE-001",
-   "lat": 39.9289,
-   "lng": 116.388,
-   "title": "미국 대중국 AI 반도체 수출 통제 법안 및 중국의 희토류 대응",
-   "source": "foxsanantonio.com / kathmandupost.com / naturalnews.com / thedailybeast.com / ec",
+   "id": "LIVE-006",
+   "lat": 26.1799,
+   "lng": 56.2477,
+   "title": "오만만 호르무즈 해협 인근에서 유조선 2척 폭발 사고 발생",
+   "source": "middleeasteye.net",
    "sources": [
     {
-     "url": "https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
-     "domain": "foxsanantonio.com"
-    },
-    {
-     "url": "https://kathmandupost.com/world/2026/12/28/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
-     "domain": "kathmandupost.com"
-    },
-    {
-     "url": "https://www.naturalnews.com/2026-12-27-trump-leaves-decision-ai-chip-export-curbs.html",
-     "domain": "naturalnews.com"
-    },
-    {
-     "url": "https://www.thedailybeast.com/trump-sets-off-alarm-bells-with-frantic-text-to-republicans-about-chip-export-bill",
-     "domain": "thedailybeast.com"
-    },
-    {
-     "url": "https://econotimes.com/Trump-Says-He-Will-Not-Sign-China-Chip-Export-Control-Bill-1790006",
-     "domain": "econotimes.com"
-    },
-    {
-     "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
-     "domain": "cbsnews.com"
-    },
-    {
-     "url": "https://investinglive.com/commodities/beijing-s-no-rare-earth-s-for-you-option-hangs-over-trump-s-ai-chip-decision/",
-     "domain": "investinglive.com"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-explode-near-oman-strait-hormuz-irgc",
+     "domain": "middleeasteye.net"
     }
    ],
-   "region": "중국",
-   "category": "supply_chain",
-   "summary": "트럼프 당선인이 대중국 반도체 수출 통제 법안에 직접 서명하지 않고 자동 발효되도록 방치하면서 중국의 희토류 등 맞대응 카드가 부각되고 있다.",
+   "region": "오만",
+   "category": "maritime",
+   "summary": "전략적 원유 수송로인 호르무즈 해협 인근 오만만에서 유조선 두 척이 폭발하는 사고가 발생함.",
    "impact_industries": [
-    "semiconductor",
-    "automotive",
-    "consumer",
+    "energy",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 90,
-    "automotive": 60,
-    "consumer": 40,
-    "energy": 30,
+    "semiconductor": 10,
+    "automotive": 30,
+    "consumer": 20,
+    "energy": 95,
     "manufacturing": 70,
-    "chemical": 50
+    "chemical": 80
+   },
+   "risk_score": 95,
+   "risk_level": "high",
+   "prev_score": 95,
+   "created_at": "2026-12-29T04:41:46.606709+00:00",
+   "insight": {
+    "why_it_matters": "핵심 원유 수송 목인 호르무즈 해협의 지정학적 리스크가 급증하며 글로벌 에너지 공급망에 직접적인 타격 우려.",
+    "business_impact": "유가 급등 및 중동발 해상 운송비, 보험료 상승 압박.",
+    "recommended_actions": [
+     "중동 발송 해상 화물의 운송 경로 및 안전 현황 확인",
+     "유가 상승에 따른 원부자재 비용 변동 시나리오 작성",
+     "해상 보험료 인상 여부 모니터링"
+    ],
+    "confidence": 0.9
+   }
+  },
+  {
+   "id": "LIVE-001",
+   "lat": 35.0,
+   "lng": 105.0,
+   "title": "싱가포르, 엔비디아 AI 서버 및 반도체 불법 이전 혐의로 메가스피드 기소",
+   "source": "talkradio1059.iheart.com / nbcnews.com / livemint.com",
+   "sources": [
+    {
+     "url": "https://talkradio1059.iheart.com/content/2026-12-28-prosecutors-charge-megaspeed-in-singapore-over-nvidia-chips/",
+     "domain": "talkradio1059.iheart.com"
+    },
+    {
+     "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+     "domain": "nbcnews.com"
+    },
+    {
+     "url": "https://www.livemint.com/companies/news/chip-smuggling-scandal-singapore-charges-megaspeed-over-illegal-transfer-of-ai-servers-worth-160-million-to-china-11798507008605.html",
+     "domain": "livemint.com"
+    }
+   ],
+   "region": "싱가포르",
+   "category": "supply_chain",
+   "summary": "싱가포르 검찰이 대규모 AI 서버와 엔비디아 칩을 중국으로 불법 이전하려 한 혐의로 메가스피드를 정식 기소함.",
+   "impact_industries": [
+    "semiconductor",
+    "manufacturing"
+   ],
+   "industry_scores": {
+    "semiconductor": 90,
+    "automotive": 20,
+    "consumer": 10,
+    "energy": 10,
+    "manufacturing": 40,
+    "chemical": 10
    },
    "risk_score": 90,
    "risk_level": "high",
-   "prev_score": 90,
-   "created_at": "2026-12-28T02:54:35.967213+00:00",
+   "prev_score": 80,
+   "created_at": "2026-12-29T04:41:46.606709+00:00",
    "insight": {
-    "why_it_matters": "반도체 장비 및 소재 공급망에 직접적인 타격이 예상되며, 중국의 희토류 수출 통제 가능성으로 인해 제조 전반의 원가 압박이 가중될 수 있다.",
-    "business_impact": "대중국 수출 의존도가 높은 반도체 및 관련 부품 기업의 공급망 차질 및 조달 비용 상승 우려.",
+    "why_it_matters": "미국의 대중국 반도체 수출 통제망을 우회하려는 밀수 경로가 적발된 사례로, 싱가포르 등 주요 중계지의 규제 집행이 강화될 것임.",
+    "business_impact": "중계 무역을 통해 반도체를 수급하는 기업들의 물류 지연 및 통관 검사 강화 가능성 증대.",
     "recommended_actions": [
-     "대중국 반도체 및 소재 재고 수준 점검",
-     "희토류 등 핵심 광물 대체 공급처 다변화 검토",
-     "미국 및 중국의 추가 제재 조치 모니터링",
-     "법안 자동 발효에 따른 물류 및 통관 지연 가능성 대비"
+     "싱가포르 및 동남아 우회 경로의 수출입 서류 적법성 점검",
+     "반도체 및 AI 서버 품목의 최종 사용자 확인서 철저 관리",
+     "세관 통관 지연에 대비한 안전 재고 확보"
     ],
-    "confidence": 0.85
+    "confidence": 0.95
    }
   },
   {
    "id": "LIVE-002",
-   "lat": 35.75,
-   "lng": 51.5148,
-   "title": "미국의 대이란 석유 수출 제재 강화",
-   "source": "newseveryday.com",
+   "lat": 55.7522,
+   "lng": 37.6156,
+   "title": "유럽, 가스 재고 최저 수준 속 러시아산 LNG 금지 조치 시행",
+   "source": "oilprice.com",
    "sources": [
     {
-     "url": "https://www.newseveryday.com/articles/65226/20261223/u-s-sanctions-strategy-cripples-iran-s-global-oil-revenue-streams.htm",
-     "domain": "newseveryday.com"
+     "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+     "domain": "oilprice.com"
     }
    ],
-   "region": "이란",
-   "category": "sanctions",
-   "summary": "미국의 대외 제재 전략이 이란의 글로벌 석유 수익 구조를 강하게 압박하고 있다.",
+   "region": "러시아/유럽",
+   "category": "oil_commodity",
+   "summary": "유럽 내 가스 저장고가 5년 내 최저치를 기록한 상황에서 러시아산 LNG 금지 조치가 본격적으로 적용됨.",
    "impact_industries": [
-    "automotive",
-    "energy",
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 40,
-    "consumer": 30,
-    "energy": 85,
-    "manufacturing": 60,
-    "chemical": 75
-   },
-   "risk_score": 85,
-   "risk_level": "high",
-   "prev_score": 85,
-   "created_at": "2026-12-28T02:54:35.967213+00:00",
-   "insight": {
-    "why_it_matters": "글로벌 원유 수급 불안정을 초래하여 에너지 가격 변동성을 높이고, 석유화학 원료 가격에 직접적인 영향을 준다.",
-    "business_impact": "에너지 비용 상승 및 석유화학 제품 원가 부담 증가.",
-    "recommended_actions": [
-     "원유 및 에너지 수급선 다변화 계약 검토",
-     "석유화학 제품 가격 변동에 따른 마진 방어 전략 수립",
-     "중동 지정학 리스크에 따른 해상 운송 비용 모니터링"
-    ],
-    "confidence": 0.8
-   }
-  },
-  {
-   "id": "LIVE-004",
-   "lat": 32.0,
-   "lng": 53.0,
-   "title": "호르무즈 해협 해상 위협 지속",
-   "source": "arabtimesonline.com",
-   "sources": [
-    {
-     "url": "https://www.arabtimesonline.com/news/strait-of-hormuz-threat-remains-severe-as-16-vessels-hit-since-dec-1-maritime-incidents-total-251/",
-     "domain": "arabtimesonline.com"
-    }
-   ],
-   "region": "이란",
-   "category": "maritime",
-   "summary": "호르무즈 해협에서의 선박 피격 사건 등 해상 위협이 지속되면서 물류 차질 우려가 커지고 있다.",
-   "impact_industries": [
-    "automotive",
     "consumer",
     "energy",
     "manufacturing",
@@ -169,42 +147,85 @@ window.LIVE_DATA = {
    ],
    "industry_scores": {
     "semiconductor": 20,
-    "automotive": 50,
+    "automotive": 30,
     "consumer": 40,
     "energy": 85,
-    "manufacturing": 60,
+    "manufacturing": 75,
     "chemical": 70
    },
    "risk_score": 85,
    "risk_level": "high",
    "prev_score": 85,
-   "created_at": "2026-12-28T02:54:35.967213+00:00",
+   "created_at": "2026-12-29T04:41:46.606709+00:00",
    "insight": {
-    "why_it_matters": "중동발 해상 물류의 핵심 목구멍인 호르무즈 해협의 불안정은 원유 및 화물 운송의 우회와 비용 급증을 유발한다.",
-    "business_impact": "중동발 원유 및 원자재 수송 지연, 해상 운임 및 보험료 상승.",
+    "why_it_matters": "유럽 지역의 에너지 공급 부족 심화 및 글로벌 에너지 가격 변동성 확대 요인으로 작용함.",
+    "business_impact": "유럽에 생산 거점을 둔 제조 및 화학 기업의 에너지 비용 상승 압박.",
     "recommended_actions": [
-     "중동 항로 이용 화물의 우회 경로 확보",
-     "해상 보험료 인상분 반영 계약 검토",
-     "비상 물류 대응 팀 운영"
+     "유럽 법인의 에너지 수급 비용 변동 모니터링",
+     "에너지 효율화 및 대체 연료 전환 가능성 검토",
+     "글로벌 에너지 가격 급등에 따른 원가 상승분 반영 여부 검토"
+    ],
+    "confidence": 0.9
+   }
+  },
+  {
+   "id": "LIVE-003",
+   "lat": 30.7807,
+   "lng": 121.102,
+   "title": "미국, 중국 주요 메모리 칩 제조업체 제재 일부 해제",
+   "source": "emsnow.com",
+   "sources": [
+    {
+     "url": "https://www.emsnow.com/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors/",
+     "domain": "emsnow.com"
+    }
+   ],
+   "region": "중국",
+   "category": "supply_chain",
+   "summary": "미국이 연방 계약업체들에 대한 DRAM 공급 원활화를 위해 중국 주요 메모리 칩 메이커에 대한 제재를 일부 해제함.",
+   "impact_industries": [
+    "semiconductor",
+    "automotive",
+    "manufacturing"
+   ],
+   "industry_scores": {
+    "semiconductor": 85,
+    "automotive": 40,
+    "consumer": 30,
+    "energy": 10,
+    "manufacturing": 50,
+    "chemical": 20
+   },
+   "risk_score": 85,
+   "risk_level": "high",
+   "prev_score": 90,
+   "created_at": "2026-12-29T04:41:46.606709+00:00",
+   "insight": {
+    "why_it_matters": "미중 반도체 공급망 통제 정책의 미세 조정 가능성을 보여주며, 특정 품목의 수급 숨통이 트일 수 있음.",
+    "business_impact": "글로벌 메모리 반도체 가격 및 조달 환경에 혼조세 또는 유연성 부여.",
+    "recommended_actions": [
+     "메모리 반도체 조달선 다변화 전략 재점검",
+     "미국 연방 계약 연계 공급망의 규제 변화 주시",
+     "DRAM 가격 변동성에 따른 구매 계약 조건 협상"
     ],
     "confidence": 0.85
    }
   },
   {
-   "id": "LIVE-003",
-   "lat": 60.0,
-   "lng": 100.0,
-   "title": "러시아산 LNG 탱커의 EU 항구 진입 러시",
-   "source": "hellenicshippingnews.com",
+   "id": "LIVE-005",
+   "lat": 32.0,
+   "lng": 53.0,
+   "title": "이란, 에너지 부족 심화로 정부 사무실 및 기관 재폐쇄",
+   "source": "naharnet.com",
    "sources": [
     {
-     "url": "https://www.hellenicshippingnews.com/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban/",
-     "domain": "hellenicshippingnews.com"
+     "url": "https://naharnet.com/stories/en/324582-iran-to-close-offices-again-over-energy-shortage",
+     "domain": "naharnet.com"
     }
    ],
-   "region": "러시아",
-   "category": "maritime",
-   "summary": "내년 1월 1일 금지 조치를 앞두고 러시아산 LNG 운송 선박들이 유럽 항구로 급하게 이동하고 있다.",
+   "region": "이란",
+   "category": "oil_commodity",
+   "summary": "심각한 에너지 부족 문제로 인해 이란 정부가 사무실과 기관을 다시 폐쇄하기로 결정함.",
    "impact_industries": [
     "energy",
     "manufacturing",
@@ -213,7 +234,7 @@ window.LIVE_DATA = {
    "industry_scores": {
     "semiconductor": 10,
     "automotive": 20,
-    "consumer": 30,
+    "consumer": 10,
     "energy": 80,
     "manufacturing": 50,
     "chemical": 60
@@ -221,58 +242,55 @@ window.LIVE_DATA = {
    "risk_score": 80,
    "risk_level": "high",
    "prev_score": 80,
-   "created_at": "2026-12-28T02:54:35.967213+00:00",
+   "created_at": "2026-12-29T04:41:46.606709+00:00",
    "insight": {
-    "why_it_matters": "연말 일시적인 물량 집중으로 인해 유럽 항만 혼잡이 발생하고 향후 글로벌 LNG 수급 경로에 변화가 생긴다.",
-    "business_impact": "유럽 지역 에너지 물류 지연 및 글로벌 에너지 가격 변동성 확대 가능성.",
+    "why_it_matters": "중동 지역의 만성적인 에너지 및 전력난이 행정 및 산업 마비로 이어지며 지역 공급망 불안정성 가중.",
+    "business_impact": "중동 인근 지역 원유 및 가스 관련 행정 절차 지연 가능성.",
     "recommended_actions": [
-     "유럽 항만 물류 상황 점검",
-     "동절기 에너지 가격 변동 대비",
-     "대체 에너지 조달 방안 검토"
+     "중동 지역 연계 공급망 및 물류 행정 지연 리스크 파악",
+     "원유 및 원자재 시장 수급 동향 모니터링",
+     "대체 조달선 확보 방안 사전 검토"
     ],
-    "confidence": 0.8
+    "confidence": 0.85
    }
   },
   {
-   "id": "LIVE-005",
+   "id": "LIVE-004",
    "lat": 1.366667,
    "lng": 103.8,
-   "title": "싱가포르 엔비디아 반도체 밀수 스캔들 연루 클라우드 기업 조사",
-   "source": "thestar.com.my",
+   "title": "싱가포르, 메이뱅크 사이버 침해 이후 금융기관에 주의보 발령",
+   "source": "channelnewsasia.com",
    "sources": [
     {
-     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/singapore-to-charge-megaspeed-on-monday-dec-28-cloud-firm-at-centre-of-nvdia-chip-smuggling-scandal",
-     "domain": "thestar.com.my"
+     "url": "https://www.channelnewsasia.com/watch/singapore-alerts-financial-institutions-take-precautions-after-maybank-cyber-breach-6739896",
+     "domain": "channelnewsasia.com"
     }
    ],
    "region": "싱가포르",
-   "category": "supply_chain",
-   "summary": "싱가포르 당국이 엔비디아 반도체 밀수 스캔들의 중심에 있는 클라우드 기업에 대한 조치를 진행 중이다.",
-   "impact_industries": [
-    "semiconductor",
-    "manufacturing"
-   ],
+   "category": "cyber",
+   "summary": "싱가포르 내 금융기관들이 최근 발생한 메이뱅크 사이버 침해 사건과 관련해 보안 주의보를 발령하고 예방 조치에 나섬.",
+   "impact_industries": [],
    "industry_scores": {
-    "semiconductor": 80,
-    "automotive": 30,
+    "semiconductor": 20,
+    "automotive": 10,
     "consumer": 20,
-    "energy": 10,
-    "manufacturing": 40,
+    "energy": 20,
+    "manufacturing": 30,
     "chemical": 10
    },
-   "risk_score": 80,
-   "risk_level": "high",
-   "prev_score": 80,
-   "created_at": "2026-12-28T02:54:35.967213+00:00",
+   "risk_score": 30,
+   "risk_level": "low",
+   "prev_score": 30,
+   "created_at": "2026-12-29T04:41:46.606709+00:00",
    "insight": {
-    "why_it_matters": "글로벌 반도체 우회 수출 및 불법 유통 경로에 대한 각국 규제 당국의 감시가 강화되고 있음을 시사한다.",
-    "business_impact": "아시아 지역 반도체 유통망 투명성 제고 요구 및 관련 기업의 컴플라이언스 비용 증가.",
+    "why_it_matters": "동남아 지역에 진출한 글로벌 기업들의 금융 거래 및 자금 관리 시스템에 대한 사이버 보안 리스크가 부각됨.",
+    "business_impact": "현지 자회사 및 물류 파트너사의 금융 IT 시스템 보안 강화 요구 증대.",
     "recommended_actions": [
-     "반도체 최종 사용처 및 유통 파트너 컴플라이언스 재점검",
-     "아시아 지역 물류 및 우회 수출 리스크 관리 강화",
-     "현지 규제 당국 동향 모니터링"
+     "동남아 진출 법인의 금융 결제 및 IT 인프라 보안 점검",
+     "임직원 대상 피싱 및 사이버 위협 교육 실시",
+     "핵심 협력사의 보안 취약점 여부 확인"
     ],
-    "confidence": 0.75
+    "confidence": 0.85
    }
   }
  ]
