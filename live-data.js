@@ -1,367 +1,286 @@
 // 자동 생성 파일 (scripts/update_live.py) — 직접 수정하지 마세요
 window.LIVE_DATA = {
- "generatedAt": "2026-12-31T03:44:27.566151+00:00",
+ "generatedAt": "2027-01-01T03:50:41.497579+00:00",
  "window": {
   "hours": 24,
   "files": 96,
-  "until": "2026-12-31T03:45:00+00:00"
+  "until": "2027-01-01T04:00:00+00:00"
  },
  "source": "GDELT 2.0 Events (15분 단위 공개 파일)",
  "model": "gemini-2.5-flash",
  "stats": {
-  "matched_events": 436,
+  "matched_events": 362,
   "by_category": {
-   "maritime": 196,
-   "cyber": 31,
-   "fx_macro": 44,
-   "sanctions": 63,
-   "oil_commodity": 57,
-   "supply_chain": 45
+   "sanctions": 101,
+   "oil_commodity": 52,
+   "fx_macro": 41,
+   "maritime": 92,
+   "supply_chain": 43,
+   "cyber": 33
   },
   "top_places": [
    "United States",
+   "Canada",
+   "China",
    "Saudi Arabia",
-   "Yemen",
-   "India",
    "Iran",
+   "Yemen",
    "Russia",
-   "Cuba",
-   "China"
+   "Cuba"
   ],
   "candidates": 30
  },
  "events": [
   {
-   "id": "LIVE-001",
-   "lat": 15.5,
-   "lng": 47.5,
-   "title": "예멘 후티 반군의 사우디 항구 및 에너지 시설 공격 위협과 해상 물류 차질",
-   "source": "arabtimesonline.com / kosovarja-ks.com / middleeasteye.net / article.wn.com / hi",
+   "id": "LIVE-002",
+   "lat": 39.8647,
+   "lng": -86.2604,
+   "title": "미국의 캐나다산 자동차 및 철강 관세 인상",
+   "source": "kztv10.com / article.wn.com / cantechletter.com / aljazeera.com / thenews.com.pk",
    "sources": [
     {
-     "url": "https://www.arabtimesonline.com/news/us-calls-for-immediate-lifting-of-iran-backed-houthi-siege-on-yemens-taiz-city/",
-     "domain": "arabtimesonline.com"
+     "url": "https://www.kztv10.com/us-news/trump-hits-canada-with-35-auto-tariffs-americans-are-set-to-pay-the-price",
+     "domain": "kztv10.com"
     },
     {
-     "url": "https://www.kosovarja-ks.com/en/2026/12/yemens-houthis-claim-attacks-saudi-ports-airport-power-station/",
-     "domain": "kosovarja-ks.com"
-    },
-    {
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower",
-     "domain": "middleeasteye.net"
-    },
-    {
-     "url": "https://article.wn.com/view/2026/12/30/Houthis_claim_4_attacks_on_infrastructure_across_Saudi_Arabi/",
+     "url": "https://article.wn.com/view/2027/01/01/Already_Battered_by_US_Tariffs_Canada_s_Auto_Industry_Just_G/",
      "domain": "article.wn.com"
     },
     {
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port",
-     "domain": "middleeasteye.net"
+     "url": "https://www.cantechletter.com/newswires/proposed-auto-parts-tariff-and-increased-vehicle-tariff-escalates-threat-to-auto-jobs/",
+     "domain": "cantechletter.com"
     },
     {
-     "url": "https://www.hindustantimes.com/world-news/us-news/yemens-houthis-say-struck-tanker-at-saudi-port-101798656235709.html",
-     "domain": "hindustantimes.com"
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+     "domain": "aljazeera.com"
     },
     {
-     "url": "https://www.al-monitor.com/originals/2026/12/houthis-warn-7-saudi-ports-evacuate-putting-oil-exports-risk",
-     "domain": "al-monitor.com"
+     "url": "https://www.thenews.com.pk/latest/1429799-new-us-tariffs-on-canadian-autos-steel-set-to-take-effect-on-new-years-day-what-to-know",
+     "domain": "thenews.com.pk"
     }
    ],
-   "region": "예멘 및 사우디아라비아",
-   "category": "maritime",
-   "summary": "예멘 후티 반군이 사우디 항구, 공항, 발전소, 유조선 등을 대상으로 공격을 감행하고 추가 공격 및 대피 경고를 발령하면서 홍해 및 중동 해상 물류와 에너지 수출에 심각한 위협이 발생하고 있습니다.",
-   "impact_industries": [
-    "energy",
-    "manufacturing",
-    "chemical"
-   ],
-   "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 30,
-    "consumer": 25,
-    "energy": 90,
-    "manufacturing": 40,
-    "chemical": 50
-   },
-   "risk_score": 90,
-   "risk_level": "high",
-   "prev_score": 90,
-   "created_at": "2026-12-31T03:44:27.566151+00:00",
-   "insight": {
-    "why_it_matters": "중동 지역의 해상 물류 및 에너지 공급망 불안정은 유가 변동성을 확대하고 해운 운임 상승을 유발하여 국내 제조 및 에너지 관련 기업의 비용 부담을 가중시킵니다.",
-    "business_impact": "원유 및 화학 제품 수송 경로의 우회 가능성이 높아지며, 해상 운송 비용 증가 및 에너지 수급 차질 리스크가 증대됩니다.",
-    "recommended_actions": [
-     "중동 항로를 이용하는 선박의 실시간 운항 상황 및 보안 위협 모니터링",
-     "에너지 및 원자재 수급 대체선 검토 및 안전 재고 확보",
-     "유가 상승에 따른 물류비 및 원가 변동 시나리오 점검"
-    ],
-    "confidence": 0.95
-   }
-  },
-  {
-   "id": "LIVE-003",
-   "lat": 39.9289,
-   "lng": 116.388,
-   "title": "미·중 반도체 규제 심화 및 대만 관련 공급망 리스크",
-   "source": "thenextweb.com / fool.com",
-   "sources": [
-    {
-     "url": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan",
-     "domain": "thenextweb.com"
-    },
-    {
-     "url": "https://www.fool.com/investing/2026/12/30/i-m-calling-it-nvidia-will-be-a-very-different-stock-after-jan-3-2027-for-1-reason/?source=iedfolrf0000001",
-     "domain": "fool.com"
-    }
-   ],
-   "region": "중국",
+   "region": "미국 / 캐나다",
    "category": "sanctions",
-   "summary": "미국의 반도체 관련 법안 및 규제에 대응하여 중국의 보복 조치 가능성이 제기되고 있으며, 주요 반도체 기업의 주가 및 공급망에 영향을 미치는 지표들이 변동하고 있습니다.",
+   "summary": "미국이 캐나다산 자동차 및 부품, 철강에 대한 관세를 인상하면서 북미 공급망 전반에 비용 압박과 무역 갈등이 고조되고 있습니다.",
    "impact_industries": [
-    "semiconductor",
     "automotive",
     "consumer",
-    "manufacturing"
-   ],
-   "industry_scores": {
-    "semiconductor": 90,
-    "automotive": 70,
-    "consumer": 40,
-    "energy": 10,
-    "manufacturing": 60,
-    "chemical": 30
-   },
-   "risk_score": 90,
-   "risk_level": "high",
-   "prev_score": 90,
-   "created_at": "2026-12-31T03:44:27.566151+00:00",
-   "insight": {
-    "why_it_matters": "미중 반도체 갈등은 글로벌 IT 및 전장 부품 공급망의 안정성을 흔들며, 국내 IT 및 자동차 산업의 핵심 부품 수급에 직접적인 타격을 줄 수 있습니다.",
-    "business_impact": "반도체 및 관련 첨단 부품의 조달 차질, 가격 변동성 확대 및 중국 내 생산 시설 운영 리스크가 증가합니다.",
-    "recommended_actions": [
-     "핵심 반도체 및 전자 부품 재고 수준 점검 및 장기 계약 현황 파악",
-     "미·중 무역 규제 변화에 따른 대체 소싱처 다변화 전략 수립",
-     "전장 및 IT 제조 부문의 공급망 취약점 분석"
-    ],
-    "confidence": 0.85
-   }
-  },
-  {
-   "id": "LIVE-002",
-   "lat": 46.4639,
-   "lng": 30.7386,
-   "title": "우크라이나 에너지 시설 타격 및 유럽의 러시아산 LNG 제재·공급 부족",
-   "source": "winnipegfreepress.com / bignewsnetwork.com / peakoil.com",
-   "sources": [
-    {
-     "url": "https://www.winnipegfreepress.com/world/2026/12/30/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire",
-     "domain": "winnipegfreepress.com"
-    },
-    {
-     "url": "http://www.bignewsnetwork.com/news/279534154/zelenskyy-calls-for-more-air-defence-tougher-sanctions-after-massive-russian-attack-on-ukraine",
-     "domain": "bignewsnetwork.com"
-    },
-    {
-     "url": "https://peakoil.com/publicpolicy/europes-russian-lng-ban-arrives-with-gas-storage-at-five-year-low",
-     "domain": "peakoil.com"
-    }
-   ],
-   "region": "우크라이나 및 러시아",
-   "category": "oil_commodity",
-   "summary": "러시아의 우크라이나 군사 및 에너지 시설 대규모 공격과 함께 유럽의 러시아산 LNG 금지 조치 및 가스 재고 부족이 겹치면서 글로벌 에너지 시장의 불확실성이 커지고 있습니다.",
-   "impact_industries": [
     "energy",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 10,
-    "automotive": 20,
-    "consumer": 30,
-    "energy": 85,
-    "manufacturing": 60,
-    "chemical": 70
+    "semiconductor": 30,
+    "automotive": 95,
+    "consumer": 50,
+    "energy": 40,
+    "manufacturing": 85,
+    "chemical": 40
    },
-   "risk_score": 85,
+   "risk_score": 95,
    "risk_level": "high",
-   "prev_score": 85,
-   "created_at": "2026-12-31T03:44:27.566151+00:00",
+   "prev_score": 95,
+   "created_at": "2027-01-01T03:50:41.497579+00:00",
    "insight": {
-    "why_it_matters": "유럽의 에너지 수급 불안은 글로벌 가스 및 에너지가격 전반에 영향을 미쳐 화학 및 제조업의 투입 원가 상승으로 이어집니다.",
-    "business_impact": "글로벌 에너지 가격 변동성 확대에 따른 제조 원가 상승 압박 및 유럽 향 수출 기업의 경영 환경 악화 우려가 있습니다.",
+    "why_it_matters": "북미 완성차 및 부품 공급망의 비용 구조가 변화하며 글로벌 자동차 부품 및 완성차 수출 기업의 가격 경쟁력에 영향을 줍니다.",
+    "business_impact": "북미 지역에 완성차나 부품을 수출하는 국내 기업의 물류비용 및 관세 부담 증가 리스크가 확대됩니다.",
     "recommended_actions": [
-     "유럽 지역 에너지 수급 현황 및 가스 가격 추이 모니터링",
-     "화학 및 에너지 집약적 제조 공정의 에너지 효율화 방안 점검",
-     "원자재 가격 변동에 따른 계약 조건 및 단가 조정 가능성 검토"
+     "북미향 자동차 부품 공급망의 관세 영향 분석",
+     "현지 생산 거점과의 조달 비용 비교 검토",
+     "바이어와의 판가 및 비용 분담 협상 준비"
     ],
     "confidence": 0.9
    }
   },
   {
-   "id": "LIVE-005",
-   "lat": 9.08333,
-   "lng": 7.53333,
-   "title": "짐바브웨 리튬 수출 금지 조치 및 가공 정책 강화",
-   "source": "riotimesonline.com",
+   "id": "LIVE-003",
+   "lat": 32.0,
+   "lng": 53.0,
+   "title": "이란 긴장 고조에 따른 국제 유가 상승",
+   "source": "wflanews.iheart.com",
    "sources": [
     {
-     "url": "https://www.riotimesonline.com/zimbabwe-lithium-export-ban-2027-processing/",
-     "domain": "riotimesonline.com"
+     "url": "https://wflanews.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
+     "domain": "wflanews.iheart.com"
     }
    ],
-   "region": "나이지리아 및 아프리카",
-   "category": "sanctions",
-   "summary": "배터리 핵심 광물인 리튬과 관련하여 짐바브웨 등의 수출 금지 및 국내 가공 의무화 정책이 추진되면서 광물 공급망에 차질이 발생하고 있습니다.",
+   "region": "이란",
+   "category": "oil_commodity",
+   "summary": "이란을 둘러싼 지정학적 긴장이 고조되면서 국제 유가 상승 압력이 커지고 있습니다.",
    "impact_industries": [
+    "semiconductor",
     "automotive",
+    "consumer",
     "energy",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 20,
-    "automotive": 80,
-    "consumer": 30,
-    "energy": 60,
-    "manufacturing": 70,
-    "chemical": 85
+    "semiconductor": 40,
+    "automotive": 60,
+    "consumer": 50,
+    "energy": 95,
+    "manufacturing": 85,
+    "chemical": 90
    },
-   "risk_score": 85,
+   "risk_score": 95,
    "risk_level": "high",
-   "prev_score": 85,
-   "created_at": "2026-12-31T03:44:27.566151+00:00",
+   "prev_score": 95,
+   "created_at": "2027-01-01T03:50:41.497579+00:00",
    "insight": {
-    "why_it_matters": "배터리 및 화학 소재의 필수 원료인 리튬의 원산지 규제는 전기차 및 배터리 관련 제조 기업의 원료 수급 계획에 차질을 빚게 합니다.",
-    "business_impact": "배터리 원료 확보 경쟁 심화 및 원가 상승으로 이어져 관련 제조업계의 수익성 악화 우려가 있습니다.",
+    "why_it_matters": "유가 상승은 기초소재 및 에너지 가격의 동반 상승을 유발하여 전반적인 제조 원가 상승 압력으로 직결됩니다.",
+    "business_impact": "석유화학 제품 및 에너지 집약적 제조 공정의 수익성이 둔화될 수 있습니다.",
     "recommended_actions": [
-     "배터리 및 화학 소재 원료 공급망의 국가별 의존도 분석",
-     "아프리카 외 대체 리튬 광산 및 정제업체와의 파트너십 검토",
-     "원자재 재고 비축 확대 방안 수립"
+     "유가 연동 원자재 가격 추이 모니터링",
+     "에너지 비용 절감 대책 수립",
+     "원가 상승분의 제품 가격 전가 가능성 검토"
     ],
     "confidence": 0.85
    }
   },
   {
-   "id": "LIVE-004",
-   "lat": 35.0,
-   "lng": 105.0,
-   "title": "야말 LNG 수출 둔화 및 수입 규제 임박",
-   "source": "rigzone.com",
+   "id": "LIVE-001",
+   "lat": 32.0,
+   "lng": 53.0,
+   "title": "호르무즈 해협 및 홍해 해상 물류 차질과 유조선 피격",
+   "source": "aljazeera.com / presstv.co.uk / arabnews.com / cyprus-mail.com",
    "sources": [
     {
-     "url": "https://www.rigzone.com/news/wire/yamal_lng_exports_appear_to_slow_ahead_of_import_ban-30-dec-2026-185438-article/",
-     "domain": "rigzone.com"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?update=5294800",
+     "domain": "aljazeera.com"
+    },
+    {
+     "url": "https://www.presstv.co.uk/Detail/2026/12/31/784552/six-tankers-suffer-explosions-catch-fire-in-strait-of-hormuz",
+     "domain": "presstv.co.uk"
+    },
+    {
+     "url": "https://www.arabnews.com/opinion/strait-of-hormuz-is-not-just-a-chokepoint-it-is-a-weapon-3017285",
+     "domain": "arabnews.com"
+    },
+    {
+     "url": "https://cyprus-mail.com/2026/12/31/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-in-southern-red-sea",
+     "domain": "cyprus-mail.com"
     }
    ],
-   "region": "중국 및 러시아",
-   "category": "oil_commodity",
-   "summary": "야말 LNG 수출이 특정 수입 금지 시점을 앞두고 속도가 느려지는 등 에너지 물류 흐름에 변화가 감지되고 있습니다.",
+   "region": "이란 / 사우디아라비아",
+   "category": "maritime",
+   "summary": "호르무즈 해협과 홍해 인근에서 유조선이 해상 기뢰 등으로 피격되고 폭발하며 해상 물류와 에너지 수송망에 위협이 발생하고 있습니다.",
    "impact_industries": [
+    "semiconductor",
+    "automotive",
+    "consumer",
     "energy",
     "manufacturing",
     "chemical"
    ],
    "industry_scores": {
-    "semiconductor": 10,
-    "automotive": 15,
-    "consumer": 20,
-    "energy": 75,
-    "manufacturing": 50,
-    "chemical": 60
+    "semiconductor": 40,
+    "automotive": 50,
+    "consumer": 45,
+    "energy": 90,
+    "manufacturing": 80,
+    "chemical": 75
    },
-   "risk_score": 75,
+   "risk_score": 90,
    "risk_level": "high",
-   "prev_score": 75,
-   "created_at": "2026-12-31T03:44:27.566151+00:00",
+   "prev_score": 90,
+   "created_at": "2027-01-01T03:50:41.497579+00:00",
    "insight": {
-    "why_it_matters": "특정 지역의 LNG 수출입 제약은 아시아를 포함한 글로벌 LNG 현물 가격에 영향을 미쳐 에너지 다소비 산업의 비용 부담을 가중시킵니다.",
-    "business_impact": "LNG 등 가스 관련 에너지 조달 비용 상승 가능성 및 장기 계약 물량의 안정성 점검이 필요합니다.",
+    "why_it_matters": "중동 주요 해상 초입의 안보 불안은 원유 및 가스 수송의 직접적인 지연과 운임 상승을 초래하여 에너지 다소모 업종에 부담을 줍니다.",
+    "business_impact": "국내 에너지 수급 비용이 상승하고 석유화학 원자재 가격 변동성이 확대되어 제조원가 압박으로 작용합니다.",
     "recommended_actions": [
-     "LNG 및 가스 공급 계약 조건 재확인",
-     "대체 에너지원 확보 방안 검토",
-     "에너지 비용 변동에 따른 예산 영향 분석"
+     "중동 경유 해상 운송 노선 실시간 모니터링",
+     "에너지 및 석유화학 원자재 재고 수준 점검",
+     "대체 운송 경로 및 우회 방안 검토"
     ],
-    "confidence": 0.8
+    "confidence": 0.95
    }
   },
   {
-   "id": "LIVE-007",
-   "lat": 51.5,
-   "lng": 10.5,
-   "title": "필리핀의 독일 및 캘리포니아산 가금류 수입 금지",
-   "source": "philstar.com",
+   "id": "LIVE-004",
+   "lat": -25.0,
+   "lng": 135.0,
+   "title": "중국산 철강 관세 인상에 따른 건축 및 원자재 가격 압박",
+   "source": "afr.com",
    "sources": [
     {
-     "url": "https://www.philstar.com/business/2026/12/31/2580026/philippine-bans-poultry-imports-germany-california",
-     "domain": "philstar.com"
+     "url": "https://www.afr.com/policy/foreign-affairs/developers-warn-chinese-steel-tariffs-will-push-up-new-home-prices-20261231-p61pby",
+     "domain": "afr.com"
     }
    ],
-   "region": "독일",
+   "region": "호주 / 중국",
    "category": "sanctions",
-   "summary": "필리핀 정부가 독일과 캘리포니아 등 주요 지역의 가금류 수입을 금지하면서 국가간 검역 및 농축산물 교역에 제동이 걸렸습니다.",
+   "summary": "중국산 철강에 대한 관세 부과 우려로 인해 관련 철강 및 원자재 가격이 상승할 위험이 제기되고 있습니다.",
    "impact_industries": [
-    "consumer"
+    "automotive",
+    "manufacturing"
    ],
    "industry_scores": {
-    "semiconductor": 0,
-    "automotive": 0,
-    "consumer": 45,
-    "energy": 0,
-    "manufacturing": 10,
-    "chemical": 10
+    "semiconductor": 10,
+    "automotive": 40,
+    "consumer": 30,
+    "energy": 20,
+    "manufacturing": 80,
+    "chemical": 20
    },
-   "risk_score": 45,
-   "risk_level": "medium",
-   "prev_score": 45,
-   "created_at": "2026-12-31T03:44:27.566151+00:00",
+   "risk_score": 80,
+   "risk_level": "high",
+   "prev_score": 80,
+   "created_at": "2027-01-01T03:50:41.497579+00:00",
    "insight": {
-    "why_it_matters": "식품 및 소비재 관련 국가 간 수입 금지 조치는 글로벌 식품 원료 수급 및 관련 소비재 기업의 글로벌 공급망 관리에 영향을 미칩니다.",
-    "business_impact": "식품 및 소비재 관련 기업의 대체 원료 소싱 및 수출입 다변화 필요성이 증대됩니다.",
+    "why_it_matters": "철강 등 기초 금속 가격의 변동은 기계, 자동차, 일반 제조 부문의 부품 조달 비용에 영향을 미칩니다.",
+    "business_impact": "철강 원자재를 사용하는 제조 및 장치 산업의 원가 부담이 가중됩니다.",
     "recommended_actions": [
-     "해외 식품 및 농축산물 원료 공급처의 검역 규제 모니터링",
-     "대체 원산지 발굴 및 공급망 다변화 검토"
+     "철강 및 금속 소재 조달 다변화 검토",
+     "장기 계약 체결을 통한 가격 변동성 방어",
+     "원자재 재고 관리 체계 강화"
     ],
     "confidence": 0.8
    }
   },
   {
-   "id": "LIVE-006",
-   "lat": 11.3069,
-   "lng": 48.5857,
-   "title": "소말리아 해역 어선 피랍 및 해상 해적 위협 경고",
-   "source": "maritime-executive.com",
+   "id": "LIVE-005",
+   "lat": 1.43556,
+   "lng": 31.3436,
+   "title": "우간다 원유 생산 및 수출 개시 예정",
+   "source": "newvision.co.ug / ventureburn.com",
    "sources": [
     {
-     "url": "https://maritime-executive.com/article/new-piracy-warning-off-somalia-after-fishing-vessel-is-seized",
-     "domain": "maritime-executive.com"
+     "url": "https://www.newvision.co.ug/category/news/uganda-sets-january-22-for-first-oil-NV_246558_122026",
+     "domain": "newvision.co.ug"
+    },
+    {
+     "url": "https://ventureburn.com/uganda-start-pumping-crude-oil-export-january-22/",
+     "domain": "ventureburn.com"
     }
    ],
-   "region": "소말리아",
-   "category": "maritime",
-   "summary": "소말리아 해역에서 선박 피랍 사건이 발생하며 새로운 해적 경고가 발령되어 해당 해역을 지나는 선박들의 안전이 위협받고 있습니다.",
+   "region": "우간다",
+   "category": "oil_commodity",
+   "summary": "우간다가 원유 생산 및 수출 개시 시점을 앞두고 있어 아프리카 지역의 신규 에너지 공급선으로 부상하고 있습니다.",
    "impact_industries": [
-    "energy"
+    "energy",
+    "chemical"
    ],
    "industry_scores": {
     "semiconductor": 10,
     "automotive": 20,
-    "consumer": 20,
-    "energy": 40,
+    "consumer": 10,
+    "energy": 60,
     "manufacturing": 30,
-    "chemical": 30
+    "chemical": 40
    },
-   "risk_score": 40,
+   "risk_score": 60,
    "risk_level": "medium",
-   "prev_score": 40,
-   "created_at": "2026-12-31T03:44:27.566151+00:00",
+   "prev_score": 60,
+   "created_at": "2027-01-01T03:50:41.497579+00:00",
    "insight": {
-    "why_it_matters": "아프리카 동부 해역의 해적 활동 재개는 아시아-유럽 간 해상 운송 경로의 안전을 위협하고 보험료 상승을 초래합니다.",
-    "business_impact": "해상 화물 운송 기간 지연 및 해상 보험료 인상 가능성이 존재합니다.",
+    "why_it_matters": "아프리카 지역의 신규 원유 공급원 확보는 글로벌 에너지 수급 지도에 미세한 변화를 줄 수 있습니다.",
+    "business_impact": "장기적으로 원유 공급처 다변화 관점에서 긍정적이나 단기 영향은 제한적입니다.",
     "recommended_actions": [
-     "소말리아 및 아프리카 동부 해역 항해 선박의 보안 지침 준수 여부 확인",
-     "해상 운송 보험 계약 조건 및 리스크 보장 범위 점검"
+     "아프리카 지역 에너지 개발 동향 파악",
+     "글로벌 원유 수급 다변화 추이 모니터링"
     ],
-    "confidence": 0.8
+    "confidence": 0.75
    }
   }
  ]
